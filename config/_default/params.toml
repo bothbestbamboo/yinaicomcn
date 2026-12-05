@@ -12,7 +12,7 @@ favicon        = "/assets/image/favicon.ico"
 
 [article]
     [article.license]
-        enabled = true
+        enabled = false
         default = "Licensed under [bamboo flooring](https://www.bambooflooringchina.com)"
 
 [widgets]
