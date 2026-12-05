@@ -1,5 +1,5 @@
 [[main]]
 identifier = "bothbest bamboo"
-name = "Yinai" # 这是侧边栏显示的文字，可自行修改
+name = "Bothest Bamboo" # 这是侧边栏显示的文字，可自行修改
 url = "https://www.yinai.com.cn"
 weight = 10
