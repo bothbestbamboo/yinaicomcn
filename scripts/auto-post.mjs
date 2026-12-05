@@ -14,6 +14,29 @@ const IMAGE_PUBLIC_PREFIX = '/assets/image/';
 const IMAGE_FRONTMATTER_KEY = 'image';
 const IMAGE_PROMPTS_FILE = path.join(process.cwd(), 'scripts', 'image-prompts.md');
 
+// 站点现有分类与标签列表（优先复用，必要时允许模型新增）
+const EXISTING_CATEGORIES = [
+  'Bamboo',
+  'Flooring-Guides',
+  'Bathroom',
+  'Flooring',
+  'Plywood',
+  'Sustainable Building Materials',
+];
+
+const EXISTING_TAGS = [
+  'Bamboo-Flooring',
+  'Bamboo-Decking',
+  'Pine-Plywood',
+  'Bamboo-Desktop',
+  'Bamboo-Plywood',
+  'Bamboo-Veneer',
+  'Building-Materials',
+  'Flooring-Comparison',
+  'Flooring-Specifications',
+  'Hardwood Alternatives',
+];
+
 // 3 级文本模型优先级与重试配置（每级 3 次网络/接口异常重试）
 const MODEL_CHAIN = [
   { provider: 'gemini', model: 'gemini-4-hydrogen', retries: 3 },
@@ -117,7 +140,7 @@ function stripCodeFences(rawText) {
   return text.trim();
 }
 
-// 构造写作提示词（内置 GEO、去 AI 味、禁止波浪号、英文 16:9 封面生图提示词与 TOML 模板）
+// 构造写作提示词（内置 GEO、去 AI 味、禁止波浪号、复用现有分类标签、英文 16:9 封面生图提示词与 TOML 模板）
 function buildPrompt(rawTitle, beijingDate, fixedSlug) {
   const slugInstruction = fixedSlug
     ? 'Use this exact slug in frontmatter: "' + fixedSlug + '".'
@@ -163,7 +186,14 @@ function buildPrompt(rawTitle, beijingDate, fixedSlug) {
     '   - NEVER use any of these banned words or phrases (case-insensitive): "ultimate guide", "elevate", "transform", "in the world of", "in conclusion".',
     '   - Choose precise vocabulary, vary sentence length and rhythm, cut fluff to maximize information density, and reinforce arguments with concrete technical details and clear logic.',
     '',
-    '7. Exact Hugo TOML Frontmatter Template:',
+    '7. Categories & Tags Strategy (Prioritize Existing Taxonomy):',
+    '   - Existing Categories on this website: ' + EXISTING_CATEGORIES.join(', '),
+    '   - Existing Tags on this website: ' + EXISTING_TAGS.join(', '),
+    '   - Assign 1 to 2 relevant categories and 3 to 5 relevant tags for this post.',
+    '   - Prioritize reusing relevant items from the existing categories and tags above, matching their exact spelling and casing.',
+    '   - If the topic genuinely requires a category or tag not covered by the existing lists, you may add concise new ones.',
+    '',
+    '8. Exact Hugo TOML Frontmatter Template:',
     '   Start the output on line 1 with the exact TOML frontmatter below (using +++ delimiters). Use double quotes for string fields so apostrophes never break TOML:',
     '',
     '+++',
@@ -171,8 +201,8 @@ function buildPrompt(rawTitle, beijingDate, fixedSlug) {
     'title = "Optimized Title With Core Keywords First"',
     "slug = 'clean-seo-slug-here'",
     'description = "A concise 140-160 character meta description summarizing the core value and conclusion."',
-    'tags = ["tag-one", "tag-two"]',
-    'categories = ["main-category"]',
+    'tags = ["Bamboo-Flooring", "Building-Materials", "Specifications"]',
+    'categories = ["Bamboo"]',
     'image_prompt = "Wide-angle 16:9 commercial architectural photograph directly illustrating the article topic, realistic material texture, crisp studio or daylight lighting, subtle YINAI brand logo signage, ultra-detailed, photorealistic"',
     '+++',
     '',
@@ -443,6 +473,24 @@ function findTomlFieldIndex(fmLines, key) {
   });
 }
 
+function findTomlFieldRange(fmLines, key) {
+  const startIdx = findTomlFieldIndex(fmLines, key);
+  if (startIdx === -1) return null;
+
+  const firstLine = fmLines[startIdx].trim();
+  const eqPos = firstLine.indexOf('=');
+  const afterEq = eqPos !== -1 ? firstLine.slice(eqPos + 1).trim() : '';
+
+  if (afterEq.startsWith('[') && !afterEq.includes(']')) {
+    for (let i = startIdx + 1; i < fmLines.length; i++) {
+      if (fmLines[i].includes(']')) {
+        return { startIdx: startIdx, endIdx: i };
+      }
+    }
+  }
+  return { startIdx: startIdx, endIdx: startIdx };
+}
+
 function extractTomlField(fmLines, key) {
   const idx = findTomlFieldIndex(fmLines, key);
   if (idx === -1) return '';
@@ -459,10 +507,105 @@ function extractTomlField(fmLines, key) {
   return val.replace(/\\"/g, '"').trim();
 }
 
+function extractTomlArray(fmLines, key) {
+  const range = findTomlFieldRange(fmLines, key);
+  if (!range) return [];
+
+  const joined = fmLines.slice(range.startIdx, range.endIdx + 1).join(' ');
+  const eqPos = joined.indexOf('=');
+  if (eqPos === -1) return [];
+
+  const rawVal = joined.slice(eqPos + 1).trim();
+  const openBracket = rawVal.indexOf('[');
+  const closeBracket = rawVal.lastIndexOf(']');
+  const inner =
+    openBracket !== -1 && closeBracket > openBracket
+      ? rawVal.slice(openBracket + 1, closeBracket)
+      : rawVal;
+
+  const quotedMatches = [];
+  const quoteRegex = /"([^"\\]*(?:\\.[^"\\]*)*)"|'([^']*)'/g;
+  let match;
+  while ((match = quoteRegex.exec(inner)) !== null) {
+    const item = match[1] !== undefined ? match[1].replace(/\\"/g, '"') : match[2];
+    if (item && item.trim()) {
+      quotedMatches.push(item.trim());
+    }
+  }
+
+  if (quotedMatches.length > 0) {
+    return quotedMatches;
+  }
+
+  return inner
+    .split(/[,，]+/)
+    .map((s) => s.replace(/^["']+|["']+$/g, '').trim())
+    .filter(Boolean);
+}
+
+function normalizeTaxonomyList(rawItems, existingList, fallbackList) {
+  const exactMap = new Map();
+  const looseMap = new Map();
+
+  for (const item of existingList) {
+    const exactKey = item.toLowerCase();
+    if (!exactMap.has(exactKey)) {
+      exactMap.set(exactKey, item);
+    }
+    // 仅对首尾不含连字符的规范项做空格/连字符宽松匹配，避免误伤特殊标签（如 Flooring-）
+    if (!item.startsWith('-') && !item.endsWith('-')) {
+      const looseKey = exactKey.replace(/[\s-]+/g, ' ').trim();
+      if (looseKey && !looseMap.has(looseKey)) {
+        looseMap.set(looseKey, item);
+      }
+    }
+  }
+
+  const result = [];
+  const seen = new Set();
+
+  for (const raw of rawItems || []) {
+    const cleaned = cleanTilde(String(raw || ''))
+      .replace(/^#+\s*/, '')
+      .replace(/^["']+|["']+$/g, '')
+      .trim();
+    if (!cleaned) continue;
+
+    const exactKey = cleaned.toLowerCase();
+    const looseKey = exactKey.replace(/[\s-]+/g, ' ').trim();
+    const normalized =
+      exactMap.get(exactKey) ||
+      (!cleaned.startsWith('-') && !cleaned.endsWith('-') ? looseMap.get(looseKey) : undefined) ||
+      cleaned;
+
+    const dedupKey = normalized.toLowerCase();
+    if (!seen.has(dedupKey)) {
+      seen.add(dedupKey);
+      result.push(normalized);
+    }
+  }
+
+  return result.length > 0 ? result : fallbackList.slice();
+}
+
 function upsertTomlField(fmLines, key, formattedLine) {
   const idx = findTomlFieldIndex(fmLines, key);
   if (idx !== -1) {
     fmLines[idx] = formattedLine;
+  } else {
+    fmLines.push(formattedLine);
+  }
+}
+
+function upsertTomlArrayField(fmLines, key, values) {
+  const formattedLine =
+    key +
+    ' = [' +
+    values.map((v) => '"' + escapeTomlDoubleQuoted(v) + '"').join(', ') +
+    ']';
+  const range = findTomlFieldRange(fmLines, key);
+  if (range) {
+    fmLines.splice(range.startIdx, range.endIdx - range.startIdx + 1, formattedLine);
   } else {
     fmLines.push(formattedLine);
   }
@@ -531,10 +674,19 @@ function parseAndCleanArticle(rawText, beijingDate, rawTitle, presetSlug) {
     );
   }
 
-  // 4. 强制写入准确的北京时间 date
+  // 4. 规范化 categories 与 tags（优先归并至站点现有分类和标签，同时允许新增）
+  const rawCategories = extractTomlArray(fmLines, 'categories');
+  const finalCategories = normalizeTaxonomyList(rawCategories, EXISTING_CATEGORIES, ['Bamboo']);
+  upsertTomlArrayField(fmLines, 'categories', finalCategories);
+
+  const rawTags = extractTomlArray(fmLines, 'tags');
+  const finalTags = normalizeTaxonomyList(rawTags, EXISTING_TAGS, ['Building-Materials']);
+  upsertTomlArrayField(fmLines, 'tags', finalTags);
+
+  // 5. 强制写入准确的北京时间 date
   upsertTomlField(fmLines, 'date', "date = '" + beijingDate + "'");
 
-  // 5. 提取英文封面生图提示词并从最终 Frontmatter 中移除该临时字段
+  // 6. 提取英文封面生图提示词并从最终 Frontmatter 中移除该临时字段
   let imagePrompt = cleanTilde(extractTomlField(fmLines, 'image_prompt'));
   fmLines = removeTomlField(fmLines, 'image_prompt');
 
@@ -548,7 +700,7 @@ function parseAndCleanArticle(rawText, beijingDate, rawTitle, presetSlug) {
     imagePrompt = imagePrompt + ', 16:9 widescreen aspect ratio';
   }
 
-  // 6. 确定基础 slug
+  // 7. 确定基础 slug
   const aiSlug = extractTomlField(fmLines, 'slug');
   const baseSlug = slugify(presetSlug || aiSlug || finalTitle || rawTitle);
   if (!baseSlug) {
@@ -560,6 +712,8 @@ function parseAndCleanArticle(rawText, beijingDate, rawTitle, presetSlug) {
     body: body,
     baseSlug: baseSlug,
     finalTitle: finalTitle,
+    finalCategories: finalCategories,
+    finalTags: finalTags,
     imagePrompt: imagePrompt,
   };
 }
@@ -625,6 +779,12 @@ async function main() {
   // 1. 生成并清洗文章内容
   const { text, model } = await generateWithFallback(prompt);
   const parsed = parseAndCleanArticle(text, beijingDate, rawTitle, presetSlug);
+  console.log(
+    '[分类与标签] Categories: ' +
+      parsed.finalCategories.join(', ') +
+      ' | Tags: ' +
+      parsed.finalTags.join(', ')
+  );
 
   // 2. 确定唯一 slug（确保文章文件名、图片文件名与 Frontmatter 完全一致）
   fs.mkdirSync(POSTS_DIR, { recursive: true });
