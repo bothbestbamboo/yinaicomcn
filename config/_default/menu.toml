@@ -1,15 +1,5 @@
-[[social]]
-    identifier = "github"
-    name       = "bamboo flooring"
-    url        = "https://www.bambooindustry.com"
-
-    [social.params]
-        icon = "brand-github"
-
-[[social]]
-    identifier = "twitter"
-    name       = "bamboo floor"
-    url        = "https://www.bambooflooringchina.com"
-
-    [social.params]
-        icon = "brand-twitter"
+[[main]]
+identifier = "bothbest bamboo"
+name = "Yinai" # 这是侧边栏显示的文字，可自行修改
+url = "https://www.yinai.com.cn"
+weight = 10
