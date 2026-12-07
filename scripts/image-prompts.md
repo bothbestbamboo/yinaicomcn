@@ -28,3 +28,17 @@
 > Wide-angle 16:9 commercial architectural photograph of a sunlit open-plan lobby with dense strand woven bamboo flooring, one half styled as a residential living area and the other as a high-traffic office corridor, crisp detail on the linear bamboo grain and matte UV-cured finish, subtle YINAI brand signage on a display plinth, warm daylight from floor-to-ceiling windows, ultra-detailed, photorealistic, professional interior photography lighting
 
 ---
+## bamboo-flooring-care-how-to-clean-and-maintain
+
+- **Date**: 2026-12-08T01:30:59+08:00
+- **Title**: Bamboo Flooring Care: How to Clean and Maintain Bamboo Floors Properly
+- **Slug**: bamboo-flooring-care-how-to-clean-and-maintain
+- **Image Name**: bamboo-flooring-care-how-to-clean-and-maintain.jpg
+- **Save Path**: static/assets/image/bamboo-flooring-care-how-to-clean-and-maintain.jpg
+- **Aspect Ratio**: 16:9
+- **Auto-Gen Source**: flux-1-schnell
+- **Prompt (English)**:
+
+> Wide-angle 16:9 commercial architectural photograph of a bright living room with wide-plank strand-woven bamboo flooring, a person in soft-focus using a damp microfiber mop, visible wood grain and satin finish reflections, a felt-padded chair leg in the foreground, YINAI brand logo on a cleaner bottle and showroom signage in the background, natural window daylight with crisp shadows, ultra-detailed photorealistic textures
+
+---
