@@ -42,3 +42,17 @@
 > Wide-angle 16:9 commercial architectural photograph of a bright living room with wide-plank strand-woven bamboo flooring, a person in soft-focus using a damp microfiber mop, visible wood grain and satin finish reflections, a felt-padded chair leg in the foreground, YINAI brand logo on a cleaner bottle and showroom signage in the background, natural window daylight with crisp shadows, ultra-detailed photorealistic textures
 
 ---
+## engineered-bamboo-flooring-structure-performance-applications
+
+- **Date**: 2026-12-09T01:09:36+08:00
+- **Title**: Engineered Bamboo Flooring: Structure, Performance, and Applications
+- **Slug**: engineered-bamboo-flooring-structure-performance-applications
+- **Image Name**: engineered-bamboo-flooring-structure-performance-applications.jpg
+- **Save Path**: static/assets/image/engineered-bamboo-flooring-structure-performance-applications.jpg
+- **Aspect Ratio**: 16:9
+- **Auto-Gen Source**: flux-1-schnell
+- **Prompt (English)**:
+
+> Wide-angle 16:9 commercial architectural photograph of a bright modern living space with engineered bamboo flooring planks showing distinct strand-woven grain texture, a stack of cut plank samples in the foreground revealing cross-ply core layers, soft daylight from floor-to-ceiling windows, subtle YINAI brand logo on showroom display signage, ultra-detailed, photorealistic, crisp material surfaces
+
+---

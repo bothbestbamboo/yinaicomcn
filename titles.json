@@ -50,11 +50,14 @@
   },
   {
     "title": "Engineered Bamboo Flooring: Structure, Performance, and Applications",
-    "slug": "",
-    "published": false,
-    "model": "",
-    "publishedAt": "",
-    "url": ""
+    "slug": "engineered-bamboo-flooring-structure-performance-applications",
+    "published": true,
+    "model": "deepseek-flash",
+    "publishedAt": "2026-12-09T01:09:36+08:00",
+    "url": "https://www.yinai.com.cn/p/engineered-bamboo-flooring-structure-performance-applications/",
+    "image": "/assets/image/engineered-bamboo-flooring-structure-performance-applications.jpg",
+    "imageSource": "flux-1-schnell",
+    "imagePrompt": "Wide-angle 16:9 commercial architectural photograph of a bright modern living space with engineered bamboo flooring planks showing distinct strand-woven grain texture, a stack of cut plank samples in the foreground revealing cross-ply core layers, soft daylight from floor-to-ceiling windows, subtle YINAI brand logo on showroom display signage, ultra-detailed, photorealistic, crisp material surfaces"
   },
   {
     "title": "Bamboo Flooring Colors: Natural, Carbonized, and Custom Finishes",
