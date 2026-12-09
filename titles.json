@@ -60,12 +60,15 @@
     "imagePrompt": "Wide-angle 16:9 commercial architectural photograph of a bright modern living space with engineered bamboo flooring planks showing distinct strand-woven grain texture, a stack of cut plank samples in the foreground revealing cross-ply core layers, soft daylight from floor-to-ceiling windows, subtle YINAI brand logo on showroom display signage, ultra-detailed, photorealistic, crisp material surfaces"
   },
   {
-    "title": "Bamboo Flooring Colors: Natural, Carbonized, and Custom Finishes",
-    "slug": "",
-    "published": false,
-    "model": "",
-    "publishedAt": "",
-    "url": ""
+    "title": "Bamboo Flooring Colors: Technical Comparison of Natural, Carbonized, and Custom Finishes",
+    "slug": "bamboo-flooring-colors-natural-carbonized-custom-finishes",
+    "published": true,
+    "model": "gemini-3.8-flash",
+    "publishedAt": "2026-12-10T03:25:30+08:00",
+    "url": "https://www.yinai.com.cn/p/bamboo-flooring-colors-natural-carbonized-custom-finishes/",
+    "image": "/assets/image/bamboo-flooring-colors-natural-carbonized-custom-finishes.jpg",
+    "imageSource": "flux-1-schnell",
+    "imagePrompt": "Wide-angle 16:9 commercial architectural photograph of organized bamboo flooring planks showing natural blonde, amber carbonized, and custom matte gray finishes side by side on a concrete design table, crisp daylight studio lighting, clean sample board with subtle YINAI typography, photorealistic material textures"
   },
   {
     "title": "Water-Resistant Bamboo Flooring for Kitchens, Offices, and Retail Spaces",

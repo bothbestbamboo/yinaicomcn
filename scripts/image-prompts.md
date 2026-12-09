@@ -56,3 +56,17 @@
 > Wide-angle 16:9 commercial architectural photograph of a bright modern living space with engineered bamboo flooring planks showing distinct strand-woven grain texture, a stack of cut plank samples in the foreground revealing cross-ply core layers, soft daylight from floor-to-ceiling windows, subtle YINAI brand logo on showroom display signage, ultra-detailed, photorealistic, crisp material surfaces
 
 ---
+## bamboo-flooring-colors-natural-carbonized-custom-finishes
+
+- **Date**: 2026-12-10T03:25:30+08:00
+- **Title**: Bamboo Flooring Colors: Technical Comparison of Natural, Carbonized, and Custom Finishes
+- **Slug**: bamboo-flooring-colors-natural-carbonized-custom-finishes
+- **Image Name**: bamboo-flooring-colors-natural-carbonized-custom-finishes.jpg
+- **Save Path**: static/assets/image/bamboo-flooring-colors-natural-carbonized-custom-finishes.jpg
+- **Aspect Ratio**: 16:9
+- **Auto-Gen Source**: flux-1-schnell
+- **Prompt (English)**:
+
+> Wide-angle 16:9 commercial architectural photograph of organized bamboo flooring planks showing natural blonde, amber carbonized, and custom matte gray finishes side by side on a concrete design table, crisp daylight studio lighting, clean sample board with subtle YINAI typography, photorealistic material textures
+
+---
