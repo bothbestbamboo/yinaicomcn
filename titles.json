@@ -72,11 +72,14 @@
   },
   {
     "title": "Water-Resistant Bamboo Flooring for Kitchens, Offices, and Retail Spaces",
-    "slug": "",
-    "published": false,
-    "model": "",
-    "publishedAt": "",
-    "url": ""
+    "slug": "water-resistant-bamboo-flooring-kitchens-offices-retail",
+    "published": true,
+    "model": "gemini-4-hydrogen",
+    "publishedAt": "2026-12-11T05:19:48+08:00",
+    "url": "https://www.yinai.com.cn/p/water-resistant-bamboo-flooring-kitchens-offices-retail/",
+    "image": "/assets/image/water-resistant-bamboo-flooring-kitchens-offices-retail.jpg",
+    "imageSource": "flux-1-schnell",
+    "imagePrompt": "Wide-angle 16:9 commercial architectural photograph of a modern open-plan retail showroom and adjacent coffee kitchen featuring rich natural strand-woven water-resistant bamboo flooring with crisp grain texture, natural daylight streaming through floor-to-ceiling windows, subtle YINAI wall signage in the background, ultra-detailed, photorealistic"
   },
   {
     "title": "Custom Bamboo Flooring Solutions for Interior Design Projects",

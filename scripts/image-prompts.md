@@ -70,3 +70,17 @@
 > Wide-angle 16:9 commercial architectural photograph of organized bamboo flooring planks showing natural blonde, amber carbonized, and custom matte gray finishes side by side on a concrete design table, crisp daylight studio lighting, clean sample board with subtle YINAI typography, photorealistic material textures
 
 ---
+## water-resistant-bamboo-flooring-kitchens-offices-retail
+
+- **Date**: 2026-12-11T05:19:48+08:00
+- **Title**: Water-Resistant Bamboo Flooring for Kitchens, Offices, and Retail Spaces
+- **Slug**: water-resistant-bamboo-flooring-kitchens-offices-retail
+- **Image Name**: water-resistant-bamboo-flooring-kitchens-offices-retail.jpg
+- **Save Path**: static/assets/image/water-resistant-bamboo-flooring-kitchens-offices-retail.jpg
+- **Aspect Ratio**: 16:9
+- **Auto-Gen Source**: flux-1-schnell
+- **Prompt (English)**:
+
+> Wide-angle 16:9 commercial architectural photograph of a modern open-plan retail showroom and adjacent coffee kitchen featuring rich natural strand-woven water-resistant bamboo flooring with crisp grain texture, natural daylight streaming through floor-to-ceiling windows, subtle YINAI wall signage in the background, ultra-detailed, photorealistic
+
+---
