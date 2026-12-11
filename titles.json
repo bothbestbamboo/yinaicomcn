@@ -82,12 +82,15 @@
     "imagePrompt": "Wide-angle 16:9 commercial architectural photograph of a modern open-plan retail showroom and adjacent coffee kitchen featuring rich natural strand-woven water-resistant bamboo flooring with crisp grain texture, natural daylight streaming through floor-to-ceiling windows, subtle YINAI wall signage in the background, ultra-detailed, photorealistic"
   },
   {
-    "title": "Custom Bamboo Flooring Solutions for Interior Design Projects",
-    "slug": "",
-    "published": false,
-    "model": "",
-    "publishedAt": "",
-    "url": ""
+    "title": "Custom Bamboo Flooring Solutions for Commercial and Residential Interior Design",
+    "slug": "custom-bamboo-flooring-solutions-interior-design",
+    "published": true,
+    "model": "gemini-4-hydrogen",
+    "publishedAt": "2026-12-12T06:23:19+08:00",
+    "url": "https://www.yinai.com.cn/p/custom-bamboo-flooring-solutions-interior-design/",
+    "image": "/assets/image/custom-bamboo-flooring-solutions-interior-design.jpg",
+    "imageSource": "flux-1-schnell",
+    "imagePrompt": "Wide-angle 16:9 commercial architectural photograph of a modern boutique hotel lobby featuring custom wide-plank strand-woven bamboo flooring in warm carbonized oak tones, crisp natural daylight highlighting the fine linear grain texture, minimalist seating, and subtle YINAI brushed brass signage on the reception counter, photorealistic, ultra-detailed"
   },
   {
     "title": "Bamboo Wall Panels: A Natural Way to Upgrade Interior Spaces",

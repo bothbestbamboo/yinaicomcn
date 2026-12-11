@@ -84,3 +84,17 @@
 > Wide-angle 16:9 commercial architectural photograph of a modern open-plan retail showroom and adjacent coffee kitchen featuring rich natural strand-woven water-resistant bamboo flooring with crisp grain texture, natural daylight streaming through floor-to-ceiling windows, subtle YINAI wall signage in the background, ultra-detailed, photorealistic
 
 ---
+## custom-bamboo-flooring-solutions-interior-design
+
+- **Date**: 2026-12-12T06:23:19+08:00
+- **Title**: Custom Bamboo Flooring Solutions for Commercial and Residential Interior Design
+- **Slug**: custom-bamboo-flooring-solutions-interior-design
+- **Image Name**: custom-bamboo-flooring-solutions-interior-design.jpg
+- **Save Path**: static/assets/image/custom-bamboo-flooring-solutions-interior-design.jpg
+- **Aspect Ratio**: 16:9
+- **Auto-Gen Source**: flux-1-schnell
+- **Prompt (English)**:
+
+> Wide-angle 16:9 commercial architectural photograph of a modern boutique hotel lobby featuring custom wide-plank strand-woven bamboo flooring in warm carbonized oak tones, crisp natural daylight highlighting the fine linear grain texture, minimalist seating, and subtle YINAI brushed brass signage on the reception counter, photorealistic, ultra-detailed
+
+---
