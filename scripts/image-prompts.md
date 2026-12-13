@@ -112,3 +112,17 @@
 > Wide-angle 16:9 commercial architectural photograph of a modern sunlit reception lounge featuring fluted and flat carbonized bamboo wall panels, realistic natural bamboo grain texture, warm indirect LED cove lighting paired with crisp daylight, subtle brushed brass YINAI showroom signage on an adjacent matte plaster wall, clean contemporary timber furniture, ultra-detailed, photorealistic
 
 ---
+## bamboo-wall-cladding-ideas-homes-hotels-restaurants
+
+- **Date**: 2026-12-14T04:20:22+08:00
+- **Title**: Bamboo Wall Cladding Ideas for Homes, Hotels, and Restaurants
+- **Slug**: bamboo-wall-cladding-ideas-homes-hotels-restaurants
+- **Image Name**: bamboo-wall-cladding-ideas-homes-hotels-restaurants.jpg
+- **Save Path**: static/assets/image/bamboo-wall-cladding-ideas-homes-hotels-restaurants.jpg
+- **Aspect Ratio**: 16:9
+- **Auto-Gen Source**: flux-1-schnell
+- **Prompt (English)**:
+
+> Wide-angle 16:9 architectural interior photograph of a luxury boutique hotel lobby featuring vertical fluted carbonized bamboo wall cladding and acoustic slat panels, warm indirect linear LED lighting highlighting crisp natural bamboo grain, minimalist reception desk with subtle brushed brass YINAI brand signage on the back wall, travertine stone flooring, ultra-detailed photorealistic commercial photography
+
+---
