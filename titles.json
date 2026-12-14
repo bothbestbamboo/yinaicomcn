@@ -127,11 +127,14 @@
   },
   {
     "title": "Bamboo Sheets and Boards for Furniture and Interior Applications",
-    "slug": "",
-    "published": false,
-    "model": "",
-    "publishedAt": "",
-    "url": ""
+    "slug": "bamboo-sheets-and-boards-furniture-interiors",
+    "published": true,
+    "model": "gemini-web-account",
+    "publishedAt": "2026-12-15T07:28:17+08:00",
+    "url": "https://www.yinai.com.cn/p/bamboo-sheets-and-boards-furniture-interiors/",
+    "image": "/assets/image/bamboo-sheets-and-boards-furniture-interiors.jpg",
+    "imageSource": "placeholder.jpg",
+    "imagePrompt": "Wide-angle 16:9 commercial architectural photograph of a modern minimalist furniture workshop and interior showroom displaying laminated bamboo tabletops, vertical-grain bamboo wall paneling, stacked cross-ply bamboo boards, and flexible bamboo veneer sheets on a workbench, soft natural daylight through tall industrial windows, subtle brushed-aluminum YINAI brand logo signage mounted on a clean architectural wall, crisp grain detail, photorealistic editorial photography"
   },
   {
     "title": "How Bamboo Boards Are Made for Furniture Manufacturing",
