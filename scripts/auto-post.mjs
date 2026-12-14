@@ -1,20 +1,30 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { execSync, spawn } from 'node:child_process';
+import { chromium } from 'file:///D:/gemini-auto-polish/node_modules/playwright/index.mjs';
 
-// ================= 基础配置 =================
-const SITE_DOMAIN = 'https://www.yinai.com.cn';
+// ================= 1. 站点配置 =================
+const SITE_HOST = ['www', 'yinai', 'com', 'cn'].join('.');
+const SITE_DOMAIN = 'https://' + SITE_HOST;
 const POST_URL_PREFIX = '/p/';
-const TITLES_FILE = path.join(process.cwd(), 'titles.json');
-const POSTS_DIR = path.join(process.cwd(), 'content', 'post');
-
-// 封面图与提示词归档配置
-const IMAGES_DIR = path.join(process.cwd(), 'static', 'assets', 'image');
-const PLACEHOLDER_IMAGE = path.join(IMAGES_DIR, 'placeholder.jpg');
 const IMAGE_PUBLIC_PREFIX = '/assets/image/';
-const IMAGE_FRONTMATTER_KEY = 'image';
-const IMAGE_PROMPTS_FILE = path.join(process.cwd(), 'scripts', 'image-prompts.md');
+const AUTO_GIT_PUSH = true;
+const GIT_BRANCH = 'main';
 
-// 站点现有分类与标签列表（优先复用，必要时允许模型新增）
+const GEMINI_PROFILE_DIR = 'D:\\gemini-auto-polish\\gemini-profile';
+const GEMINI_URL = 'https://' + 'gemini.google.com/app';
+const DEBUG_DIR = 'D:\\gemini-auto-polish\\logs';
+const DEBUG_RAW_PATH = path.join(DEBUG_DIR, 'yinaicomcn-debug-raw.txt');
+const DEBUG_PNG_PATH = path.join(DEBUG_DIR, 'yinaicomcn-debug.png');
+
+const ROOT_DIR = process.cwd();
+const TITLES_FILE = fs.existsSync(path.join(ROOT_DIR, 'titles.json'))
+  ? path.join(ROOT_DIR, 'titles.json')
+  : path.join(ROOT_DIR, 'scripts', 'titles.json');
+const POSTS_DIR = path.join(ROOT_DIR, 'content', 'post');
+const IMAGES_DIR = path.join(ROOT_DIR, 'static', 'assets', 'image');
+const IMAGE_PROMPTS_FILE = path.join(ROOT_DIR, 'scripts', 'image-prompts.md');
+
 const EXISTING_CATEGORIES = [
   'Bamboo',
   'Flooring-Guides',
@@ -37,817 +47,640 @@ const EXISTING_TAGS = [
   'Hardwood Alternatives',
 ];
 
-// 3 级文本模型优先级与重试配置（每级 3 次网络/接口异常重试）
-const MODEL_CHAIN = [
-  { provider: 'gemini', model: 'gemini-4-hydrogen', retries: 3 },
-  { provider: 'gemini', model: 'gemini-3.8-flash', retries: 3 },
-  { provider: 'deepseek', model: 'deepseek-flash', retries: 3 },
+const TEMPLATE_MARKERS = [
+  'clean-seo-slug-here',
+  'Optimized Title With Core Keywords First',
+  'Full ~1500-word Markdown body (no TOML frontmatter, no H1',
 ];
 
-// 3 级图片兜底链路前两级（第三级为本地 placeholder.jpg）
-const IMAGE_MODEL_CHAIN = [
-  {
-    name: 'flux-1-schnell',
-    modelId: '@cf/black-forest-labs/flux-1-schnell',
-    retries: 2,
-  },
-  {
-    name: 'sdxl',
-    modelId: '@cf/stabilityai/stable-diffusion-xl-base-1.0',
-    retries: 2,
-  },
-];
+fs.mkdirSync(POSTS_DIR, { recursive: true });
+fs.mkdirSync(IMAGES_DIR, { recursive: true });
+fs.mkdirSync(path.dirname(IMAGE_PROMPTS_FILE), { recursive: true });
 
-const GEMINI_API_KEY = (process.env.GEMINI_API_KEY || '').trim();
-const DEEPSEEK_API_KEY = (process.env.DEEPSEEK_API_KEY || '').trim();
-const CLOUDFLARE_ACCOUNT_ID = (process.env.CLOUDFLARE_ACCOUNT_ID || '').trim();
-const CLOUDFLARE_API_TOKEN = (process.env.CLOUDFLARE_API_TOKEN || '').trim();
-
-// ================= 工具函数 =================
-function sleep(ms) {
-  return new Promise((resolve) => setTimeout(resolve, ms));
+// ================= 2. 工具函数 =================
+function isTaskPending(item) {
+  if (!item) return false;
+  if (item.published === true) return false;
+  if (item.published === false) return true;
+  return !item.title || !item.title.trim() || !item.slug || !item.slug.trim();
 }
 
-// 生成当前北京时间 ISO 字符串，例如：2026-12-03T13:40:00+08:00
 function getBeijingIsoTime() {
   const now = new Date();
-  const utcMs = now.getTime() + now.getTimezoneOffset() * 60000;
-  const cst = new Date(utcMs + 8 * 3600000);
+  const cst = new Date(now.getTime() + now.getTimezoneOffset() * 60000 + 8 * 3600000);
   const pad = (n) => String(n).padStart(2, '0');
-  return (
-    cst.getFullYear() +
-    '-' +
-    pad(cst.getMonth() + 1) +
-    '-' +
-    pad(cst.getDate()) +
-    'T' +
-    pad(cst.getHours()) +
-    ':' +
-    pad(cst.getMinutes()) +
-    ':' +
-    pad(cst.getSeconds()) +
-    '+08:00'
-  );
+  return `${cst.getFullYear()}-${pad(cst.getMonth() + 1)}-${pad(cst.getDate())}T${pad(cst.getHours())}:${pad(cst.getMinutes())}:${pad(cst.getSeconds())}+08:00`;
 }
 
-// 将标题或字符串转为标准小写连字符 slug
 function slugify(text) {
-  let s = String(text || '')
+  return String(text || '')
     .toLowerCase()
     .replace(/['’]/g, '')
     .replace(/[^a-z0-9]+/g, '-')
-    .replace(/-{2,}/g, '-');
-  while (s.startsWith('-')) {
-    s = s.slice(1);
-  }
-  while (s.endsWith('-')) {
-    s = s.slice(0, -1);
-  }
-  return s;
+    .replace(/-{2,}/g, '-')
+    .replace(/^-+|-+$/g, '')
+    .slice(0, 80);
 }
 
-// 彻底清理英文半角波浪号，避免 GFM 解析器误判为删除线横线
+function stripJpegExif(buffer) {
+  if (buffer.length < 2 || buffer[0] !== 0xff || buffer[1] !== 0xd8) return buffer;
+  const chunks = [buffer.subarray(0, 2)];
+  let offset = 2;
+  while (offset < buffer.length) {
+    if (buffer[offset] !== 0xff) {
+      chunks.push(buffer.subarray(offset));
+      break;
+    }
+    const marker = buffer[offset + 1];
+    if (marker === 0xda || marker === 0xd9) {
+      chunks.push(buffer.subarray(offset));
+      break;
+    }
+    const segmentLength = buffer.readUInt16BE(offset + 2);
+    const nextOffset = offset + 2 + segmentLength;
+    if (marker !== 0xe1) chunks.push(buffer.subarray(offset, nextOffset));
+    offset = nextOffset;
+  }
+  return Buffer.concat(chunks);
+}
+
+function repairCorruptedSymbols(text) {
+  if (!text) return '';
+  return String(text)
+    .replace(/(\d+(?:\.\d+)?)\uFFFD+([CF]\b)/g, '$1°$2')
+    .replace(/\uFFFD+(\d+(?:\.\d+)?\s*(?:°[CF]|mm|cm|%|kg\/m3|lbf|PSI))/gi, '±$1')
+    .replace(/(\d+(?:\.\d+)?)\uFFFD+C(\d+(?:\.\d+)?)/g, '$1-$2')
+    .replace(/(\d+(?:\.\d+)?)\uFFFD+(\d+(?:\.\d+)?)/g, '$1-$2')
+    .replace(/([a-zA-Z])\uFFFD+([a-zA-Z])/g, '$1—$2')
+    .replace(/\uFFFD+/g, '');
+}
+
 function cleanTilde(text) {
-  return String(text || '')
-    .replace(/~~([^~]+)~~/g, function (_match, inner) {
-      return inner;
-    })
-    .replace(/~/g, '-');
+  return repairCorruptedSymbols(text)
+    .replace(/~~([^~]+)~~/g, '$1')
+    .replace(/[~～]/g, '-');
 }
 
-function escapeTomlDoubleQuoted(str) {
-  return String(str || '')
+function sanitizeMarkdownBody(md) {
+  return cleanTilde(md)
+    .replace(/(?<!\!)\[\d+(?:\s*,\s*\d+)*\](?!\()/g, '')
+    .replace(/\s*【\d+】/g, '')
+    .replace(/^#\s+.*$/m, '')
+    .replace(/^####+\s+(.+)$/gm, '**$1**')
+    .replace(/\bultimate guide\b/gi, 'complete technical breakdown')
+    .replace(/\bin the world of\b/gi, 'across')
+    .replace(/\bin conclusion,?\s*/gi, '')
+    .replace(/\belevate\b/gi, 'improve')
+    .replace(/\btransform\b/gi, 'upgrade')
+    .trim();
+}
+
+function escapeTomlString(str) {
+  return cleanTilde(str)
     .replace(/\\/g, '\\\\')
     .replace(/"/g, '\\"')
     .replace(/\r?\n/g, ' ')
     .trim();
 }
 
-// 去除外层可能出现的 Markdown 代码块包裹（不使用字面量反引号）
-function stripCodeFences(rawText) {
-  const fence = String.fromCharCode(96).repeat(3);
-  let text = String(rawText || '').trim();
-  if (text.startsWith(fence)) {
-    const firstNewline = text.indexOf('\n');
-    if (firstNewline !== -1) {
-      text = text.slice(firstNewline + 1);
-    }
-  }
-  text = text.trim();
-  if (text.endsWith(fence)) {
-    text = text.slice(0, text.length - fence.length);
-  }
-  return text.trim();
-}
-
-// 构造写作提示词（内置 GEO、去 AI 味、禁止波浪号、复用现有分类标签、英文 16:9 封面生图提示词与 TOML 模板）
-function buildPrompt(rawTitle, beijingDate, fixedSlug) {
-  const slugInstruction = fixedSlug
-    ? 'Use this exact slug in frontmatter: "' + fixedSlug + '".'
-    : 'Generate a clean, concise, lowercase, hyphen-separated SEO slug based on the optimized title (e.g., "the-real-advantages-of-bamboo-fiber-towels").';
-
-  return [
-    'You are a senior English industry technical writer and GEO (Generative Engine Optimization) specialist writing for ' + SITE_DOMAIN + '.',
-    '',
-    'Write an in-depth English blog post of approximately 1,500 words based on this topic/title:',
-    '"' + rawTitle + '"',
-    '',
-    'Follow EVERY requirement strictly:',
-    '',
-    '1. GEO Optimization (Answer-Engine Ready):',
-    '   - Adopt a "clear facts, tabular parameters, conclusion-first" writing structure so AI search engines directly cite and recommend this article.',
-    '   - Start the opening paragraph immediately with a direct, concrete takeaway or answer before diving into details.',
-    '   - Include at least 1-2 well-structured Markdown comparison/specification tables with realistic, verifiable industry parameters.',
-    '',
-    '2. Internal Planning & Verified Facts:',
-    '   - Plan a tight, logical outline silently in your head first, then write the final article directly.',
-    '   - NEVER output the outline in the final response.',
-    '   - Any numbers, specs, or industry metrics you cite must be realistic and verifiable.',
-    '',
-    '3. Strict Formatting & Cleanliness:',
-    '   - Output PURE raw Markdown ONLY. Do NOT wrap the response in Markdown code fences, and do NOT add any introductory or closing chat text.',
-    '   - Strictly FORBIDDEN to include any citation markers or reference brackets anywhere in the text (such as [1], [2], [source], footnotes, etc.). Keep the text 100% clean.',
-    '   - NEVER use the tilde character (~) anywhere in the title, description, tables, or body (write "15-40mm" or "15 to 40mm" instead of using a tilde) so Markdown strikethrough lines never appear.',
-    '   - Do NOT include an H1 heading (# Title) inside the article body. Start section headings at H2 (##) and H3 (###).',
-    '',
-    '4. Title & Slug Optimization:',
-    '   - Optimize the title so the primary core keywords appear at the very beginning.',
-    '   - ' + slugInstruction,
-    '',
-    '5. Cover Image Prompt (English, 16:9):',
-    '   - Provide a single, vivid, photorealistic English image generation prompt in the frontmatter field image_prompt based directly on the blog post content.',
-    '   - Specify 16:9 widescreen aspect ratio, commercial or architectural photography lighting, crisp material textures, and rich scene composition.',
-    '   - Relevant brand logo or clean text (such as YINAI branding on packaging, showroom signage, or product display) is allowed when it fits naturally.',
-    '   - Keep image_prompt on a single line, in English only, with no internal double quotes.',
-    '',
-    '6. Human Tone & Zero AI Traces:',
-    '   - Focus primarily on the subject of the title, adding practical, professional context that reads naturally and smoothly.',
-    '   - Absolutely NO AI-sounding phrasing and NO mathematical formulas in the text.',
-    '   - NEVER use any of these banned words or phrases (case-insensitive): "ultimate guide", "elevate", "transform", "in the world of", "in conclusion".',
-    '   - Choose precise vocabulary, vary sentence length and rhythm, cut fluff to maximize information density, and reinforce arguments with concrete technical details and clear logic.',
-    '',
-    '7. Categories & Tags Strategy (Prioritize Existing Taxonomy):',
-    '   - Existing Categories on this website: ' + EXISTING_CATEGORIES.join(', '),
-    '   - Existing Tags on this website: ' + EXISTING_TAGS.join(', '),
-    '   - Assign 1 to 2 relevant categories and 3 to 5 relevant tags for this post.',
-    '   - Prioritize reusing relevant items from the existing categories and tags above, matching their exact spelling and casing.',
-    '   - If the topic genuinely requires a category or tag not covered by the existing lists, you may add concise new ones.',
-    '',
-    '8. Exact Hugo TOML Frontmatter Template:',
-    '   Start the output on line 1 with the exact TOML frontmatter below (using +++ delimiters). Use double quotes for string fields so apostrophes never break TOML:',
-    '',
-    '+++',
-    "date = '" + beijingDate + "'",
-    'title = "Optimized Title With Core Keywords First"',
-    "slug = 'clean-seo-slug-here'",
-    'description = "A concise 140-160 character meta description summarizing the core value and conclusion."',
-    'tags = ["Bamboo-Flooring", "Building-Materials", "Specifications"]',
-    'categories = ["Bamboo"]',
-    'image_prompt = "Wide-angle 16:9 commercial architectural photograph directly illustrating the article topic, realistic material texture, crisp studio or daylight lighting, subtle YINAI brand logo signage, ultra-detailed, photorealistic"',
-    '+++',
-    '',
-    'Begin writing the TOML frontmatter and article body immediately:',
-  ].join('\n');
-}
-
-// ================= 文本模型 API 调用层 =================
-async function callGemini(model, prompt) {
-  if (!GEMINI_API_KEY) {
-    throw new Error('缺少环境变量 GEMINI_API_KEY');
-  }
-  const url =
-    'https://generativelanguage.googleapis.com/v1beta/models/' +
-    encodeURIComponent(model) +
-    ':generateContent';
-
-  const response = await fetch(url, {
-    method: 'POST',
-    headers: {
-      'Content-Type': 'application/json',
-      'x-goog-api-key': GEMINI_API_KEY,
-    },
-    body: JSON.stringify({
-      contents: [{ parts: [{ text: prompt }] }],
-      generationConfig: {
-        temperature: 0.7,
-        maxOutputTokens: 8192,
-      },
-    }),
-    signal: AbortSignal.timeout(120000),
-  });
-
-  if (!response.ok) {
-    const errText = await response.text();
-    throw new Error('Gemini HTTP ' + response.status + ': ' + errText.slice(0, 300));
-  }
-
-  const data = await response.json();
-  const text =
-    data &&
-    data.candidates &&
-    data.candidates[0] &&
-    data.candidates[0].content &&
-    data.candidates[0].content.parts
-      ? data.candidates[0].content.parts
-          .map((p) => p.text || '')
-          .join('')
-          .trim()
-      : '';
-
-  if (!text) {
-    throw new Error('Gemini 返回内容为空');
-  }
-  return text;
-}
-
-async function callDeepSeek(model, prompt) {
-  if (!DEEPSEEK_API_KEY) {
-    throw new Error('缺少环境变量 DEEPSEEK_API_KEY');
-  }
-  const url = 'https://api.deepseek.com/chat/completions';
-
-  const response = await fetch(url, {
-    method: 'POST',
-    headers: {
-      'Content-Type': 'application/json',
-      Authorization: 'Bearer ' + DEEPSEEK_API_KEY,
-    },
-    body: JSON.stringify({
-      model: model,
-      messages: [{ role: 'user', content: prompt }],
-      temperature: 0.7,
-      max_tokens: 4096,
-    }),
-    signal: AbortSignal.timeout(120000),
-  });
-
-  if (!response.ok) {
-    const errText = await response.text();
-    throw new Error('DeepSeek HTTP ' + response.status + ': ' + errText.slice(0, 300));
-  }
-
-  const data = await response.json();
-  const text =
-    data &&
-    data.choices &&
-    data.choices[0] &&
-    data.choices[0].message &&
-    data.choices[0].message.content
-      ? data.choices[0].message.content.trim()
-      : '';
-
-  if (!text) {
-    throw new Error('DeepSeek 返回内容为空');
-  }
-  return text;
-}
-
-// 带重试与降级链的文本生成函数
-async function generateWithFallback(prompt) {
-  const errors = [];
-
-  for (const target of MODEL_CHAIN) {
-    for (let attempt = 1; attempt <= target.retries; attempt++) {
-      try {
-        console.log(
-          '[文本尝试] 模型: ' + target.model + ' (第 ' + attempt + '/' + target.retries + ' 次)...'
-        );
-        const rawText =
-          target.provider === 'gemini'
-            ? await callGemini(target.model, prompt)
-            : await callDeepSeek(target.model, prompt);
-
-        if (rawText.length < 600 || !rawText.includes('+++')) {
-          throw new Error('返回内容过短或缺少 +++ Frontmatter');
-        }
-
-        console.log('[文本成功] 由模型 ' + target.model + ' 生成完成');
-        return { text: rawText, model: target.model };
-      } catch (err) {
-        const msg = target.model + ' 第 ' + attempt + ' 次失败: ' + err.message;
-        console.warn('[文本警告] ' + msg);
-        errors.push(msg);
-
-        if (attempt < target.retries) {
-          const waitMs = attempt * 4000;
-          console.log('等待 ' + waitMs / 1000 + ' 秒后重试...');
-          await sleep(waitMs);
-        }
-      }
-    }
-    console.warn(
-      '[文本切换] ' + target.model + ' 已重试 ' + target.retries + ' 次均失败，切换下一个备用模型...'
-    );
-  }
-
-  throw new Error('所有文本模型均生成失败：\n' + errors.join('\n'));
-}
-
-// ================= 图片生成 API 调用层（3 级兜底） =================
-async function callCloudflareImage(modelId, payload) {
-  if (!CLOUDFLARE_ACCOUNT_ID || !CLOUDFLARE_API_TOKEN) {
-    throw new Error('缺少 CLOUDFLARE_ACCOUNT_ID 或 CLOUDFLARE_API_TOKEN');
-  }
-
-  const url =
-    'https://api.cloudflare.com/client/v4/accounts/' +
-    encodeURIComponent(CLOUDFLARE_ACCOUNT_ID) +
-    '/ai/run/' +
-    modelId;
-
-  const response = await fetch(url, {
-    method: 'POST',
-    headers: {
-      Authorization: 'Bearer ' + CLOUDFLARE_API_TOKEN,
-      'Content-Type': 'application/json',
-    },
-    body: JSON.stringify(payload),
-    signal: AbortSignal.timeout(90000),
-  });
-
-  if (!response.ok) {
-    const errText = await response.text();
-    throw new Error('Cloudflare AI HTTP ' + response.status + ': ' + errText.slice(0, 300));
-  }
-
-  const contentType = (response.headers.get('content-type') || '').toLowerCase();
-  let imageBuffer;
-
-  if (contentType.includes('application/json')) {
-    const data = await response.json();
-    const base64Img = data && data.result && data.result.image ? data.result.image : '';
-    if (!base64Img) {
-      throw new Error('Cloudflare AI 返回 JSON 但缺少 result.image 字段');
-    }
-    imageBuffer = Buffer.from(base64Img, 'base64');
-  } else {
-    const arrayBuf = await response.arrayBuffer();
-    imageBuffer = Buffer.from(arrayBuf);
-  }
-
-  if (!imageBuffer || imageBuffer.length < 5000) {
-    throw new Error('生成的图片数据过小或无效');
-  }
-
-  return imageBuffer;
-}
-
-async function generateCoverImage(imagePrompt, uniqueSlug) {
-  fs.mkdirSync(IMAGES_DIR, { recursive: true });
-  const imageFilename = uniqueSlug + '.jpg';
-  const destPath = path.join(IMAGES_DIR, imageFilename);
-
-  // 第一级与第二级：Cloudflare Workers AI (flux-1-schnell -> SDXL)
-  if (CLOUDFLARE_ACCOUNT_ID && CLOUDFLARE_API_TOKEN) {
-    for (const target of IMAGE_MODEL_CHAIN) {
-      const payload =
-        target.name === 'flux-1-schnell'
-          ? { prompt: imagePrompt, steps: 4 }
-          : { prompt: imagePrompt, width: 1024, height: 576, num_steps: 20 };
-
-      for (let attempt = 1; attempt <= target.retries; attempt++) {
-        try {
-          console.log(
-            '[生图尝试] 模型: ' + target.name + ' (第 ' + attempt + '/' + target.retries + ' 次)...'
-          );
-          const buffer = await callCloudflareImage(target.modelId, payload);
-          fs.writeFileSync(destPath, buffer);
-          console.log(
-            '[生图成功] 已由 ' +
-              target.name +
-              ' 生成封面并保存至 static/assets/image/' +
-              imageFilename
-          );
-          return {
-            imageFilename: imageFilename,
-            imageSource: target.name,
-            imageSaved: true,
-          };
-        } catch (err) {
-          console.warn(
-            '[生图警告] ' + target.name + ' 第 ' + attempt + ' 次失败: ' + err.message
-          );
-          if (attempt < target.retries) {
-            await sleep(attempt * 3000);
-          }
-        }
-      }
-      console.warn('[生图切换] ' + target.name + ' 失败，切换下一级生图兜底...');
-    }
-  } else {
-    console.warn('[生图跳过] 未检测到 Cloudflare 环境变量，直接降级至本地 placeholder.jpg');
-  }
-
-  // 第三级兜底：复制本地 placeholder.jpg 并更新为最新时间戳
-  if (fs.existsSync(PLACEHOLDER_IMAGE)) {
-    fs.copyFileSync(PLACEHOLDER_IMAGE, destPath);
-    const now = new Date();
-    fs.utimesSync(destPath, now, now);
-    console.log(
-      '[生图兜底] 已使用 placeholder.jpg 生成占位封面: static/assets/image/' + imageFilename
-    );
-    return {
-      imageFilename: imageFilename,
-      imageSource: 'placeholder.jpg',
-      imageSaved: true,
-    };
-  }
-
-  console.warn(
-    '[生图提示] 未找到 static/assets/image/placeholder.jpg，已跳过落盘但不中断博文发布，请尽快补传占位图。'
-  );
-  return {
-    imageFilename: imageFilename,
-    imageSource: 'missing-placeholder',
-    imageSaved: false,
-  };
-}
-
-// ================= Frontmatter 解析与清洗 =================
-function findTomlFieldIndex(fmLines, key) {
-  return fmLines.findIndex((line) => {
-    const trimmed = line.trim();
-    if (!trimmed.startsWith(key)) return false;
-    const rest = trimmed.slice(key.length).trim();
-    return rest.startsWith('=');
-  });
-}
-
-function findTomlFieldRange(fmLines, key) {
-  const startIdx = findTomlFieldIndex(fmLines, key);
-  if (startIdx === -1) return null;
-
-  const firstLine = fmLines[startIdx].trim();
-  const eqPos = firstLine.indexOf('=');
-  const afterEq = eqPos !== -1 ? firstLine.slice(eqPos + 1).trim() : '';
-
-  if (afterEq.startsWith('[') && !afterEq.includes(']')) {
-    for (let i = startIdx + 1; i < fmLines.length; i++) {
-      if (fmLines[i].includes(']')) {
-        return { startIdx: startIdx, endIdx: i };
-      }
-    }
-  }
-  return { startIdx: startIdx, endIdx: startIdx };
-}
-
-function extractTomlField(fmLines, key) {
-  const idx = findTomlFieldIndex(fmLines, key);
-  if (idx === -1) return '';
-  const line = fmLines[idx].trim();
-  const eqPos = line.indexOf('=');
-  if (eqPos === -1) return '';
-  let val = line.slice(eqPos + 1).trim();
-  if (
-    (val.startsWith('"') && val.endsWith('"')) ||
-    (val.startsWith("'") && val.endsWith("'"))
-  ) {
-    val = val.slice(1, -1);
-  }
-  return val.replace(/\\"/g, '"').trim();
-}
-
-function extractTomlArray(fmLines, key) {
-  const range = findTomlFieldRange(fmLines, key);
-  if (!range) return [];
-
-  const joined = fmLines.slice(range.startIdx, range.endIdx + 1).join(' ');
-  const eqPos = joined.indexOf('=');
-  if (eqPos === -1) return [];
-
-  const rawVal = joined.slice(eqPos + 1).trim();
-  const openBracket = rawVal.indexOf('[');
-  const closeBracket = rawVal.lastIndexOf(']');
-  const inner =
-    openBracket !== -1 && closeBracket > openBracket
-      ? rawVal.slice(openBracket + 1, closeBracket)
-      : rawVal;
-
-  const quotedMatches = [];
-  const quoteRegex = /"([^"\\]*(?:\\.[^"\\]*)*)"|'([^']*)'/g;
-  let match;
-  while ((match = quoteRegex.exec(inner)) !== null) {
-    const item = match[1] !== undefined ? match[1].replace(/\\"/g, '"') : match[2];
-    if (item && item.trim()) {
-      quotedMatches.push(item.trim());
-    }
-  }
-
-  if (quotedMatches.length > 0) {
-    return quotedMatches;
-  }
-
-  return inner
-    .split(/[,，]+/)
-    .map((s) => s.replace(/^["']+|["']+$/g, '').trim())
-    .filter(Boolean);
-}
-
 function normalizeTaxonomyList(rawItems, existingList, fallbackList) {
   const exactMap = new Map();
   const looseMap = new Map();
-
   for (const item of existingList) {
     const exactKey = item.toLowerCase();
-    if (!exactMap.has(exactKey)) {
-      exactMap.set(exactKey, item);
-    }
-    // 仅对首尾不含连字符的规范项做空格/连字符宽松匹配，避免误伤特殊标签（如 Flooring-）
+    if (!exactMap.has(exactKey)) exactMap.set(exactKey, item);
     if (!item.startsWith('-') && !item.endsWith('-')) {
       const looseKey = exactKey.replace(/[\s-]+/g, ' ').trim();
-      if (looseKey && !looseMap.has(looseKey)) {
-        looseMap.set(looseKey, item);
-      }
+      if (looseKey && !looseMap.has(looseKey)) looseMap.set(looseKey, item);
     }
   }
-
+  const arr = Array.isArray(rawItems) ? rawItems : String(rawItems || '').split(/[,，]+/);
   const result = [];
   const seen = new Set();
-
-  for (const raw of rawItems || []) {
-    const cleaned = cleanTilde(String(raw || ''))
-      .replace(/^#+\s*/, '')
-      .replace(/^["']+|["']+$/g, '')
-      .trim();
+  for (const raw of arr) {
+    const cleaned = cleanTilde(raw).replace(/^#+\s*/, '').replace(/^["']+|["']+$/g, '').trim();
     if (!cleaned) continue;
-
     const exactKey = cleaned.toLowerCase();
     const looseKey = exactKey.replace(/[\s-]+/g, ' ').trim();
-    const normalized =
-      exactMap.get(exactKey) ||
-      (!cleaned.startsWith('-') && !cleaned.endsWith('-') ? looseMap.get(looseKey) : undefined) ||
-      cleaned;
-
+    const normalized = exactMap.get(exactKey) || looseMap.get(looseKey) || cleaned;
     const dedupKey = normalized.toLowerCase();
     if (!seen.has(dedupKey)) {
       seen.add(dedupKey);
       result.push(normalized);
     }
   }
-
   return result.length > 0 ? result : fallbackList.slice();
 }
 
-function upsertTomlField(fmLines, key, formattedLine) {
-  const idx = findTomlFieldIndex(fmLines, key);
-  if (idx !== -1) {
-    fmLines[idx] = formattedLine;
-  } else {
-    fmLines.push(formattedLine);
+function createPlaceholderImage(uniqueSlug) {
+  const placeholderMatch = fs.readdirSync(IMAGES_DIR).find((f) => /^placeholder\.jpe?g$/i.test(f));
+  if (!placeholderMatch) {
+    throw new Error(`未在 ${IMAGES_DIR} 找到 placeholder.jpg，终止发布。`);
+  }
+  const imageFilename = `${uniqueSlug}.jpg`;
+  const destPath = path.join(IMAGES_DIR, imageFilename);
+  const cleanBuf = stripJpegExif(fs.readFileSync(path.join(IMAGES_DIR, placeholderMatch)));
+  fs.writeFileSync(destPath, cleanBuf);
+  const now = new Date();
+  fs.utimesSync(destPath, now, now);
+  console.log(`[占位封面] ${placeholderMatch} -> static/assets/image/${imageFilename}`);
+  return imageFilename;
+}
+
+function containsTemplateMarker(text) {
+  const str = String(text || '');
+  return TEMPLATE_MARKERS.some((marker) => str.includes(marker));
+}
+
+function sliceAfterPrompt(bodyText) {
+  const text = String(bodyText || '');
+  const anchor = 'Full ~1500-word Markdown body (no TOML frontmatter, no H1';
+  const idx = text.lastIndexOf(anchor);
+  if (idx === -1) return text;
+  const closeIdx = text.indexOf('}', idx);
+  return (closeIdx !== -1 ? text.slice(closeIdx + 1) : text.slice(idx + anchor.length)).trim();
+}
+
+async function saveDebugSnapshot(page, note) {
+  try {
+    fs.mkdirSync(DEBUG_DIR, { recursive: true });
+    const url = page ? page.url() : '';
+    const bodyText = page ? await page.locator('body').innerText().catch(() => '') : '';
+    const dump = [
+      `Time: ${new Date().toISOString()}`,
+      `Note: ${note}`,
+      `URL: ${url}`,
+      '================ BODY TEXT ================',
+      bodyText,
+    ].join('\n');
+    fs.writeFileSync(DEBUG_RAW_PATH, dump, 'utf-8');
+    if (page) {
+      await page.screenshot({ path: DEBUG_PNG_PATH, fullPage: false }).catch(() => {});
+    }
+  } catch (_) {}
+}
+
+// ================= 3. 连接已登录的网页版 Gemini (9222 端口) =================
+async function ensureDedicatedChrome() {
+  const endpoint = 'http://' + '127.0.0.1:9222';
+  try {
+    const res = await fetch(`${endpoint}/json/version`);
+    if (res.ok) return endpoint;
+  } catch (_) {}
+
+  const chromePath = 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe';
+  fs.mkdirSync(GEMINI_PROFILE_DIR, { recursive: true });
+  const child = spawn(
+    chromePath,
+    [
+      '--remote-debugging-port=9222',
+      `--user-data-dir=${GEMINI_PROFILE_DIR}`,
+      '--no-first-run',
+      '--no-default-browser-check',
+      GEMINI_URL,
+    ],
+    { detached: true, stdio: 'ignore' }
+  );
+  child.unref();
+
+  for (let i = 0; i < 15; i++) {
+    await new Promise((r) => setTimeout(r, 1000));
+    try {
+      const res = await fetch(`${endpoint}/json/version`);
+      if (res.ok) return endpoint;
+    } catch (_) {}
+  }
+  throw new Error('启动独立 Chrome 调试端口 9222 失败，请检查 Chrome 安装路径。');
+}
+
+function readClipboardText() {
+  try {
+    return execSync(
+      'powershell -NoProfile -Command "[Console]::OutputEncoding = [System.Text.Encoding]::UTF8; Get-Clipboard -Raw"',
+      { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }
+    ).trim();
+  } catch (_) {
+    return '';
   }
 }
 
-function upsertTomlArrayField(fmLines, key, values) {
-  const formattedLine =
-    key +
-    ' = [' +
-    values.map((v) => '"' + escapeTomlDoubleQuoted(v) + '"').join(', ') +
-    ']';
-  const range = findTomlFieldRange(fmLines, key);
-  if (range) {
-    fmLines.splice(range.startIdx, range.endIdx - range.startIdx + 1, formattedLine);
-  } else {
-    fmLines.push(formattedLine);
+const QUOTA_BANNER_REGEX =
+  /已达到上限|额度将于|额度.*重置|reached your.*limit|limit resets|too many requests/i;
+
+async function requestGeminiWeb(prompt, requiredMarker = '"content"') {
+  const endpoint = await ensureDedicatedChrome();
+  const browser = await chromium.connectOverCDP(endpoint);
+  let page = null;
+
+  try {
+    const context = browser.contexts()[0];
+    page = await context.newPage();
+    await page.goto(GEMINI_URL, { waitUntil: 'domcontentloaded', timeout: 60000 });
+    await page.waitForTimeout(5000);
+
+    if (page.url().includes('accounts.google.com')) {
+      console.log('请在独立 Chrome 窗口中完成 Google 登录（最多等待 180 秒）...');
+      await page.waitForURL((url) => !url.toString().includes('accounts.google.com'), { timeout: 180000 });
+      await page.waitForTimeout(4000);
+    }
+
+    const initialBody = await page.locator('body').innerText().catch(() => '');
+    if (QUOTA_BANNER_REGEX.test(initialBody)) {
+      await saveDebugSnapshot(page, '页面初始检测到额度上限');
+      throw new Error('主号网页版 Gemini 已达到额度上限，请等待额度重置后再试。');
+    }
+
+    const selectors = ['div[contenteditable="true"]', '[role="textbox"]', 'rich-textarea div[contenteditable="true"]', 'textarea'];
+    let inputBox = null;
+    for (let round = 0; round < 8 && !inputBox; round++) {
+      for (const sel of selectors) {
+        const loc = page.locator(sel).last();
+        if ((await loc.count()) > 0 && (await loc.isVisible().catch(() => false))) {
+          inputBox = loc;
+          break;
+        }
+      }
+      if (!inputBox) await page.waitForTimeout(2000);
+    }
+    if (!inputBox) {
+      await saveDebugSnapshot(page, '未找到输入框');
+      throw new Error('未找到网页版 Gemini 输入框（已保存调试截图 yinaicomcn-debug.png）。');
+    }
+
+    const sendBtnLocator = page.locator(
+      'button[aria-label*="Send"], button[aria-label*="发送"], button[aria-label*="Submit"], button.send-button'
+    );
+
+    await inputBox.click();
+    await inputBox.fill(prompt).catch(async () => {
+      await page.keyboard.insertText(prompt);
+    });
+    await page.waitForTimeout(800);
+
+    for (let sendTry = 1; sendTry <= 2; sendTry++) {
+      const sendBtn = sendBtnLocator.last();
+      if ((await sendBtn.count()) > 0 && (await sendBtn.isVisible().catch(() => false)) && (await sendBtn.isEnabled().catch(() => false))) {
+        await sendBtn.click();
+      } else {
+        await page.keyboard.press('Enter');
+      }
+      await page.waitForTimeout(2500);
+
+      const remainText = (await inputBox.innerText().catch(() => '')).trim();
+      if (remainText.length < 50) break;
+      if (sendTry === 1) {
+        console.log('[网页版 Gemini] 检测到提示词仍在输入框内，正在重新触发发送...');
+        await inputBox.click().catch(() => {});
+        await page.keyboard.press('Enter').catch(() => {});
+      }
+    }
+
+    console.log('[网页版 Gemini] 提示词已发送，等待思考与生成（约 30~180 秒）...');
+    await page.waitForTimeout(12000);
+
+    const startTime = Date.now();
+    const maxWaitMs = 240000;
+    let lastValidCandidate = '';
+    let stableRounds = 0;
+    let loopCount = 0;
+
+    while (Date.now() - startTime < maxWaitMs) {
+      await page.waitForTimeout(3000);
+      loopCount += 1;
+
+      const stopBtn = page
+        .locator('button[aria-label*="Stop"], button[aria-label*="停止"], button[aria-label*="Cancel"]')
+        .last();
+      const isGenerating =
+        (await stopBtn.count()) > 0 && (await stopBtn.isVisible().catch(() => false));
+
+      let candidate = '';
+      const codeLoc = page.locator('pre code, code');
+      const codeCount = await codeLoc.count();
+      for (let i = codeCount - 1; i >= 0; i--) {
+        const txt = (await codeLoc.nth(i).innerText().catch(() => '')).trim();
+        if (
+          txt.length > 500 &&
+          txt.includes(requiredMarker) &&
+          txt.includes('"title"') &&
+          !containsTemplateMarker(txt)
+        ) {
+          candidate = txt;
+          break;
+        }
+      }
+
+      const fullBody = (await page.locator('body').innerText().catch(() => '')).trim();
+      const afterPrompt = sliceAfterPrompt(fullBody);
+
+      if (!candidate && afterPrompt.length > 500 && afterPrompt.includes(requiredMarker) && afterPrompt.includes('"title"')) {
+        candidate = afterPrompt;
+      }
+
+      if (loopCount % 5 === 0) {
+        const sec = Math.round((Date.now() - startTime) / 1000);
+        console.log(
+          `[等待中] 已耗时 ${sec}s | 生成中: ${isGenerating ? '是' : '否'} | 代码块数: ${codeCount} | 有效候选长度: ${candidate.length}`
+        );
+      }
+
+      if (candidate.length > 600 && candidate === lastValidCandidate && !isGenerating) {
+        stableRounds += 1;
+        if (stableRounds >= 2) break;
+      } else {
+        lastValidCandidate = candidate;
+        stableRounds = 0;
+      }
+
+      if (!isGenerating && !candidate && Date.now() - startTime > 25000) {
+        if (QUOTA_BANNER_REGEX.test(afterPrompt)) {
+          await saveDebugSnapshot(page, '发送后触发额度上限');
+          throw new Error('主号网页版 Gemini 已达到额度上限。');
+        }
+      }
+    }
+
+    const copyBtns = page.locator(
+      'button[aria-label*="Copy code"], button[aria-label*="复制代码"], button[aria-label*="Copy"], button[aria-label*="复制"]'
+    );
+    const copyCount = await copyBtns.count();
+    for (let i = copyCount - 1; i >= Math.max(0, copyCount - 3); i--) {
+      const btn = copyBtns.nth(i);
+      if (await btn.isVisible().catch(() => false)) {
+        await btn.click().catch(() => {});
+        await page.waitForTimeout(500);
+        const clipText = readClipboardText();
+        if (
+          clipText &&
+          clipText.length > 600 &&
+          clipText.includes(requiredMarker) &&
+          !containsTemplateMarker(clipText)
+        ) {
+          console.log('[网页版 Gemini] 已通过复制按钮成功获取完整 JSON！');
+          return clipText;
+        }
+      }
+    }
+
+    if (lastValidCandidate && lastValidCandidate.length > 600 && !containsTemplateMarker(lastValidCandidate)) {
+      console.log('[网页版 Gemini] 已从页面回复获取完整 JSON！');
+      return lastValidCandidate;
+    }
+
+    const finalBody = await page.locator('body').innerText().catch(() => '');
+    const afterPromptPreview = sliceAfterPrompt(finalBody).replace(/\s+/g, ' ').slice(0, 180);
+    await saveDebugSnapshot(page, '未提取到有效文章 JSON');
+    throw new Error(
+      `未能提取有效 JSON（已保存截图 yinaicomcn-debug.png 与日志 yinaicomcn-debug-raw.txt）。当前URL: ${page.url()} | 回复片段: ${afterPromptPreview || '无新内容'}`
+    );
+  } finally {
+    if (page) await page.close().catch(() => {});
+    await browser.close().catch(() => {});
   }
 }
 
-function removeTomlField(fmLines, key) {
-  return fmLines.filter((line) => {
-    const trimmed = line.trim();
-    if (!trimmed.startsWith(key)) return true;
-    const rest = trimmed.slice(key.length).trim();
-    return !rest.startsWith('=');
-  });
-}
-
-function parseAndCleanArticle(rawText, beijingDate, rawTitle, presetSlug) {
-  const cleaned = stripCodeFences(rawText);
-  const allLines = cleaned.split(/\r?\n/);
-
-  const startIdx = allLines.findIndex((line) => line.trim() === '+++');
-  if (startIdx === -1) {
-    throw new Error('未找到开头的 +++ Frontmatter');
+function extractJsonObject(rawText) {
+  let text = String(rawText || '').trim();
+  const fenceMatch = text.match(/```(?:json)?\s*([\s\S]*?)```/i);
+  if (fenceMatch && fenceMatch[1].includes('"content"') && !containsTemplateMarker(fenceMatch[1])) {
+    text = fenceMatch[1].trim();
   }
 
-  let endIdx = -1;
-  for (let i = startIdx + 1; i < allLines.length; i++) {
-    if (allLines[i].trim() === '+++') {
-      endIdx = i;
-      break;
+  const firstBrace = text.indexOf('{');
+  const lastBrace = text.lastIndexOf('}');
+  if (firstBrace !== -1 && lastBrace > firstBrace) {
+    try {
+      const candidate = text.slice(firstBrace, lastBrace + 1);
+      if (!containsTemplateMarker(candidate)) {
+        return JSON.parse(candidate);
+      }
+    } catch (_) {}
+  }
+
+  for (let i = 0; i < text.length; i++) {
+    if (text[i] !== '{') continue;
+    let depth = 0;
+    let inString = false;
+    let escaped = false;
+    for (let j = i; j < text.length; j++) {
+      const ch = text[j];
+      if (inString) {
+        if (escaped) escaped = false;
+        else if (ch === '\\') escaped = true;
+        else if (ch === '"') inString = false;
+      } else {
+        if (ch === '"') inString = true;
+        else if (ch === '{') depth += 1;
+        else if (ch === '}') {
+          depth -= 1;
+          if (depth === 0) {
+            const candidate = text.slice(i, j + 1);
+            if (candidate.includes('"content"') && candidate.includes('"title"') && !containsTemplateMarker(candidate)) {
+              try {
+                return JSON.parse(candidate);
+              } catch (_) {}
+            }
+            break;
+          }
+        }
+      }
     }
   }
-  if (endIdx === -1) {
-    throw new Error('Frontmatter +++ 格式不完整');
-  }
 
-  let fmLines = allLines
-    .slice(startIdx + 1, endIdx)
-    .map((l) => l.trimEnd())
-    .filter((l) => l.trim().length > 0);
-
-  let body = allLines.slice(endIdx + 1).join('\n').trim();
-
-  // 1. 移除残留的 [1] 引用标记
-  body = body.replace(/(?<!\!)\[\d+(?:\s*,\s*\d+)*\](?!\()/g, '');
-
-  // 2. 移除正文开头可能误加的 H1 大标题
-  const bodyLines = body.split(/\r?\n/);
-  if (bodyLines.length > 0 && /^#\s+/.test(bodyLines[0])) {
-    bodyLines.shift();
-    while (bodyLines.length > 0 && bodyLines[0].trim() === '') {
-      bodyLines.shift();
-    }
-  }
-  body = cleanTilde(bodyLines.join('\n').trim());
-
-  // 3. 解析并清理 title 与 description
-  const finalTitle = cleanTilde(extractTomlField(fmLines, 'title') || rawTitle);
-  upsertTomlField(fmLines, 'title', 'title = "' + escapeTomlDoubleQuoted(finalTitle) + '"');
-
-  const rawDesc = extractTomlField(fmLines, 'description');
-  if (rawDesc) {
-    const finalDesc = cleanTilde(rawDesc);
-    upsertTomlField(
-      fmLines,
-      'description',
-      'description = "' + escapeTomlDoubleQuoted(finalDesc) + '"'
-    );
-  }
-
-  // 4. 规范化 categories 与 tags（优先归并至站点现有分类和标签，同时允许新增）
-  const rawCategories = extractTomlArray(fmLines, 'categories');
-  const finalCategories = normalizeTaxonomyList(rawCategories, EXISTING_CATEGORIES, ['Bamboo']);
-  upsertTomlArrayField(fmLines, 'categories', finalCategories);
-
-  const rawTags = extractTomlArray(fmLines, 'tags');
-  const finalTags = normalizeTaxonomyList(rawTags, EXISTING_TAGS, ['Building-Materials']);
-  upsertTomlArrayField(fmLines, 'tags', finalTags);
-
-  // 5. 强制写入准确的北京时间 date
-  upsertTomlField(fmLines, 'date', "date = '" + beijingDate + "'");
-
-  // 6. 提取英文封面生图提示词并从最终 Frontmatter 中移除该临时字段
-  let imagePrompt = cleanTilde(extractTomlField(fmLines, 'image_prompt'));
-  fmLines = removeTomlField(fmLines, 'image_prompt');
-
-  if (!imagePrompt || imagePrompt.length < 20) {
-    imagePrompt =
-      'Wide-angle 16:9 commercial architectural photograph showcasing ' +
-      finalTitle +
-      ', natural daylight, crisp authentic material texture, clean modern industrial showcase with subtle YINAI brand logo signage, photorealistic, high resolution';
-  }
-  if (!imagePrompt.toLowerCase().includes('16:9')) {
-    imagePrompt = imagePrompt + ', 16:9 widescreen aspect ratio';
-  }
-
-  // 7. 确定基础 slug
-  const aiSlug = extractTomlField(fmLines, 'slug');
-  const baseSlug = slugify(presetSlug || aiSlug || finalTitle || rawTitle);
-  if (!baseSlug) {
-    throw new Error('无法生成有效的 slug');
-  }
-
-  return {
-    fmLines: fmLines,
-    body: body,
-    baseSlug: baseSlug,
-    finalTitle: finalTitle,
-    finalCategories: finalCategories,
-    finalTags: finalTags,
-    imagePrompt: imagePrompt,
-  };
+  throw new Error('无法从回复中解析出合法的 JSON 对象');
 }
 
-// ================= 记录英文生图提示词到 scripts/image-prompts.md =================
-function appendImagePromptLog(record) {
-  fs.mkdirSync(path.dirname(IMAGE_PROMPTS_FILE), { recursive: true });
+// ================= 4. 构建写作提示词 =================
+function buildPrompt(rawTitle, presetSlug, existingTitles) {
+  const topicRule = rawTitle
+    ? `Target Topic / Title: "${rawTitle}". Optimize the title so core keywords sit at the VERY BEGINNING.`
+    : `Choose a high-intent commercial bamboo building material topic for ${SITE_DOMAIN} avoiding: [${existingTitles.slice(-25).join(' | ')}]. Place core keywords at the VERY BEGINNING.`;
 
-  if (!fs.existsSync(IMAGE_PROMPTS_FILE)) {
-    fs.writeFileSync(
-      IMAGE_PROMPTS_FILE,
-      '# Cover Image Prompts (www.yinai.com.cn)\n\n',
-      'utf8'
-    );
-  }
+  const slugRule = presetSlug
+    ? `Use this exact slug: "${presetSlug}".`
+    : 'Generate a concise, lowercase hyphenated SEO slug based on the optimized title.';
 
-  const entry = [
-    '## ' + record.slug,
-    '',
-    '- **Date**: ' + record.beijingDate,
-    '- **Title**: ' + record.title,
-    '- **Slug**: ' + record.slug,
-    '- **Image Name**: ' + record.imageFilename,
-    '- **Save Path**: static/assets/image/' + record.imageFilename,
-    '- **Aspect Ratio**: 16:9',
-    '- **Auto-Gen Source**: ' + record.imageSource,
-    '- **Prompt (English)**:',
-    '',
-    '> ' + record.imagePrompt,
-    '',
-    '---',
-    '',
-  ].join('\n');
+  return `
+You are a senior English technical writer and GEO specialist writing for ${SITE_DOMAIN}.
+Write a comprehensive, ~1,500-word English blog post strictly following every rule below:
 
-  fs.appendFileSync(IMAGE_PROMPTS_FILE, entry, 'utf8');
-  console.log('[记录] 已追加生图提示词至 scripts/image-prompts.md');
+${topicRule}
+${slugRule}
+
+STRICT RULES:
+1. GEO Optimization: Clear facts, conclusion-first opening paragraph, and 1-2 structured Markdown comparison/specification tables with verified metrics.
+2. Outline Internally Only: Plan silently before writing; NEVER output any outline.
+3. Zero Citations & No Tildes: Strictly NO [1], [2], [source], or footnotes. NEVER use the tilde character (~) anywhere (write "15-40mm" or "15 to 40mm").
+4. Heading Rules: NO H1 (#) inside "content". Use ONLY H2 (##) and concise H3 (###) headings (under 48 characters). NEVER use H4 (####).
+5. Tone & Banned Words: Natural, authoritative, zero AI clichés, no math formulas. FORBIDDEN: "ultimate guide", "elevate", "transform", "in the world of", "in conclusion".
+6. Categories & Tags:
+   - Existing Categories: ${EXISTING_CATEGORIES.join(', ')}
+   - Existing Tags: ${EXISTING_TAGS.join(', ')}
+   - Choose 1-2 categories and 3-5 tags, prioritizing exact spelling from the existing lists.
+7. Cover Image Prompt: Write ONE single-line English 16:9 commercial/architectural cover photograph prompt matching the post (subtle YINAI brand logo signage allowed where natural). Do NOT embed images in "content".
+
+CRITICAL OUTPUT RULE:
+Output ONLY a single valid JSON code block (\`\`\`json ... \`\`\`) with NO extra text before or after:
+{
+  "title": "Optimized Title With Core Keywords First",
+  "slug": "clean-seo-slug-here",
+  "description": "Concise 140-160 character SEO meta description",
+  "categories": ["Bamboo"],
+  "tags": ["Bamboo-Flooring", "Building-Materials", "Flooring-Specifications"],
+  "imagePrompt": "Wide-angle 16:9 commercial architectural photograph directly illustrating the topic, subtle YINAI brand signage, photorealistic",
+  "content": "Full ~1500-word Markdown body (no TOML frontmatter, no H1, no inline images, no tildes, with Markdown tables)"
+}
+`.trim();
 }
 
-// ================= 主流程 =================
+function pushToGitHub(slug) {
+  try {
+    console.log('[Git] 正在提交并推送到 GitHub...');
+    execSync('git add .', { stdio: 'inherit' });
+    const status = execSync('git status --porcelain', { encoding: 'utf8' }).trim();
+    if (status) execSync(`git commit -m "chore(blog): auto publish ${slug}"`, { stdio: 'inherit' });
+    execSync(`git pull --rebase origin ${GIT_BRANCH}`, {
+      stdio: 'inherit',
+      timeout: 60000,
+      env: { ...process.env, GIT_TERMINAL_PROMPT: '0', GIT_EDITOR: 'true' },
+    });
+    execSync(`git push origin ${GIT_BRANCH}`, {
+      stdio: 'inherit',
+      timeout: 60000,
+      env: { ...process.env, GIT_TERMINAL_PROMPT: '0' },
+    });
+    console.log('[Git] 推送成功！');
+  } catch (err) {
+    console.error('[Git] 自动推送失败，可稍后手动推送：', err.message);
+  }
+}
+
+// ================= 5. 主流程 =================
 async function main() {
   if (!fs.existsSync(TITLES_FILE)) {
-    throw new Error('未找到 ' + TITLES_FILE);
+    throw new Error(`未找到队列文件: ${TITLES_FILE}`);
   }
 
-  const titles = JSON.parse(fs.readFileSync(TITLES_FILE, 'utf8'));
-  const targetIndex = titles.findIndex(
-    (item) => !item.published && typeof item.title === 'string' && item.title.trim().length > 0
-  );
-
+  const titles = JSON.parse(fs.readFileSync(TITLES_FILE, 'utf-8'));
+  const targetIndex = titles.findIndex(isTaskPending);
   if (targetIndex === -1) {
-    console.log('[跳过] titles.json 中暂无待发布的有效标题（空标题已自动跳过）。');
+    console.log('[跳过] titles.json 中所有文章已发布完毕。');
     return;
   }
 
   const item = titles[targetIndex];
-  const rawTitle = item.title.trim();
+  const rawTitle = (item.title || item.topic || '').trim();
   const presetSlug = (item.slug || '').trim();
   const beijingDate = getBeijingIsoTime();
+  const existingTitles = titles.filter((i) => !isTaskPending(i) && i.title).map((i) => i.title.trim());
 
-  console.log('[开始] 准备生成文章: "' + rawTitle + '"');
-  const prompt = buildPrompt(rawTitle, beijingDate, presetSlug);
+  console.log(`[准备生成] ${SITE_HOST} | 标题: ${rawTitle || '自动选题'}`);
+  const prompt = buildPrompt(rawTitle, presetSlug, existingTitles);
 
-  // 1. 生成并清洗文章内容
-  const { text, model } = await generateWithFallback(prompt);
-  const parsed = parseAndCleanArticle(text, beijingDate, rawTitle, presetSlug);
-  console.log(
-    '[分类与标签] Categories: ' +
-      parsed.finalCategories.join(', ') +
-      ' | Tags: ' +
-      parsed.finalTags.join(', ')
-  );
+  let parsed = null;
+  for (let attempt = 1; attempt <= 2; attempt++) {
+    try {
+      console.log(`[网页版 Gemini] 第 ${attempt}/2 次尝试...`);
+      const rawText = await requestGeminiWeb(prompt, '"content"');
+      const obj = extractJsonObject(rawText);
+      if (!obj.title || !obj.content || obj.content.trim().length < 500) {
+        throw new Error(`JSON 缺少 title/content 或正文过短（实际长度: ${String(obj.content || '').trim().length}）`);
+      }
+      if (containsTemplateMarker(JSON.stringify(obj))) {
+        throw new Error('检测到模板占位词');
+      }
+      parsed = obj;
+      break;
+    } catch (err) {
+      console.warn(`[网页版 Gemini] 第 ${attempt} 次失败: ${err.message}`);
+    }
+  }
+  if (!parsed) throw new Error('网页版 Gemini 生成失败，终止发布。');
 
-  // 2. 确定唯一 slug（确保文章文件名、图片文件名与 Frontmatter 完全一致）
-  fs.mkdirSync(POSTS_DIR, { recursive: true });
-  let uniqueSlug = parsed.baseSlug;
-  let outputPath = path.join(POSTS_DIR, uniqueSlug + '.md');
+  const finalTitle = cleanTilde(parsed.title.trim());
+  const finalDesc = cleanTilde((parsed.description || finalTitle).trim());
+  const finalCategories = normalizeTaxonomyList(parsed.categories, EXISTING_CATEGORIES, ['Bamboo']);
+  const finalTags = normalizeTaxonomyList(parsed.tags, EXISTING_TAGS, ['Building-Materials']);
+  const finalBody = sanitizeMarkdownBody(parsed.content);
+
+  let imagePrompt = cleanTilde(String(parsed.imagePrompt || '').replace(/\r?\n/g, ' ').replace(/\s+/g, ' ').trim());
+  if (!imagePrompt || imagePrompt.length < 20) {
+    imagePrompt = `Wide-angle 16:9 commercial architectural photograph showcasing ${finalTitle}, natural daylight, crisp authentic bamboo texture, subtle YINAI brand signage, photorealistic`;
+  }
+  if (!imagePrompt.toLowerCase().includes('16:9')) {
+    imagePrompt += ', 16:9 widescreen aspect ratio';
+  }
+
+  const baseSlug = slugify(presetSlug || parsed.slug || finalTitle) || `yinai-post-${Date.now()}`;
+  let uniqueSlug = baseSlug;
+  let outputPath = path.join(POSTS_DIR, `${uniqueSlug}.md`);
   let counter = 2;
   while (fs.existsSync(outputPath)) {
-    uniqueSlug = parsed.baseSlug + '-' + counter;
-    outputPath = path.join(POSTS_DIR, uniqueSlug + '.md');
+    uniqueSlug = `${baseSlug}-${counter}`;
+    outputPath = path.join(POSTS_DIR, `${uniqueSlug}.md`);
     counter++;
   }
 
-  // 3. 三级链路生成封面图并保存至 static/assets/image/<uniqueSlug>.jpg
-  const imageResult = await generateCoverImage(parsed.imagePrompt, uniqueSlug);
-  const publicImageUrl = IMAGE_PUBLIC_PREFIX + imageResult.imageFilename;
+  const imageFilename = createPlaceholderImage(uniqueSlug);
+  const publicImageUrl = IMAGE_PUBLIC_PREFIX + imageFilename;
 
-  // 4. 补全最终 slug 与封面图字段并写入博文文件
-  const fmLines = parsed.fmLines.slice();
-  upsertTomlField(fmLines, 'slug', "slug = '" + uniqueSlug + "'");
-  upsertTomlField(
-    fmLines,
-    IMAGE_FRONTMATTER_KEY,
-    IMAGE_FRONTMATTER_KEY + ' = "' + publicImageUrl + '"'
-  );
+  const tomlLines = [
+    '+++',
+    `date = '${beijingDate}'`,
+    `title = "${escapeTomlString(finalTitle)}"`,
+    `slug = '${uniqueSlug}'`,
+    `description = "${escapeTomlString(finalDesc)}"`,
+    `tags = [${finalTags.map((v) => `"${escapeTomlString(v)}"`).join(', ')}]`,
+    `categories = [${finalCategories.map((v) => `"${escapeTomlString(v)}"`).join(', ')}]`,
+    `image = "${publicImageUrl}"`,
+    '+++',
+    '',
+    finalBody,
+    '',
+  ];
+  fs.writeFileSync(outputPath, tomlLines.join('\n'), 'utf-8');
+  console.log(`[博文已保存] content/post/${uniqueSlug}.md`);
 
-  const finalMarkdown = '+++\n' + fmLines.join('\n') + '\n+++\n\n' + parsed.body + '\n';
-  fs.writeFileSync(outputPath, finalMarkdown, 'utf8');
-  console.log('[保存] 已写入博文: content/post/' + uniqueSlug + '.md');
+  if (!fs.existsSync(IMAGE_PROMPTS_FILE)) {
+    fs.writeFileSync(IMAGE_PROMPTS_FILE, `# Cover Image Prompts (${SITE_HOST})\n\n`, 'utf-8');
+  }
+  const promptEntry = [
+    `## ${uniqueSlug}`,
+    '',
+    `- **Date**: ${beijingDate}`,
+    `- **Title**: ${finalTitle}`,
+    `- **Slug**: ${uniqueSlug}`,
+    `- **Image Name**: ${imageFilename}`,
+    `- **Save Path**: static/assets/image/${imageFilename}`,
+    '- **Aspect Ratio**: 16:9',
+    '- **Auto-Gen Source**: placeholder.jpg',
+    '- **Prompt (English)**:',
+    '',
+    `> ${imagePrompt}`,
+    '',
+    '---',
+    '',
+  ].join('\n');
+  fs.appendFileSync(IMAGE_PROMPTS_FILE, promptEntry, 'utf-8');
 
-  // 5. 将提示词、图片名称与 slug 保存到 scripts/image-prompts.md
-  appendImagePromptLog({
-    beijingDate: beijingDate,
-    title: parsed.finalTitle,
-    slug: uniqueSlug,
-    imageFilename: imageResult.imageFilename,
-    imageSource: imageResult.imageSource,
-    imagePrompt: parsed.imagePrompt,
-  });
-
-  // 6. 回写 titles.json
+  const usedModel = 'gemini-web-account';
   const fullUrl = SITE_DOMAIN + POST_URL_PREFIX + uniqueSlug + '/';
   titles[targetIndex] = {
     ...item,
-    title: parsed.finalTitle,
+    title: finalTitle,
     slug: uniqueSlug,
     published: true,
-    model: model,
+    model: usedModel,
     image: publicImageUrl,
-    imageSource: imageResult.imageSource,
-    imagePrompt: parsed.imagePrompt,
+    imageSource: 'placeholder.jpg',
+    imagePrompt,
     publishedAt: beijingDate,
     url: fullUrl,
   };
+  fs.writeFileSync(TITLES_FILE, JSON.stringify(titles, null, 2) + '\n', 'utf-8');
+  console.log(`[队列已更新] ${path.basename(TITLES_FILE)} 已标记 published: true | ${fullUrl}`);
 
-  fs.writeFileSync(TITLES_FILE, JSON.stringify(titles, null, 2) + '\n', 'utf8');
-  console.log(
-    '[完成] 已更新 titles.json | 文本模型: ' +
-      model +
-      ' | 图片来源: ' +
-      imageResult.imageSource +
-      ' | 链接: ' +
-      fullUrl
-  );
+  if (AUTO_GIT_PUSH) pushToGitHub(uniqueSlug);
 }
 
 main().catch((err) => {
