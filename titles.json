@@ -149,11 +149,14 @@
   },
   {
     "title": "Bamboo Plywood: Strength, Stability, and Sustainable Design",
-    "slug": "",
-    "published": false,
-    "model": "",
-    "publishedAt": "",
-    "url": ""
+    "slug": "bamboo-plywood-strength-stability-sustainable-design",
+    "published": true,
+    "model": "gemini-web-account",
+    "publishedAt": "2026-12-16T02:25:07+08:00",
+    "url": "https://www.yinai.com.cn/p/bamboo-plywood-strength-stability-sustainable-design/",
+    "image": "/assets/image/bamboo-plywood-strength-stability-sustainable-design.jpg",
+    "imageSource": "placeholder.jpg",
+    "imagePrompt": "Wide-angle 16:9 commercial architectural interior photograph showcasing custom cabinetry, wall paneling, and sleek conference table crafted from warm caramel cross-laminated bamboo plywood panels, natural daylight streaming through floor-to-ceiling windows, subtle YINAI architectural woodwork badge on the sample display wall, photorealistic, 8k"
   },
   {
     "title": "Bamboo Veneer: A Natural Surface Material for Furniture and Interiors",
