@@ -88,3 +88,17 @@
 > Wide-angle 16:9 commercial architectural photograph of a modern minimalist furniture workshop and interior showroom displaying laminated bamboo tabletops, vertical-grain bamboo wall paneling, stacked cross-ply bamboo boards, and flexible bamboo veneer sheets on a workbench, soft natural daylight through tall industrial windows, subtle brushed-aluminum YINAI brand logo signage mounted on a clean architectural wall, crisp grain detail, photorealistic editorial photography
 
 ---
+## bamboo-board-manufacturing-furniture-process
+
+- **Date**: 2026-12-15T21:03:53+08:00
+- **Title**: Bamboo Board Manufacturing for Furniture: Industrial Process & Specs
+- **Slug**: bamboo-board-manufacturing-furniture-process
+- **Image Name**: bamboo-board-manufacturing-furniture-process.jpg
+- **Save Path**: static/assets/image/bamboo-board-manufacturing-furniture-process.jpg
+- **Aspect Ratio**: 16:9
+- **Auto-Gen Source**: placeholder.jpg
+- **Prompt (English)**:
+
+> Wide-angle 16:9 commercial industrial photograph inside a modern bamboo panel manufacturing facility showing neatly stacked cross-laminated Moso bamboo furniture boards beside a wide-belt sander and freshly milled natural and carbonized bamboo panels, crisp architectural workshop lighting, subtle YINAI brand logo signage on the clean factory wall, ultra-sharp, photorealistic, editorial commercial photography
+
+---
