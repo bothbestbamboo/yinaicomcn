@@ -1,20 +1,5 @@
 # Cover Image Prompts (www.yinai.com.cn)
 
-## water-resistant-bamboo-flooring-kitchens-offices-retail
-
-- **Date**: 2026-12-11T05:19:48+08:00
-- **Title**: Water-Resistant Bamboo Flooring for Kitchens, Offices, and Retail Spaces
-- **Slug**: water-resistant-bamboo-flooring-kitchens-offices-retail
-- **Image Name**: water-resistant-bamboo-flooring-kitchens-offices-retail.jpg
-- **Save Path**: static/assets/image/water-resistant-bamboo-flooring-kitchens-offices-retail.jpg
-- **Aspect Ratio**: 16:9
-- **Auto-Gen Source**: flux-1-schnell
-- **Prompt (English)**:
-
-> Wide-angle 16:9 commercial architectural photograph of a modern open-plan retail showroom and adjacent coffee kitchen featuring rich natural strand-woven water-resistant bamboo flooring with crisp grain texture, natural daylight streaming through floor-to-ceiling windows, subtle YINAI wall signage in the background, ultra-detailed, photorealistic
-
----
-
 ## custom-bamboo-flooring-solutions-interior-design
 
 - **Date**: 2026-12-12T06:23:19+08:00
@@ -74,6 +59,7 @@
 > Wide-angle 16:9 commercial architectural photograph of a modern corporate atrium featuring linear caramelized bamboo ceiling panels and slatted acoustic bamboo baffles with recessed linear LED lighting, warm natural daylight streaming through floor-to-ceiling glass walls, minimalist stone reception desk with subtle brushed brass YINAI brand logo signage, ultra-sharp architectural photography, photorealistic
 
 ---
+
 ## bamboo-sheets-and-boards-furniture-interiors
 
 - **Date**: 2026-12-15T07:28:17+08:00
@@ -88,6 +74,7 @@
 > Wide-angle 16:9 commercial architectural photograph of a modern minimalist furniture workshop and interior showroom displaying laminated bamboo tabletops, vertical-grain bamboo wall paneling, stacked cross-ply bamboo boards, and flexible bamboo veneer sheets on a workbench, soft natural daylight through tall industrial windows, subtle brushed-aluminum YINAI brand logo signage mounted on a clean architectural wall, crisp grain detail, photorealistic editorial photography
 
 ---
+
 ## bamboo-board-manufacturing-furniture-process
 
 - **Date**: 2026-12-15T21:03:53+08:00
@@ -102,6 +89,7 @@
 > Wide-angle 16:9 commercial industrial photograph inside a modern bamboo panel manufacturing facility showing neatly stacked cross-laminated Moso bamboo furniture boards beside a wide-belt sander and freshly milled natural and carbonized bamboo panels, crisp architectural workshop lighting, subtle YINAI brand logo signage on the clean factory wall, ultra-sharp, photorealistic, editorial commercial photography
 
 ---
+
 ## bamboo-plywood-strength-stability-sustainable-design
 
 - **Date**: 2026-12-16T02:25:07+08:00
