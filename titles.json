@@ -159,12 +159,15 @@
     "imagePrompt": "Wide-angle 16:9 commercial architectural interior photograph showcasing custom cabinetry, wall paneling, and sleek conference table crafted from warm caramel cross-laminated bamboo plywood panels, natural daylight streaming through floor-to-ceiling windows, subtle YINAI architectural woodwork badge on the sample display wall, photorealistic, 8k"
   },
   {
-    "title": "Bamboo Veneer: A Natural Surface Material for Furniture and Interiors",
-    "slug": "",
-    "published": false,
-    "model": "",
-    "publishedAt": "",
-    "url": ""
+    "title": "Bamboo Veneer for Furniture and Interiors: Grain Types, Specs, and Applications",
+    "slug": "bamboo-veneer-furniture-interiors",
+    "published": true,
+    "model": "gemini-web-account",
+    "publishedAt": "2026-12-17T02:25:07+08:00",
+    "url": "https://www.yinai.com.cn/p/bamboo-veneer-furniture-interiors/",
+    "image": "/assets/image/bamboo-veneer-furniture-interiors.jpg",
+    "imageSource": "placeholder.jpg",
+    "imagePrompt": "Wide-angle 16:9 commercial architectural interior photograph showcasing warm carbonized vertical-grain bamboo veneer wall paneling, bespoke reception desk, and built-in cabinetry in a modern sunlit design studio, crisp natural lighting, subtle YINAI brand logo signage on a minimalist brushed metal plaque, photorealistic"
   },
   {
     "title": "Bamboo Countertops: A Stylish and Durable Choice for Modern Kitchens",

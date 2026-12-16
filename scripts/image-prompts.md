@@ -104,3 +104,17 @@
 > Wide-angle 16:9 commercial architectural interior photograph showcasing custom cabinetry, wall paneling, and sleek conference table crafted from warm caramel cross-laminated bamboo plywood panels, natural daylight streaming through floor-to-ceiling windows, subtle YINAI architectural woodwork badge on the sample display wall, photorealistic, 8k
 
 ---
+## bamboo-veneer-furniture-interiors
+
+- **Date**: 2026-12-17T02:25:07+08:00
+- **Title**: Bamboo Veneer for Furniture and Interiors: Grain Types, Specs, and Applications
+- **Slug**: bamboo-veneer-furniture-interiors
+- **Image Name**: bamboo-veneer-furniture-interiors.jpg
+- **Save Path**: static/assets/image/bamboo-veneer-furniture-interiors.jpg
+- **Aspect Ratio**: 16:9
+- **Auto-Gen Source**: placeholder.jpg
+- **Prompt (English)**:
+
+> Wide-angle 16:9 commercial architectural interior photograph showcasing warm carbonized vertical-grain bamboo veneer wall paneling, bespoke reception desk, and built-in cabinetry in a modern sunlit design studio, crisp natural lighting, subtle YINAI brand logo signage on a minimalist brushed metal plaque, photorealistic
+
+---
