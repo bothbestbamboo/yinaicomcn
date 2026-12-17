@@ -1,20 +1,5 @@
 # Cover Image Prompts (www.yinai.com.cn)
 
-## custom-bamboo-flooring-solutions-interior-design
-
-- **Date**: 2026-12-12T06:23:19+08:00
-- **Title**: Custom Bamboo Flooring Solutions for Commercial and Residential Interior Design
-- **Slug**: custom-bamboo-flooring-solutions-interior-design
-- **Image Name**: custom-bamboo-flooring-solutions-interior-design.jpg
-- **Save Path**: static/assets/image/custom-bamboo-flooring-solutions-interior-design.jpg
-- **Aspect Ratio**: 16:9
-- **Auto-Gen Source**: flux-1-schnell
-- **Prompt (English)**:
-
-> Wide-angle 16:9 commercial architectural photograph of a modern boutique hotel lobby featuring custom wide-plank strand-woven bamboo flooring in warm carbonized oak tones, crisp natural daylight highlighting the fine linear grain texture, minimalist seating, and subtle YINAI brushed brass signage on the reception counter, photorealistic, ultra-detailed
-
----
-
 ## bamboo-wall-panels-natural-interior-upgrades
 
 - **Date**: 2026-12-13T05:01:50+08:00
@@ -104,6 +89,7 @@
 > Wide-angle 16:9 commercial architectural interior photograph showcasing custom cabinetry, wall paneling, and sleek conference table crafted from warm caramel cross-laminated bamboo plywood panels, natural daylight streaming through floor-to-ceiling windows, subtle YINAI architectural woodwork badge on the sample display wall, photorealistic, 8k
 
 ---
+
 ## bamboo-veneer-furniture-interiors
 
 - **Date**: 2026-12-17T02:25:07+08:00
