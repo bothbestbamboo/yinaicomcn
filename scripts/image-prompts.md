@@ -1,20 +1,5 @@
 # Cover Image Prompts (www.yinai.com.cn)
 
-## bamboo-wall-panels-natural-interior-upgrades
-
-- **Date**: 2026-12-13T05:01:50+08:00
-- **Title**: Bamboo Wall Panels: A Natural Way to Upgrade Interior Spaces
-- **Slug**: bamboo-wall-panels-natural-interior-upgrades
-- **Image Name**: bamboo-wall-panels-natural-interior-upgrades.jpg
-- **Save Path**: static/assets/image/bamboo-wall-panels-natural-interior-upgrades.jpg
-- **Aspect Ratio**: 16:9
-- **Auto-Gen Source**: flux-1-schnell
-- **Prompt (English)**:
-
-> Wide-angle 16:9 commercial architectural photograph of a modern sunlit reception lounge featuring fluted and flat carbonized bamboo wall panels, realistic natural bamboo grain texture, warm indirect LED cove lighting paired with crisp daylight, subtle brushed brass YINAI showroom signage on an adjacent matte plaster wall, clean contemporary timber furniture, ultra-detailed, photorealistic
-
----
-
 ## bamboo-wall-cladding-ideas-homes-hotels-restaurants
 
 - **Date**: 2026-12-14T04:20:22+08:00
