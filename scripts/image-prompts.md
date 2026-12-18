@@ -89,3 +89,17 @@
 > Wide-angle 16:9 commercial architectural interior photograph showcasing warm carbonized vertical-grain bamboo veneer wall paneling, bespoke reception desk, and built-in cabinetry in a modern sunlit design studio, crisp natural lighting, subtle YINAI brand logo signage on a minimalist brushed metal plaque, photorealistic
 
 ---
+## bamboo-countertops-durable-stylish-modern-kitchens
+
+- **Date**: 2026-12-19T02:25:06+08:00
+- **Title**: Bamboo Countertops: Durable and Stylish Surfaces for Modern Kitchens
+- **Slug**: bamboo-countertops-durable-stylish-modern-kitchens
+- **Image Name**: bamboo-countertops-durable-stylish-modern-kitchens.jpg
+- **Save Path**: static/assets/image/bamboo-countertops-durable-stylish-modern-kitchens.jpg
+- **Aspect Ratio**: 16:9
+- **Auto-Gen Source**: placeholder.jpg
+- **Prompt (English)**:
+
+> Wide-angle 16:9 commercial architectural photograph of a bright modern minimalist kitchen featuring a thick warm vertical-grain bamboo island countertop with matte black fixtures, handleless white cabinetry, and soft natural daylight, subtle brushed metal YINAI brand signage mounted on the showroom accent wall, crisp wood grain detail, photorealistic editorial interior photography
+
+---

@@ -170,12 +170,15 @@
     "imagePrompt": "Wide-angle 16:9 commercial architectural interior photograph showcasing warm carbonized vertical-grain bamboo veneer wall paneling, bespoke reception desk, and built-in cabinetry in a modern sunlit design studio, crisp natural lighting, subtle YINAI brand logo signage on a minimalist brushed metal plaque, photorealistic"
   },
   {
-    "title": "Bamboo Countertops: A Stylish and Durable Choice for Modern Kitchens",
-    "slug": "",
-    "published": false,
-    "model": "",
-    "publishedAt": "",
-    "url": ""
+    "title": "Bamboo Countertops: Durable and Stylish Surfaces for Modern Kitchens",
+    "slug": "bamboo-countertops-durable-stylish-modern-kitchens",
+    "published": true,
+    "model": "gemini-web-account",
+    "publishedAt": "2026-12-19T02:25:06+08:00",
+    "url": "https://www.yinai.com.cn/p/bamboo-countertops-durable-stylish-modern-kitchens/",
+    "image": "/assets/image/bamboo-countertops-durable-stylish-modern-kitchens.jpg",
+    "imageSource": "placeholder.jpg",
+    "imagePrompt": "Wide-angle 16:9 commercial architectural photograph of a bright modern minimalist kitchen featuring a thick warm vertical-grain bamboo island countertop with matte black fixtures, handleless white cabinetry, and soft natural daylight, subtle brushed metal YINAI brand signage mounted on the showroom accent wall, crisp wood grain detail, photorealistic editorial interior photography"
   },
   {
     "title": "Bamboo Decking for Outdoor Spaces: Design and Performance Guide",
