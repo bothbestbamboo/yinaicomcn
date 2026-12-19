@@ -74,3 +74,17 @@
 > Wide-angle 16:9 commercial architectural photograph of a bright modern minimalist kitchen featuring a thick warm vertical-grain bamboo island countertop with matte black fixtures, handleless white cabinetry, and soft natural daylight, subtle brushed metal YINAI brand signage mounted on the showroom accent wall, crisp wood grain detail, photorealistic editorial interior photography
 
 ---
+## bamboo-decking-outdoor-spaces-design-performance
+
+- **Date**: 2026-12-20T02:25:06+08:00
+- **Title**: Bamboo Decking for Outdoor Spaces: Design and Performance Guide
+- **Slug**: bamboo-decking-outdoor-spaces-design-performance
+- **Image Name**: bamboo-decking-outdoor-spaces-design-performance.jpg
+- **Save Path**: static/assets/image/bamboo-decking-outdoor-spaces-design-performance.jpg
+- **Aspect Ratio**: 16:9
+- **Auto-Gen Source**: placeholder.jpg
+- **Prompt (English)**:
+
+> Wide-angle 16:9 commercial architectural photograph of a modern boutique hotel courtyard terrace built with dark caramel thermo-treated strand-woven bamboo decking, crisp concealed fastener lines, recessed warm LED step lights, matching bamboo privacy slats, and minimal outdoor lounge seating beside a shallow reflecting pool under soft late-afternoon golden sunlight, subtle brushed aluminum YINAI brand plaque mounted cleanly on an architectural concrete planter wall, authentic drainage gaps and rich natural fiber grain clearly visible, full-frame architectural lens, sharp depth of field, photorealistic editorial photography
+
+---
