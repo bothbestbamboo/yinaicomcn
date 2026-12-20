@@ -59,3 +59,17 @@
 > Wide-angle 16:9 commercial architectural photograph of a modern boutique hotel courtyard terrace built with dark caramel thermo-treated strand-woven bamboo decking, crisp concealed fastener lines, recessed warm LED step lights, matching bamboo privacy slats, and minimal outdoor lounge seating beside a shallow reflecting pool under soft late-afternoon golden sunlight, subtle brushed aluminum YINAI brand plaque mounted cleanly on an architectural concrete planter wall, authentic drainage gaps and rich natural fiber grain clearly visible, full-frame architectural lens, sharp depth of field, photorealistic editorial photography
 
 ---
+## outdoor-bamboo-flooring-specs-durability-buyer-criteria
+
+- **Date**: 2026-12-21T02:25:06+08:00
+- **Title**: Outdoor Bamboo Flooring: Technical Specs, Durability, and Buyer Criteria
+- **Slug**: outdoor-bamboo-flooring-specs-durability-buyer-criteria
+- **Image Name**: outdoor-bamboo-flooring-specs-durability-buyer-criteria.jpg
+- **Save Path**: static/assets/image/outdoor-bamboo-flooring-specs-durability-buyer-criteria.jpg
+- **Aspect Ratio**: 16:9
+- **Auto-Gen Source**: placeholder.jpg
+- **Prompt (English)**:
+
+> Wide-angle 16:9 commercial architectural photograph of a contemporary hotel courtyard terrace clad in dark caramelized strand-woven outdoor bamboo flooring with finely brushed slip-resistant boards and concealed stainless clip seams, framed by board-formed concrete planters, matte black steel railings, and low late-afternoon sunlight accentuating the dense wood grain, featuring a subtle brushed aluminum architectural plaque displaying the YINAI brand logo beside the glass patio doors, captured on a 24mm tilt-shift lens, natural color grading, photorealistic editorial photography
+
+---
