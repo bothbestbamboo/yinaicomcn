@@ -1,20 +1,5 @@
 # Cover Image Prompts (www.yinai.com.cn)
 
-## bamboo-plywood-strength-stability-sustainable-design
-
-- **Date**: 2026-12-16T02:25:07+08:00
-- **Title**: Bamboo Plywood: Strength, Stability, and Sustainable Design
-- **Slug**: bamboo-plywood-strength-stability-sustainable-design
-- **Image Name**: bamboo-plywood-strength-stability-sustainable-design.jpg
-- **Save Path**: static/assets/image/bamboo-plywood-strength-stability-sustainable-design.jpg
-- **Aspect Ratio**: 16:9
-- **Auto-Gen Source**: placeholder.jpg
-- **Prompt (English)**:
-
-> Wide-angle 16:9 commercial architectural interior photograph showcasing custom cabinetry, wall paneling, and sleek conference table crafted from warm caramel cross-laminated bamboo plywood panels, natural daylight streaming through floor-to-ceiling windows, subtle YINAI architectural woodwork badge on the sample display wall, photorealistic, 8k
-
----
-
 ## bamboo-veneer-furniture-interiors
 
 - **Date**: 2026-12-17T02:25:07+08:00
@@ -59,6 +44,7 @@
 > Wide-angle 16:9 commercial architectural photograph of a modern boutique hotel courtyard terrace built with dark caramel thermo-treated strand-woven bamboo decking, crisp concealed fastener lines, recessed warm LED step lights, matching bamboo privacy slats, and minimal outdoor lounge seating beside a shallow reflecting pool under soft late-afternoon golden sunlight, subtle brushed aluminum YINAI brand plaque mounted cleanly on an architectural concrete planter wall, authentic drainage gaps and rich natural fiber grain clearly visible, full-frame architectural lens, sharp depth of field, photorealistic editorial photography
 
 ---
+
 ## outdoor-bamboo-flooring-specs-durability-buyer-criteria
 
 - **Date**: 2026-12-21T02:25:06+08:00
