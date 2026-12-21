@@ -4,3 +4,6 @@ node_modules/
 .env
 package.json
 package-lock.json
+scripts/titles.bak.json
+scripts/titles-preview.json
+scripts/auto-titles.log
