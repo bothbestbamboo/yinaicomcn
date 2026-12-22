@@ -1,20 +1,5 @@
 # Cover Image Prompts (www.yinai.com.cn)
 
-## bamboo-veneer-furniture-interiors
-
-- **Date**: 2026-12-17T02:25:07+08:00
-- **Title**: Bamboo Veneer for Furniture and Interiors: Grain Types, Specs, and Applications
-- **Slug**: bamboo-veneer-furniture-interiors
-- **Image Name**: bamboo-veneer-furniture-interiors.jpg
-- **Save Path**: static/assets/image/bamboo-veneer-furniture-interiors.jpg
-- **Aspect Ratio**: 16:9
-- **Auto-Gen Source**: placeholder.jpg
-- **Prompt (English)**:
-
-> Wide-angle 16:9 commercial architectural interior photograph showcasing warm carbonized vertical-grain bamboo veneer wall paneling, bespoke reception desk, and built-in cabinetry in a modern sunlit design studio, crisp natural lighting, subtle YINAI brand logo signage on a minimalist brushed metal plaque, photorealistic
-
----
-
 ## bamboo-countertops-durable-stylish-modern-kitchens
 
 - **Date**: 2026-12-19T02:25:06+08:00
@@ -59,6 +44,7 @@
 > Wide-angle 16:9 commercial architectural photograph of a contemporary hotel courtyard terrace clad in dark caramelized strand-woven outdoor bamboo flooring with finely brushed slip-resistant boards and concealed stainless clip seams, framed by board-formed concrete planters, matte black steel railings, and low late-afternoon sunlight accentuating the dense wood grain, featuring a subtle brushed aluminum architectural plaque displaying the YINAI brand logo beside the glass patio doors, captured on a 24mm tilt-shift lens, natural color grading, photorealistic editorial photography
 
 ---
+
 ## bamboo-installation-fees-underlayment-trim-hidden-costs
 
 - **Date**: 2026-12-22T02:25:06+08:00
