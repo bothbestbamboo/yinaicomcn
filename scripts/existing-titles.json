@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-21T12:23:00.715Z",
+  "updatedAt": "2026-12-22T05:01:09.296Z",
   "stats": {
     "totalRecords": 63,
     "uniqueTitlesForDedup": 64,
-    "unpublishedInQueue": 18,
+    "unpublishedInQueue": 17,
     "lowWatermark": 15,
     "needReplenish": false
   },
@@ -89,6 +89,12 @@
     {
       "slug": "bamboo-flooring-vs-hardwood-flooring-key-differences",
       "finalTitle": "Bamboo Flooring vs. Hardwood Flooring: Key Differences Explained",
+      "plannedTitle": "",
+      "published": true
+    },
+    {
+      "slug": "bamboo-installation-fees-underlayment-trim-hidden-costs",
+      "finalTitle": "Bamboo Installation Fees, Underlayment, and Trim: Hidden Flooring Costs",
       "plannedTitle": "",
       "published": true
     },
@@ -280,12 +286,6 @@
     },
     {
       "slug": "",
-      "finalTitle": "The Hidden Costs Nobody Mentions: Underlayment, Trim, and Bamboo Installation Fees",
-      "plannedTitle": "",
-      "published": false
-    },
-    {
-      "slug": "",
       "finalTitle": "Strand Woven vs. Horizontal Bamboo Flooring: Which One Survives a House Full of Kids?",
       "plannedTitle": "",
       "published": false
@@ -403,6 +403,7 @@
     "Bamboo Flooring Lifespan: Service Life in Homes and Commercial Spaces",
     "Bamboo Flooring Lifespan: How Long It Lasts in Homes and Commercial Spaces",
     "Bamboo Flooring vs. Hardwood Flooring: Key Differences Explained",
+    "Bamboo Installation Fees, Underlayment, and Trim: Hidden Flooring Costs",
     "Bamboo Plywood: Strength, Stability, and Sustainable Design",
     "The Market Opportunity in Bamboo Restaurant Supplies",
     "Bamboo Sheets and Boards for Furniture and Interior Applications",
@@ -434,7 +435,6 @@
     "Why Dunn Lumber and Golden State Lumber Both Stock EcoSmart Bamboo for Outdoor Projects",
     "Why Ergonomic Standing Experts Recommend Bothbest Bamboo Table Tops",
     "Wise Wood Veneer vs. Oakwood Veneer: Choosing the Right Wood and Bamboo Wall Options",
-    "The Hidden Costs Nobody Mentions: Underlayment, Trim, and Bamboo Installation Fees",
     "Strand Woven vs. Horizontal Bamboo Flooring: Which One Survives a House Full of Kids?",
     "Will Bamboo Flooring Scratch? An Honest Look at Dogs, Dropped Pans, and High Heels",
     "How Long Does Bamboo Flooring Really Last? Reading the Warranty Fine Print From Teragren, Cali, and Morning Star",
