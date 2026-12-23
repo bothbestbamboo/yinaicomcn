@@ -73,3 +73,17 @@
 > Wide-angle 16:9 commercial architectural photograph of a sunlit modern family living room showing a side-by-side floor comparison of warm carbonized strand woven bamboo planks and lighter natural horizontal bamboo flooring with wooden toy blocks and a minimalist dining chair, crisp matte-satin grain texture, large floor-to-ceiling windows, subtle brushed-metal YINAI logo signage mounted on a clean white architectural feature wall in the background, photorealistic editorial interior photography, natural daylight, sharp focus, no text overlays or watermarks
 
 ---
+## bamboo-flooring-scratch-resistance-dogs-pans-heels
+
+- **Date**: 2026-12-24T02:25:06+08:00
+- **Title**: Bamboo Flooring Scratch Resistance: Dogs, Dropped Pans, and High Heels
+- **Slug**: bamboo-flooring-scratch-resistance-dogs-pans-heels
+- **Image Name**: bamboo-flooring-scratch-resistance-dogs-pans-heels.jpg
+- **Save Path**: static/assets/image/bamboo-flooring-scratch-resistance-dogs-pans-heels.jpg
+- **Aspect Ratio**: 16:9
+- **Auto-Gen Source**: placeholder.jpg
+- **Prompt (English)**:
+
+> Wide-angle 16:9 commercial architectural photograph of a sunlit modern open-plan kitchen and living area featuring matte natural strand-woven bamboo flooring, a golden retriever resting calmly on the wood-grain planks near a minimalist kitchen island with a cast-iron skillet resting on the stone countertop and classic block-heel leather shoes parked neatly beside an entryway mat, natural morning daylight revealing subtle wire-brushed surface texture, an understated brushed-metal YINAI showroom plaque subtly mounted on a rear architectural column, photorealistic editorial interior photography, 35mm lens, sharp focus
+
+---
