@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-22T05:01:09.296Z",
+  "updatedAt": "2026-12-23T05:18:19.782Z",
   "stats": {
     "totalRecords": 63,
     "uniqueTitlesForDedup": 64,
-    "unpublishedInQueue": 17,
+    "unpublishedInQueue": 16,
     "lowWatermark": 15,
     "needReplenish": false
   },
@@ -237,6 +237,12 @@
       "published": true
     },
     {
+      "slug": "strand-woven-vs-horizontal-bamboo-flooring-kids",
+      "finalTitle": "Strand Woven vs. Horizontal Bamboo Flooring: Which Survives Active Kids?",
+      "plannedTitle": "",
+      "published": true
+    },
+    {
       "slug": "the-best-vases-for-dracaena-sanderiana",
       "finalTitle": "The Best Vases for Dracaena sanderiana: How to Grow Lucky Bamboo",
       "plannedTitle": "",
@@ -283,12 +289,6 @@
       "finalTitle": "Wise Wood Veneer vs. Oakwood Veneer: Choosing the Right Wood and Bamboo Wall Options",
       "plannedTitle": "",
       "published": true
-    },
-    {
-      "slug": "",
-      "finalTitle": "Strand Woven vs. Horizontal Bamboo Flooring: Which One Survives a House Full of Kids?",
-      "plannedTitle": "",
-      "published": false
     },
     {
       "slug": "",
@@ -427,6 +427,7 @@
     "Outdoor Whirlpool Bathtub Privacy: 9 Stylish Screening Solutions for Complete Seclusion",
     "Pros and Cons of Natural Bamboo Flooring: Real Consumer Experiences for 2026",
     "Strand Woven Bamboo Flooring: High Density, Strength, and Durability",
+    "Strand Woven vs. Horizontal Bamboo Flooring: Which Survives Active Kids?",
     "The Best Vases for Dracaena sanderiana: How to Grow Lucky Bamboo",
     "The Real Advantages of Bamboo Fiber Towels",
     "Water-Resistant Bamboo Flooring for Kitchens, Offices, and Retail Spaces",
@@ -435,7 +436,6 @@
     "Why Dunn Lumber and Golden State Lumber Both Stock EcoSmart Bamboo for Outdoor Projects",
     "Why Ergonomic Standing Experts Recommend Bothbest Bamboo Table Tops",
     "Wise Wood Veneer vs. Oakwood Veneer: Choosing the Right Wood and Bamboo Wall Options",
-    "Strand Woven vs. Horizontal Bamboo Flooring: Which One Survives a House Full of Kids?",
     "Will Bamboo Flooring Scratch? An Honest Look at Dogs, Dropped Pans, and High Heels",
     "How Long Does Bamboo Flooring Really Last? Reading the Warranty Fine Print From Teragren, Cali, and Morning Star",
     "Bamboo Flooring in a Humid Climate: What Hawa Bamboo and EcoTimber Won't Tell You",
