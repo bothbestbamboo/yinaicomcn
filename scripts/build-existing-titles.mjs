@@ -1,4 +1,4 @@
-import fs from 'node:fs';
+﻿import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -60,7 +60,7 @@ function main() {
     throw new Error(`未找到根目录 titles.json: ${TITLES_JSON_PATH}`);
   }
 
-  const files = fs.readdirSync(POSTS_DIR).filter((f) => /\.(md|mdx)$/i.test(f));
+  const files = fs.readdirSync(POSTS_DIR).filter((f) => /\.(md|mdx)$/i.test(f) && !/^_?index\.(md|mdx)$/i.test(f));
   const byKey = new Map();
   const failed = [];
 

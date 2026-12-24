@@ -1,42 +1,31 @@
-你是一名 SEO 内容策略师，同时也是绿色建筑材料、室内外装修与家居工程领域的资深英文编辑。请为英文纯博客站 www.yinai.com.cn 规划 {{CANDIDATE_COUNT}} 个高质量英文博文标题，供后续筛选出最优的 {{TARGET_COUNT}} 个入库撰写。
+Brainstorm {{CANDIDATE_COUNT}} distinct English blog post title ideas for an editorial guide on green building materials and modern residential or hotel interior and exterior renovation (for selecting the most suitable {{TARGET_COUNT}} topics later).
 
-【网站新定位】
-www.yinai.com.cn 原为聚焦竹地板与竹材的纯博客，现升级为**绿色建材与现代住宅/酒店室内外空间装修指南**，主线延续竹木与环保建材，同时自然延伸到卫浴空间、户外水疗庭院与绿色建筑光伏应用，服务欧美等海外业主、设计师、承包商与 B2B 买家。
+Context:
+- Positioning: Anchored in bamboo and eco-friendly building materials, naturally bridging into bathroom renovation, backyard spa patios, and green building solar applications.
+- Target readers: homeowners, interior designers, contractors, hospitality developers, and B2B buyers in North America, Europe, Australia, and global markets.
 
-【本次选题方向（如为空则按下方 A–D 四类配比交错兜底）】
+Priority topic direction (if none is specified, balance across Categories A to D below):
 {{EXTRA_DIRECTION}}
 
-【A–D 内容方向分类与建议比例（每批 12 候选约按 5A + 3B + 2C + 2D 分配，交错排序）】
-- A 类（核心主线 · 竹木与环保建材，约 40%）：
-  围绕竹地板、重竹/多层竹、竹墙板、竹吊顶、竹胶板、竹饰面、竹台面、松木指接板及环保室内装修材料的差异化视角（成本陷阱、养宠耐刮、混凝土防潮、地暖兼容、选购验收、环保认证核验、安装排障、零售渠道实测等），避免与现有标题撞题。
-- B 类（扩展主题 · 卫浴空间与洁具装修，约 25%，自然衔接住宅/酒店卫浴选型）：
-  围绕独立浴缸/嵌入式浴缸、亚克力/人造石/铸铁材质、淋浴房玻璃与防水、防潮浴室柜（PVC/多层板/实木）、台盆龙头与下水、LED 防雾镜、硬水除垢、酒店/公寓卫浴改造与干湿分离等实用选题。
-- C 类（扩展主题 · 户外水疗与庭院 SPA，约 20%，自然衔接别墅庭院与康养空间）：
-  围绕户外热浴缸（hot tub）、泳池式按摩池（swim spa）、户外桑拿与冷水池的露台基础承重、220V-240V 电气准备要点、隔热保温盖、水质卫生与防冻、庭院隐私围挡与防滑地板搭配。
-- D 类（扩展主题 · 绿色建筑与光伏能源场景，约 15%，必须通过建筑/家居/酒店场景自然桥接）：
-  重点写住宅/别墅/生态酒店如何结合环保建材与屋顶光伏、BIPV 光伏瓦、光储家庭备电、太阳能热水/泳池及 SPA 加热供电、太阳能庭院照明与车棚；**严禁脱离建筑装修主语硬写纯工业底层光伏器件（如集装箱储能液冷、MC4 压接细节或工业微电网）**。
+Category mix (for 12 candidates, aim for ~5 A, 3 B, 2 C, 2 D; strictly interleave A, B, C, D so no two consecutive lines share the same category):
+- A (~40%, target: yinai-core): Bamboo and eco building materials — strand-woven or engineered bamboo flooring, bamboo wall panels, ceilings, plywood, veneer, countertops, and finger-jointed pine via fresh angles (hidden costs, pet scratch resistance, concrete moisture, radiant heating, compliance checks, troubleshooting, and retail reviews).
+- B (~25%, target: chinabathtub): Bathroom spaces and fixtures — freestanding vs. built-in tubs, acrylic/solid-surface/cast-iron tubs, shower enclosures and waterproofing, moisture-resistant vanities (PVC, plywood, solid wood), basins, faucets, LED anti-fog mirrors, hard water care, and hotel/apartment wet-dry layouts.
+- C (~20%, target: xcspa): Outdoor wellness and backyard spas — patio load preparation for hot tubs and swim spas, 220V-240V electrical readiness checklists, insulated covers, water care, winterization, privacy screens, and slip-resistant decking pairings.
+- D (~15%, target: hssolar): Green building and residential/hotel solar scenes — integrating eco building materials with rooftop solar, BIPV solar roof tiles, home battery backup, solar heating or power for pools and spas, solar patio lighting, and solar carports. Keep every Category D title rooted in architectural or home/hotel renovation rather than industrial power-plant hardware.
 
-【已覆盖品牌 / 渠道（尽量避免重复写同品牌或同渠道）】
+Already covered brands and retailers (skip repeating the same angle):
 {{COVERED_BRANDS}}
 
-【严格去重与质量要求】
-1. 必须与下方【现有全部标题清单】做语义查重：不得重复同一主题、同一对比组合或换皮改写同一篇问题（特别是核心词前置后本质仍相同的话题）。
-2. 每条标题必须为英文，长度建议控制在 50–72 个英文字符左右，清晰、具体、可搜索，核心目标关键词尽量靠前，避免堆砌。
-3. 风格多样化，覆盖技术选型、对比测评、避坑清单、成本分析、安装维护、故障排查、环保合规、FAQ 等真实搜索意图。
-4. 严禁出现任何波浪号（半角 ~ 或全角 ～），严禁出现空泛夸大词（如 Best / Top / #1 / Ultimate / 100% / Guaranteed / Elevate / Transform）。
-5. 严格按 A、B、C、D 交错排序输出，不要连续出现同一类别。
-6. 只输出纯 JSON 数组，不要输出任何开场白、解释文字或 Markdown 表格。每个对象严格包含以下字段：
+Title rules:
+1. Do not repeat any topic, comparison pair, or search intent from the existing titles list below.
+2. Keep each title in English, 48 to 74 characters, clear, specific, and front-loaded with the main keyword.
+3. Vary search intent across technical selection, comparisons, mistake checklists, cost breakdowns, installation, maintenance, troubleshooting, and FAQs.
+4. Keep wording neutral and factual. Do not use "~" or "～", or hype words (Best, Top, #1, Ultimate, 100%, Guaranteed, Elevate, Transform).
+5. Output ONLY plain text lines (no JSON, no Markdown table, no intro or summary). Every line must strictly follow this 4-part format separated by " | ":
+IDEA: <A/B/C/D> | <yinai-core or chinabathtub or xcspa or hssolar> | <English Title> | <Short difference note>
 
-[
-  {
-    "title": "English SEO title (50-72 chars)",
-    "category": "A|B|C|D",
-    "bridgeTarget": "yinai-core|chinabathtub|xcspa|hssolar",
-    "primaryKeyword": "main target keyword",
-    "searchIntent": "Informational|Comparison|Cost|Installation|Maintenance|Troubleshooting|Buying Guide|FAQ",
-    "diffNote": "一句话说明与已有文章的差异及与本站定位的衔接方式"
-  }
-]
+Format example (do not copy):
+IDEA: A | yinai-core | Example Title Placeholder | Example difference note
 
-【现有全部标题清单（严禁语义重复）】
+Existing titles to avoid duplicating:
 {{EXISTING_TITLES}}

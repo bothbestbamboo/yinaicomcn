@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-23T05:18:19.782Z",
+  "updatedAt": "2026-12-24T02:32:48.850Z",
   "stats": {
     "totalRecords": 63,
     "uniqueTitlesForDedup": 64,
-    "unpublishedInQueue": 16,
+    "unpublishedInQueue": 15,
     "lowWatermark": 15,
     "needReplenish": false
   },
@@ -84,6 +84,12 @@
       "slug": "bamboo-flooring-lifespan-homes-commercial",
       "finalTitle": "Bamboo Flooring Lifespan: Service Life in Homes and Commercial Spaces",
       "plannedTitle": "Bamboo Flooring Lifespan: How Long It Lasts in Homes and Commercial Spaces",
+      "published": true
+    },
+    {
+      "slug": "bamboo-flooring-scratch-resistance-dogs-pans-heels",
+      "finalTitle": "Bamboo Flooring Scratch Resistance: Dogs, Dropped Pans, and High Heels",
+      "plannedTitle": "",
       "published": true
     },
     {
@@ -292,12 +298,6 @@
     },
     {
       "slug": "",
-      "finalTitle": "Will Bamboo Flooring Scratch? An Honest Look at Dogs, Dropped Pans, and High Heels",
-      "plannedTitle": "",
-      "published": false
-    },
-    {
-      "slug": "",
       "finalTitle": "How Long Does Bamboo Flooring Really Last? Reading the Warranty Fine Print From Teragren, Cali, and Morning Star",
       "plannedTitle": "",
       "published": false
@@ -402,6 +402,7 @@
     "Bamboo Flooring Installation: Important Tips for a Professional Finish",
     "Bamboo Flooring Lifespan: Service Life in Homes and Commercial Spaces",
     "Bamboo Flooring Lifespan: How Long It Lasts in Homes and Commercial Spaces",
+    "Bamboo Flooring Scratch Resistance: Dogs, Dropped Pans, and High Heels",
     "Bamboo Flooring vs. Hardwood Flooring: Key Differences Explained",
     "Bamboo Installation Fees, Underlayment, and Trim: Hidden Flooring Costs",
     "Bamboo Plywood: Strength, Stability, and Sustainable Design",
@@ -436,7 +437,6 @@
     "Why Dunn Lumber and Golden State Lumber Both Stock EcoSmart Bamboo for Outdoor Projects",
     "Why Ergonomic Standing Experts Recommend Bothbest Bamboo Table Tops",
     "Wise Wood Veneer vs. Oakwood Veneer: Choosing the Right Wood and Bamboo Wall Options",
-    "Will Bamboo Flooring Scratch? An Honest Look at Dogs, Dropped Pans, and High Heels",
     "How Long Does Bamboo Flooring Really Last? Reading the Warranty Fine Print From Teragren, Cali, and Morning Star",
     "Bamboo Flooring in a Humid Climate: What Hawa Bamboo and EcoTimber Won't Tell You",
     "Bamboo Flooring Over a Concrete Slab: The Moisture Barrier Mistakes That Ruin Floors",

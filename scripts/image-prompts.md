@@ -1,20 +1,5 @@
 # Cover Image Prompts (www.yinai.com.cn)
 
-## bamboo-countertops-durable-stylish-modern-kitchens
-
-- **Date**: 2026-12-19T02:25:06+08:00
-- **Title**: Bamboo Countertops: Durable and Stylish Surfaces for Modern Kitchens
-- **Slug**: bamboo-countertops-durable-stylish-modern-kitchens
-- **Image Name**: bamboo-countertops-durable-stylish-modern-kitchens.jpg
-- **Save Path**: static/assets/image/bamboo-countertops-durable-stylish-modern-kitchens.jpg
-- **Aspect Ratio**: 16:9
-- **Auto-Gen Source**: placeholder.jpg
-- **Prompt (English)**:
-
-> Wide-angle 16:9 commercial architectural photograph of a bright modern minimalist kitchen featuring a thick warm vertical-grain bamboo island countertop with matte black fixtures, handleless white cabinetry, and soft natural daylight, subtle brushed metal YINAI brand signage mounted on the showroom accent wall, crisp wood grain detail, photorealistic editorial interior photography
-
----
-
 ## bamboo-decking-outdoor-spaces-design-performance
 
 - **Date**: 2026-12-20T02:25:06+08:00
@@ -59,6 +44,7 @@
 > Wide-angle 16:9 commercial architectural photograph of a sunlit modern showroom and renovation workspace showcasing carbonized strand-woven bamboo flooring planks laid beside rolled natural cork and acoustic rubber underlayment, precision-milled matching bamboo T-molding and stair nose trim profiles, a long aluminum straightedge resting across a clean leveled concrete subfloor, and a notched stainless steel trowel next to unmarked adhesive buckets, subtle minimalist YINAI brand logo signage mounted cleanly on the rear matte concrete wall, soft natural daylight pouring through tall steel-framed windows, crisp editorial depth of field, photorealistic architectural photography, no overlaid text or watermarks
 
 ---
+
 ## strand-woven-vs-horizontal-bamboo-flooring-kids
 
 - **Date**: 2026-12-23T02:25:06+08:00
@@ -73,6 +59,7 @@
 > Wide-angle 16:9 commercial architectural photograph of a sunlit modern family living room showing a side-by-side floor comparison of warm carbonized strand woven bamboo planks and lighter natural horizontal bamboo flooring with wooden toy blocks and a minimalist dining chair, crisp matte-satin grain texture, large floor-to-ceiling windows, subtle brushed-metal YINAI logo signage mounted on a clean white architectural feature wall in the background, photorealistic editorial interior photography, natural daylight, sharp focus, no text overlays or watermarks
 
 ---
+
 ## bamboo-flooring-scratch-resistance-dogs-pans-heels
 
 - **Date**: 2026-12-24T02:25:06+08:00
