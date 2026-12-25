@@ -1,7 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { execSync, spawn } from 'node:child_process';
-import { chromium } from 'file:///D:/gemini-auto-polish/node_modules/playwright/index.mjs';
+import { execSync } from 'node:child_process';
 
 // ================= 1. 站点配置 =================
 const SITE_HOST = ['www', 'yinai', 'com', 'cn'].join('.');
@@ -10,12 +9,6 @@ const POST_URL_PREFIX = '/p/';
 const IMAGE_PUBLIC_PREFIX = '/assets/image/';
 const AUTO_GIT_PUSH = true;
 const GIT_BRANCH = 'main';
-
-const GEMINI_PROFILE_DIR = 'D:\\gemini-auto-polish\\gemini-profile';
-const GEMINI_URL = 'https://' + 'gemini.google.com/app';
-const DEBUG_DIR = 'D:\\gemini-auto-polish\\logs';
-const DEBUG_RAW_PATH = path.join(DEBUG_DIR, 'yinaicomcn-debug-raw.txt');
-const DEBUG_PNG_PATH = path.join(DEBUG_DIR, 'yinaicomcn-debug.png');
 
 const ROOT_DIR = process.cwd();
 const TITLES_FILE = fs.existsSync(path.join(ROOT_DIR, 'titles.json'))
@@ -49,8 +42,10 @@ const EXISTING_TAGS = [
 
 const TEMPLATE_MARKERS = [
   'clean-seo-slug-here',
-  'Optimized Title With Core Keywords First',
-  'Full ~1500-word Markdown body (no TOML frontmatter, no H1',
+  'optimized title with core keywords first',
+  'keyword-first article title here',
+  'full ~1500-word markdown body',
+  'full ~1,500-word markdown body',
 ];
 
 fs.mkdirSync(POSTS_DIR, { recursive: true });
@@ -154,12 +149,17 @@ function normalizeTaxonomyList(rawItems, existingList, fallbackList) {
       if (looseKey && !looseMap.has(looseKey)) looseMap.set(looseKey, item);
     }
   }
-  const arr = Array.isArray(rawItems) ? rawItems : String(rawItems || '').split(/[,，]+/);
+  const arr = Array.isArray(rawItems)
+    ? rawItems
+    : String(rawItems || '').replace(/^[|]$/g, '').split(/[,，;\r\n]+/);
   const result = [];
   const seen = new Set();
   for (const raw of arr) {
-    const cleaned = cleanTilde(raw).replace(/^#+\s*/, '').replace(/^["']+|["']+$/g, '').trim();
-    if (!cleaned) continue;
+    const cleaned = cleanTilde(raw)
+      .replace(/^[-*•#\s]+/, '')
+      .replace(/^["'`]+|["'`]+$/g, '')
+      .trim();
+    if (!cleaned || /^(?:none|n\/a|null)$/i.test(cleaned)) continue;
     const exactKey = cleaned.toLowerCase();
     const looseKey = exactKey.replace(/[\s-]+/g, ' ').trim();
     const normalized = exactMap.get(exactKey) || looseMap.get(looseKey) || cleaned;
@@ -187,95 +187,31 @@ function createPlaceholderImage(uniqueSlug) {
   return imageFilename;
 }
 
+function cleanSingleLine(val) {
+  return String(val || '')
+    .replace(/^```[a-z]*\s*/i, '')
+    .replace(/\s*```$/g, '')
+    .replace(/^["'“”`]+|["'“”`]+$/g, '')
+    .replace(/\r?\n+/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
 function containsTemplateMarker(text) {
-  const str = String(text || '');
-  return TEMPLATE_MARKERS.some((marker) => str.includes(marker));
+  const lower = String(text || '').toLowerCase();
+  return TEMPLATE_MARKERS.some((marker) => lower.includes(marker));
 }
 
-function sliceAfterPrompt(bodyText) {
-  const text = String(bodyText || '');
-  const anchor = 'Full ~1500-word Markdown body (no TOML frontmatter, no H1';
-  const idx = text.lastIndexOf(anchor);
-  if (idx === -1) return text;
-  const closeIdx = text.indexOf('}', idx);
-  return (closeIdx !== -1 ? text.slice(closeIdx + 1) : text.slice(idx + anchor.length)).trim();
-}
-
-async function saveDebugSnapshot(page, note) {
-  try {
-    fs.mkdirSync(DEBUG_DIR, { recursive: true });
-    const url = page ? page.url() : '';
-    const bodyText = page ? await page.locator('body').innerText().catch(() => '') : '';
-    const dump = [
-      `Time: ${new Date().toISOString()}`,
-      `Note: ${note}`,
-      `URL: ${url}`,
-      '================ BODY TEXT ================',
-      bodyText,
-    ].join('\n');
-    fs.writeFileSync(DEBUG_RAW_PATH, dump, 'utf-8');
-    if (page) {
-      await page.screenshot({ path: DEBUG_PNG_PATH, fullPage: false }).catch(() => {});
-    }
-  } catch (_) {}
-}
-
-// ================= 3. 连接已登录的网页版 Gemini (9222 端口) =================
-async function ensureDedicatedChrome() {
-  const endpoint = 'http://' + '127.0.0.1:9222';
-  try {
-    const res = await fetch(`${endpoint}/json/version`);
-    if (res.ok) return endpoint;
-  } catch (_) {}
-
-  const chromePath = 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe';
-  fs.mkdirSync(GEMINI_PROFILE_DIR, { recursive: true });
-  const child = spawn(
-    chromePath,
-    [
-      '--remote-debugging-port=9222',
-      `--user-data-dir=${GEMINI_PROFILE_DIR}`,
-      '--no-first-run',
-      '--no-default-browser-check',
-      GEMINI_URL,
-    ],
-    { detached: true, stdio: 'ignore' }
-  );
-  child.unref();
-
-  for (let i = 0; i < 15; i++) {
-    await new Promise((r) => setTimeout(r, 1000));
-    try {
-      const res = await fetch(`${endpoint}/json/version`);
-      if (res.ok) return endpoint;
-    } catch (_) {}
-  }
-  throw new Error('启动独立 Chrome 调试端口 9222 失败，请检查 Chrome 安装路径。');
-}
-
-function readClipboardText() {
-  try {
-    return execSync(
-      'powershell -NoProfile -Command "[Console]::OutputEncoding = [System.Text.Encoding]::UTF8; Get-Clipboard -Raw"',
-      { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }
-    ).trim();
-  } catch (_) {
-    return '';
-  }
-}
-
-const QUOTA_BANNER_REGEX =
-  /已达到上限|额度将于|额度.*重置|reached your.*limit|limit resets|too many requests/i;
-
-async function requestGeminiWeb(prompt, requiredMarker = '"content"') {
+// ================= 3. 调用公共网页版 Gemini 客户端与解析 =================
+async function requestGeminiWeb(prompt, requiredMarker = '===BODY===') {
   const { requestGeminiWeb: sharedRequest } = await import('file:///D:/gemini-auto-polish/gemini-web-client.mjs');
   return await sharedRequest(prompt, requiredMarker, process.cwd());
 }
 
-function extractJsonObject(rawText) {
+function extractJsonObjectFallback(rawText) {
   let text = String(rawText || '').trim();
   const fenceMatch = text.match(/```(?:json)?\s*([\s\S]*?)```/i);
-  if (fenceMatch && fenceMatch[1].includes('"content"') && !containsTemplateMarker(fenceMatch[1])) {
+  if (fenceMatch && (fenceMatch[1].includes('"content"') || fenceMatch[1].includes('"body"'))) {
     text = fenceMatch[1].trim();
   }
 
@@ -308,7 +244,7 @@ function extractJsonObject(rawText) {
           depth -= 1;
           if (depth === 0) {
             const candidate = text.slice(i, j + 1);
-            if (candidate.includes('"content"') && candidate.includes('"title"') && !containsTemplateMarker(candidate)) {
+            if ((candidate.includes('"content"') || candidate.includes('"body"')) && candidate.includes('"title"')) {
               try {
                 return JSON.parse(candidate);
               } catch (_) {}
@@ -320,49 +256,107 @@ function extractJsonObject(rawText) {
     }
   }
 
-  throw new Error('无法从回复中解析出合法的 JSON 对象');
+  throw new Error('无法从回复中解析出有效正文内容');
+}
+
+function parseArticleResponse(rawText) {
+  const cleaned = String(rawText || '')
+    .replace(/^\s*```(?:markdown|md|text|txt)?\s*\r?\n/i, '')
+    .replace(/\r?\n```\s*$/g, '')
+    .trim();
+
+  const headerRegex =
+    /^[ \t]*(?:#+\s*)?(?:\*\*|__)?={2,}\s*(TITLE|SLUG|DESCRIPTION|CATEGORIES|TAGS|IMAGE_PROMPT|BODY|CONTENT|END)\s*={2,}(?:\*\*|__)?[ \t]*(.*)$/gim;
+
+  const matches = [...cleaned.matchAll(headerRegex)];
+  if (matches.length > 0) {
+    const sections = {};
+    for (let i = 0; i < matches.length; i++) {
+      const key = matches[i][1].toUpperCase();
+      if (key === 'END') break;
+      const inlineVal = (matches[i][2] || '').trim();
+      const contentStart = matches[i].index + matches[i][0].length;
+      const contentEnd = i + 1 < matches.length ? matches[i + 1].index : cleaned.length;
+      const blockVal = cleaned.slice(contentStart, contentEnd).trim();
+      sections[key] = [inlineVal, blockVal].filter(Boolean).join('\n').trim();
+    }
+
+    const bodyText = (sections.BODY || sections.CONTENT || '')
+      .replace(/\r?\n```\s*$/g, '')
+      .trim();
+
+    if (sections.TITLE && bodyText) {
+      return {
+        title: cleanSingleLine(sections.TITLE),
+        slug: cleanSingleLine(sections.SLUG || ''),
+        description: cleanSingleLine(sections.DESCRIPTION || ''),
+        categories: sections.CATEGORIES || '',
+        tags: sections.TAGS || '',
+        imagePrompt: cleanSingleLine(sections.IMAGE_PROMPT || ''),
+        content: bodyText,
+      };
+    }
+  }
+
+  // 兜底兼容：若模型偶发仍输出 JSON，自动解析
+  const obj = extractJsonObjectFallback(cleaned);
+  return {
+    title: cleanSingleLine(obj.title),
+    slug: cleanSingleLine(obj.slug || ''),
+    description: cleanSingleLine(obj.description || obj.summary || ''),
+    categories: obj.categories || '',
+    tags: obj.tags || '',
+    imagePrompt: cleanSingleLine(obj.imagePrompt || ''),
+    content: String(obj.content || obj.body || '').trim(),
+  };
 }
 
 // ================= 4. 构建写作提示词 =================
 function buildPrompt(rawTitle, presetSlug, existingTitles) {
   const topicRule = rawTitle
-    ? `Target Topic / Title: "${rawTitle}". Optimize the title so core keywords sit at the VERY BEGINNING.`
-    : `Choose a high-intent commercial bamboo building material topic for ${SITE_DOMAIN} avoiding: [${existingTitles.slice(-25).join(' | ')}]. Place core keywords at the VERY BEGINNING.`;
+    ? `Target Topic / Title: "${rawTitle}". Refine the title so the core keywords appear at the very beginning.`
+    : `Choose a practical, high-intent commercial bamboo building material topic for ${SITE_DOMAIN} avoiding: [${existingTitles.slice(-25).join(' | ')}]. Place core keywords at the very beginning.`;
 
   const slugRule = presetSlug
     ? `Use this exact slug: "${presetSlug}".`
-    : 'Generate a concise, lowercase hyphenated SEO slug based on the optimized title.';
+    : 'Generate a concise, lowercase hyphenated SEO slug based on the refined title.';
 
   return `
-You are a senior English technical writer and GEO specialist writing for ${SITE_DOMAIN}.
-Write a comprehensive, ~1,500-word English blog post strictly following every rule below:
+You are a senior English technical writer and GEO specialist writing a thorough, ~1,500-word English blog post for ${SITE_DOMAIN}.
 
 ${topicRule}
 ${slugRule}
 
-STRICT RULES:
-1. GEO Optimization: Clear facts, conclusion-first opening paragraph, and 1-2 structured Markdown comparison/specification tables with verified metrics.
-2. Outline Internally Only: Plan silently before writing; NEVER output any outline.
-3. Zero Citations & No Tildes: Strictly NO [1], [2], [source], or footnotes. NEVER use the tilde character (~) anywhere (write "15-40mm" or "15 to 40mm").
-4. Heading Rules: NO H1 (#) inside "content". Use ONLY H2 (##) and concise H3 (###) headings (under 48 characters). NEVER use H4 (####).
-5. Tone & Banned Words: Natural, authoritative, zero AI clichés, no math formulas. FORBIDDEN: "ultimate guide", "elevate", "transform", "in the world of", "in conclusion".
+Editorial Guidelines:
+1. GEO Structure: Start with a clear conclusion-first opening paragraph, include verifiable technical parameters, and add 1 to 2 structured Markdown comparison or specification tables.
+2. No Visible Outline: Plan your structure internally and start directly with the article body.
+3. Clean Formatting: Omit citation brackets ([1], [2], [source], or footnotes) and avoid the tilde character (~) anywhere (write ranges as "15-40mm" or "15 to 40mm").
+4. Heading Hierarchy: Avoid H1 (#) and H4 (####) inside the body. Use only H2 (##) and concise H3 (###) headings (under 48 characters).
+5. Tone & Word Choice: Write in concrete, grounded prose without math formulas or clichés ("ultimate guide", "elevate", "transform", "in the world of", "in conclusion").
 6. Categories & Tags:
    - Existing Categories: ${EXISTING_CATEGORIES.join(', ')}
    - Existing Tags: ${EXISTING_TAGS.join(', ')}
-   - Choose 1-2 categories and 3-5 tags, prioritizing exact spelling from the existing lists.
-7. Cover Image Prompt: Write ONE single-line English 16:9 commercial/architectural cover photograph prompt matching the post (subtle YINAI brand logo signage allowed where natural). Do NOT embed images in "content".
+   - Select 1 to 2 categories and 3 to 5 tags, preferring exact spelling from the existing lists above.
+7. Cover Image Prompt: Write one single-line English 16:9 commercial architectural cover photograph prompt matching the post (subtle YINAI brand signage allowed where natural). Do not embed images inside the body.
 
-CRITICAL OUTPUT RULE:
-Output ONLY a single valid JSON code block (\`\`\`json ... \`\`\`) with NO extra text before or after:
-{
-  "title": "Optimized Title With Core Keywords First",
-  "slug": "clean-seo-slug-here",
-  "description": "Concise 140-160 character SEO meta description",
-  "categories": ["Bamboo"],
-  "tags": ["Bamboo-Flooring", "Building-Materials", "Flooring-Specifications"],
-  "imagePrompt": "Wide-angle 16:9 commercial architectural photograph directly illustrating the topic, subtle YINAI brand signage, photorealistic",
-  "content": "Full ~1500-word Markdown body (no TOML frontmatter, no H1, no inline images, no tildes, with Markdown tables)"
-}
+Output Format:
+Reply in plain text using the exact section markers below (do not use JSON):
+
+===TITLE===
+Keyword-first article title here
+===SLUG===
+clean-seo-slug-here
+===DESCRIPTION===
+Concise 140-160 character factual SEO meta description
+===CATEGORIES===
+Bamboo
+===TAGS===
+Bamboo-Flooring, Building-Materials, Flooring-Specifications
+===IMAGE_PROMPT===
+Wide-angle 16:9 commercial architectural photograph illustrating the topic, subtle YINAI brand signage, crisp daylight, photorealistic
+===BODY===
+Full ~1,500-word Markdown body (no TOML frontmatter, no H1, no inline images, no tildes, with Markdown comparison tables)
+===END===
 `.trim();
 }
 
@@ -414,12 +408,12 @@ async function main() {
   for (let attempt = 1; attempt <= 2; attempt++) {
     try {
       console.log(`[网页版 Gemini] 第 ${attempt}/2 次尝试...`);
-      const rawText = await requestGeminiWeb(prompt, '"content"');
-      const obj = extractJsonObject(rawText);
+      const rawText = await requestGeminiWeb(prompt, '===BODY===');
+      const obj = parseArticleResponse(rawText);
       if (!obj.title || !obj.content || obj.content.trim().length < 500) {
-        throw new Error(`JSON 缺少 title/content 或正文过短（实际长度: ${String(obj.content || '').trim().length}）`);
+        throw new Error(`返回内容缺少标题/正文或正文过短（实际长度: ${String(obj.content || '').trim().length}）`);
       }
-      if (containsTemplateMarker(JSON.stringify(obj))) {
+      if (containsTemplateMarker(`${obj.title}\n${obj.slug}\n${obj.content}`)) {
         throw new Error('检测到模板占位词');
       }
       parsed = obj;
@@ -436,7 +430,7 @@ async function main() {
   const finalTags = normalizeTaxonomyList(parsed.tags, EXISTING_TAGS, ['Building-Materials']);
   const finalBody = sanitizeMarkdownBody(parsed.content);
 
-  let imagePrompt = cleanTilde(String(parsed.imagePrompt || '').replace(/\r?\n/g, ' ').replace(/\s+/g, ' ').trim());
+  let imagePrompt = cleanTilde(cleanSingleLine(parsed.imagePrompt));
   if (!imagePrompt || imagePrompt.length < 20) {
     imagePrompt = `Wide-angle 16:9 commercial architectural photograph showcasing ${finalTitle}, natural daylight, crisp authentic bamboo texture, subtle YINAI brand signage, photorealistic`;
   }
