@@ -1,20 +1,5 @@
 # Cover Image Prompts (www.yinai.com.cn)
 
-## outdoor-bamboo-flooring-specs-durability-buyer-criteria
-
-- **Date**: 2026-12-21T02:25:06+08:00
-- **Title**: Outdoor Bamboo Flooring: Technical Specs, Durability, and Buyer Criteria
-- **Slug**: outdoor-bamboo-flooring-specs-durability-buyer-criteria
-- **Image Name**: outdoor-bamboo-flooring-specs-durability-buyer-criteria.jpg
-- **Save Path**: static/assets/image/outdoor-bamboo-flooring-specs-durability-buyer-criteria.jpg
-- **Aspect Ratio**: 16:9
-- **Auto-Gen Source**: placeholder.jpg
-- **Prompt (English)**:
-
-> Wide-angle 16:9 commercial architectural photograph of a contemporary hotel courtyard terrace clad in dark caramelized strand-woven outdoor bamboo flooring with finely brushed slip-resistant boards and concealed stainless clip seams, framed by board-formed concrete planters, matte black steel railings, and low late-afternoon sunlight accentuating the dense wood grain, featuring a subtle brushed aluminum architectural plaque displaying the YINAI brand logo beside the glass patio doors, captured on a 24mm tilt-shift lens, natural color grading, photorealistic editorial photography
-
----
-
 ## bamboo-installation-fees-underlayment-trim-hidden-costs
 
 - **Date**: 2026-12-22T02:25:06+08:00
