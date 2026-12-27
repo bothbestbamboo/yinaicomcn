@@ -44,3 +44,17 @@
 > Wide-angle 16:9 commercial architectural interior photograph of a sunlit modern living room and adjacent home study featuring warm natural and carbonized strand-woven bamboo flooring planks running cleanly toward floor-to-ceiling windows, showing tight tongue-and-groove joints, subtle matte UV-urethane satin sheen, and natural wood-grain variation. On a minimalist pale oak coffee table rest two neatly stacked bamboo plank cross-section samples beside a sleek digital brass hygrometer gauge and a plain cream linen-bound homeowner binder with no readable text. A subtle brushed aluminum YINAI architectural plaque is mounted cleanly on a matte off-white plaster column in the background. Soft afternoon natural daylight highlighting authentic fiber density, crisp straight lines, 35mm architectural lens, shallow natural depth of field, photorealistic editorial interior photography, no overlaid text, no words, no watermark.
 
 ---
+## bamboo-flooring-humid-climate-hawa-ecotimber
+
+- **Date**: 2026-12-27T10:14:51+08:00
+- **Title**: Bamboo Flooring in a Humid Climate: What Hawa Bamboo and EcoTimber Won't Tell You
+- **Slug**: bamboo-flooring-humid-climate-hawa-ecotimber
+- **Image Name**: bamboo-flooring-humid-climate-hawa-ecotimber.jpg
+- **Save Path**: static/assets/image/bamboo-flooring-humid-climate-hawa-ecotimber.jpg
+- **Aspect Ratio**: 16:9
+- **Auto-Gen Source**: placeholder.jpg
+- **Prompt (English)**:
+
+> Wide-angle 16:9 commercial architectural interior photograph of a sunlit coastal modern living room with wide-plank matte natural engineered strand-woven bamboo flooring running toward sliding glass doors opening onto a humid lush green garden terrace, subtle linen sofa and pale oak coffee table displaying a clean cross-section bamboo flooring sample block showing cross-ply core layers next to a brushed brass digital hygrometer gauge with an unreadable blurred screen, understated brushed aluminum YINAI architectural plaque mounted cleanly on a matte off-white plaster column in the rear background, soft natural coastal daylight showing realistic wood-grain texture and tight plank joints, 35mm architectural lens, photorealistic editorial photography, crisp focus, no overlaid text, no words, no watermark
+
+---
