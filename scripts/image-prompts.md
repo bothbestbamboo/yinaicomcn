@@ -58,3 +58,17 @@
 > Wide-angle 16:9 commercial architectural interior photograph of a sunlit coastal modern living room with wide-plank matte natural engineered strand-woven bamboo flooring running toward sliding glass doors opening onto a humid lush green garden terrace, subtle linen sofa and pale oak coffee table displaying a clean cross-section bamboo flooring sample block showing cross-ply core layers next to a brushed brass digital hygrometer gauge with an unreadable blurred screen, understated brushed aluminum YINAI architectural plaque mounted cleanly on a matte off-white plaster column in the rear background, soft natural coastal daylight showing realistic wood-grain texture and tight plank joints, 35mm architectural lens, photorealistic editorial photography, crisp focus, no overlaid text, no words, no watermark
 
 ---
+## bamboo-flooring-over-concrete-slab-moisture-barrier-mistakes
+
+- **Date**: 2026-12-28T10:16:03+08:00
+- **Title**: Bamboo Flooring Over a Concrete Slab: The Moisture Barrier Mistakes That Ruin Floors
+- **Slug**: bamboo-flooring-over-concrete-slab-moisture-barrier-mistakes
+- **Image Name**: bamboo-flooring-over-concrete-slab-moisture-barrier-mistakes.jpg
+- **Save Path**: static/assets/image/bamboo-flooring-over-concrete-slab-moisture-barrier-mistakes.jpg
+- **Aspect Ratio**: 16:9
+- **Auto-Gen Source**: placeholder.jpg
+- **Prompt (English)**:
+
+> Wide-angle 16:9 commercial architectural photograph of a sunlit modern ground-floor interior renovation showing matte natural engineered strand-woven bamboo flooring planks being installed over a laser-flat cured concrete slab, with a crisp translucent 6-mil polyethylene vapor retarder membrane neatly overlapped and sealed with red sheathing tape beside a smooth matte grey epoxy moisture mitigation transition zone along the concrete working edge. A clean stainless steel V-notched flooring adhesive trowel and a compact digital concrete relative humidity probe sit neatly on the concrete slab near the unfinished row, with warm natural daylight pouring through tall floor-to-ceiling windows. An understated brushed aluminum YINAI architectural plaque is subtly mounted on a clean matte off-white plaster column in the rear background. Crisp straight plank joints, authentic bamboo grain texture, 35mm architectural lens, realistic editorial photography, sharp focus, no overlaid text, no words, no watermark.
+
+---
