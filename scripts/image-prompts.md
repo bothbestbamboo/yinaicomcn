@@ -1,20 +1,5 @@
 # Cover Image Prompts (www.yinai.com.cn)
 
-## strand-woven-vs-horizontal-bamboo-flooring-kids
-
-- **Date**: 2026-12-23T02:25:06+08:00
-- **Title**: Strand Woven vs. Horizontal Bamboo Flooring: Which Survives Active Kids?
-- **Slug**: strand-woven-vs-horizontal-bamboo-flooring-kids
-- **Image Name**: strand-woven-vs-horizontal-bamboo-flooring-kids.jpg
-- **Save Path**: static/assets/image/strand-woven-vs-horizontal-bamboo-flooring-kids.jpg
-- **Aspect Ratio**: 16:9
-- **Auto-Gen Source**: placeholder.jpg
-- **Prompt (English)**:
-
-> Wide-angle 16:9 commercial architectural photograph of a sunlit modern family living room showing a side-by-side floor comparison of warm carbonized strand woven bamboo planks and lighter natural horizontal bamboo flooring with wooden toy blocks and a minimalist dining chair, crisp matte-satin grain texture, large floor-to-ceiling windows, subtle brushed-metal YINAI logo signage mounted on a clean white architectural feature wall in the background, photorealistic editorial interior photography, natural daylight, sharp focus, no text overlays or watermarks
-
----
-
 ## bamboo-flooring-scratch-resistance-dogs-pans-heels
 
 - **Date**: 2026-12-24T02:25:06+08:00
@@ -44,6 +29,7 @@
 > Wide-angle 16:9 commercial architectural interior photograph of a sunlit modern living room and adjacent home study featuring warm natural and carbonized strand-woven bamboo flooring planks running cleanly toward floor-to-ceiling windows, showing tight tongue-and-groove joints, subtle matte UV-urethane satin sheen, and natural wood-grain variation. On a minimalist pale oak coffee table rest two neatly stacked bamboo plank cross-section samples beside a sleek digital brass hygrometer gauge and a plain cream linen-bound homeowner binder with no readable text. A subtle brushed aluminum YINAI architectural plaque is mounted cleanly on a matte off-white plaster column in the background. Soft afternoon natural daylight highlighting authentic fiber density, crisp straight lines, 35mm architectural lens, shallow natural depth of field, photorealistic editorial interior photography, no overlaid text, no words, no watermark.
 
 ---
+
 ## bamboo-flooring-humid-climate-hawa-ecotimber
 
 - **Date**: 2026-12-27T10:14:51+08:00
