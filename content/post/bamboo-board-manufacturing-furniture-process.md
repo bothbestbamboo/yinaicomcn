@@ -48,7 +48,7 @@ To produce light, blond-toned furniture boards—commonly called Natural bamboo�
 
 To create warm amber, honey, or dark coffee tones without surface stains, strips are loaded into sealed pressure autoclaves and steamed at 120 to 140 degrees Celsius under 0.25 to 0.35 MPa of pressure for 1.5 to 3 hours. The heat caramelizes natural sugars deep inside the vascular bundles—longer cycles and higher temperatures yield darker hues.
 
-For furniture manufacturers, carbonization offers a distinct machining advantage: the color penetrates the entire thickness of every strip. When a workshop routes recessed pulls, chamfers edges, or sands down surface scratches, the exposed interior matches the face color seamlessly. However, thermal caramelization softens cellulose walls slightly, reducing the Janka hardness of carbonized panels by roughly 15% to 20% compared to natural panels of the same ply structure.
+For furniture manufacturers, carbonization offers a distinct machining advantage: the color penetrates the entire thickness of every strip. When a workshop routes recessed pulls, chamfers edges, or sands down surface scratches, the exposed interior matches the face color seamlessly. However, thermal caramelization softens cellulose walls slightly, reducing the [Janka hardness](/p/strand-woven-bamboo-flooring-high-density-strength-durability/) of carbonized panels by roughly 15% to 20% compared to natural panels of the same ply structure.
 
 ## Kiln Drying and Moisture Conditioning
 
@@ -71,7 +71,7 @@ Strip orientation inside the hot press defines the panel's visual character and 
 
 ### Cross-Laminated Multi-Ply Panels
 
-Single-ply bamboo boards work well for thin drawer bottoms or backing sheets (3 to 8 mm), but thicker single-ply slabs tend to cup across their width during seasonal humidity swings. Furniture manufacturers resolve this by specifying 3-ply or 5-ply cross-laminated construction.
+Single-ply [bamboo boards](https://www.bambooindustry.com/product/plywood-20-vertical-natural/) work well for thin drawer bottoms or backing sheets (3 to 8 mm), but thicker single-ply slabs tend to cup across their width during seasonal humidity swings. Furniture manufacturers resolve this by specifying 3-ply or 5-ply cross-laminated construction.
 
 In a 3-ply board (commonly 15 mm, 19 mm, or 20 mm thick), two outer face layers run lengthwise while the central core layer runs perpendicular at 90 degrees. Thicker architectural tops (25 mm, 30 mm, and 40 mm) use 5-ply alternating cores or thick vertical cores flanked by cross-banded sub-layers. Opposing grain directions counteract tangential movement, giving wide dining tables and tall wardrobe doors lasting flatness.
 
@@ -115,7 +115,7 @@ Color sorting is equally critical for multi-panel furniture projects. Natural va
 
 Matching board construction to end-use stress prevents callbacks and reduces shop waste:
 
-* **Cabinetry and tall doors:** Specify 15 to 19 mm 3-ply cross-laminated vertical boards. The balanced core resists bowing under seasonal indoor humidity changes and holds concealed European cup hinges securely without splitting.
+* **Cabinetry and tall doors:** Specify 15 to 19 mm 3-ply [cross-laminated](/p/bamboo-plywood-strength-stability-sustainable-design/) vertical boards. The balanced core resists bowing under seasonal indoor humidity changes and holds concealed European cup hinges securely without splitting.
 * **Standing desks and dining tables:** Use 25 to 40 mm 5-ply cross-laminated boards. Multi-ply cores span wider distances between steel or wood bases with minimal deflection and take clean chamfered or bullnose edge profiles.
 * **Commercial counters and benches:** Choose 18 to 30 mm strand-woven boards where impact resistance and abrasion durability outweigh raw material weight.
 * **Curved furniture components:** Combine 0.6 mm rotary-cut or sliced bamboo veneers with flexible bending plywood, or cold-laminate multiple 3 mm single-ply bamboo sheets over curved CNC molds.

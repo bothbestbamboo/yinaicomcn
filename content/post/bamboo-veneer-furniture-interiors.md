@@ -14,7 +14,7 @@ Architectural bamboo veneer is a thin, engineered surface sheet—typically 0.3 
 
 Unlike rotary-peeled timber veneers cut directly from round logs, bamboo veneer begins as hollow cylindrical culms that must be engineered into solid rectangular blocks before slicing. Production starts with mature Moso bamboo (*Phyllostachys edulis*) harvested at four to six years of age, when vascular fiber walls reach peak density and lignin hardness. Freshly harvested culms are split lengthwise into uniform strips, and both the waxy outer cortex and pithy inner wall are planed away to expose clean, consistent fiber.
 
-To achieve warm amber and coffee hues without surface stains, the raw strips undergo thermal carbonization in pressurized steam chambers at 130 to 140 degrees Celsius. This controlled heat treatment caramelizes natural sugars throughout the entire cross-section of the bamboo strip. Following carbonization, all strips are kiln-dried to an equilibrium moisture content of 8% to 10% to prevent post-lamination shrinkage or joint telegraphing.
+To achieve warm amber and coffee hues without surface stains, the raw strips undergo thermal carbonization in pressurized steam chambers at 130 to 140 degrees Celsius. This controlled heat treatment caramelizes natural sugars throughout the entire cross-section of the bamboo strip. Following carbonization, all strips are kiln-dried to an [equilibrium moisture content](/p/bamboo-flooring-humid-climate-hawa-ecotimber/) of 8% to 10% to prevent post-lamination shrinkage or joint telegraphing.
 
 The dried strips are coated with low-emission phenolic or urea-formaldehyde resin and compressed under hydraulic hot presses into dense, solid laminated blocks. After conditioning, high-precision horizontal slicers shave continuous sheets ranging from 0.3 mm to 0.6 mm in thickness from the blocks. Finally, each raw sheet is laminated under heat and pressure onto a 0.15 mm non-woven cellulose fleece or a 0.25 mm kraft paper backer. This backing stabilizes the parallel bamboo fibers, prevents splitting during handling, and creates a reliable bonding surface for downstream panel pressing.
 
@@ -24,7 +24,7 @@ The visual character of bamboo veneer depends directly on how the rectangular ba
 
 ### Horizontal Grain (Flat Pressed)
 
-Horizontal bamboo veneer is sliced from blocks assembled with the wide faces of the bamboo strips laid flat against one another. Each strip measures roughly 18 to 22 mm wide, displaying the distinctive botanical growth nodes spaced every 250 to 350 mm along the length of the sheet. Horizontal grain offers an organic, unmistakably natural aesthetic suited to hospitality feature walls, residential kitchen cabinetry, and eco-conscious retail displays.
+Horizontal bamboo veneer is sliced from blocks assembled with the wide faces of the bamboo strips laid flat against one another. Each strip measures roughly 18 to 22 mm wide, displaying the distinctive botanical growth nodes spaced every 250 to 350 mm along the length of the sheet. Horizontal grain offers an organic, unmistakably natural aesthetic suited to hospitality [feature walls](/p/bamboo-wall-cladding-ideas-homes-hotels-restaurants/), residential kitchen cabinetry, and eco-conscious retail displays.
 
 ### Vertical Grain (Side Pressed)
 
@@ -32,7 +32,7 @@ Vertical bamboo veneer is produced by turning the bamboo strips on their narrow 
 
 ### Strand Woven Veneer
 
-Strand woven bamboo veneer follows a distinct manufacturing route. Raw bamboo culms are crushed into long fibrous bundles, dried, dipped in phenolic resin, and compressed under extreme hydraulic pressure exceeding 2,500 tons into ultra-dense billets. Slicing these billets yields a rich, interlocking grain pattern that closely resembles exotic tropical hardwoods. With a density above 1,050 kg/m3, strand woven veneer resists heavy surface indentation in high-traffic commercial zones.
+[Strand woven bamboo](/p/strand-woven-bamboo-flooring-high-density-strength-durability/) veneer follows a distinct manufacturing route. Raw bamboo culms are crushed into long fibrous bundles, dried, dipped in phenolic resin, and compressed under extreme hydraulic pressure exceeding 2,500 tons into ultra-dense billets. Slicing these billets yields a rich, interlocking grain pattern that closely resembles exotic tropical hardwoods. With a density above 1,050 kg/m3, strand woven veneer resists heavy surface indentation in high-traffic commercial zones.
 
 ### Natural vs. Carbonized Finishes
 

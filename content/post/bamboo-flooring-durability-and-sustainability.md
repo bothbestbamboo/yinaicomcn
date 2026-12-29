@@ -22,13 +22,13 @@ Strips milled from the outer section of the culm wall are planed smooth, arrange
 The bamboo strips are turned ninety degrees onto their narrow edges and bonded side-by-side under lateral hydraulic pressure. This layout produces a linear, uniform grain pattern with narrow, barely noticeable nodes. Mechanically, vertical orientation distributes foot traffic loads across edge-grain surfaces, yielding slightly enhanced resistance to denting compared to horizontal configurations, with hardness values averaging 1,400 to 1,600 lbf.
 
 ### 3. Strand-Woven Bamboo
-Strand-woven flooring represents the highest tier of mechanical performance. Instead of using whole milled strips, the process crushes stripped bamboo segments into raw fiber strands. These strands are submerged in non-urea structural adhesives and compressed under multi-thousand-ton hydraulic presses into solid, high-density billets. The resulting composite achieves an average density exceeding 1.15 g/cm³, completely eliminating natural void structures and generating a Janka hardness between 3,000 and 5,300 lbf depending on press tonnages and resin matrices.
+Strand-woven flooring represents the highest tier of mechanical performance. Instead of using whole milled strips, the process crushes stripped bamboo segments into raw fiber strands. These strands are submerged in non-urea structural adhesives and compressed under multi-thousand-ton hydraulic presses into solid, high-density billets. The resulting composite achieves an average density exceeding 1.15 g/cm³, completely eliminating natural void structures and generating a [Janka hardness](/p/strand-woven-bamboo-flooring-high-density-strength-durability/) between 3,000 and 5,300 lbf depending on press tonnages and resin matrices.
 
 ---
 
 ## Technical Performance Benchmarks
 
-When evaluating building envelope finishes, specifiers balance compressive resistance, dimensional stability, volatile organic compound (VOC) limits, and installation flexibility. The following matrix directly benchmarks bamboo against conventional timber and synthetic alternatives.
+When evaluating building envelope finishes, specifiers balance compressive resistance, [dimensional stability](/p/water-resistant-bamboo-flooring-kitchens-offices-retail/), volatile organic compound (VOC) limits, and installation flexibility. The following matrix directly benchmarks bamboo against conventional timber and synthetic alternatives.
 
 | Physical & Chemical Property | Strand-Woven Bamboo | Traditional Solid Bamboo (Horiz/Vert) | Northern Red Oak (*Quercus rubra*) | Engineered Hard Maple | Luxury Vinyl Plank (LVP) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -77,7 +77,7 @@ Raw bamboo naturally contains roughly 2% to 6% starch along with sugars, protein
 
 When dark, caramelized finishes are desired, processors utilize an extended thermal autoclaving phase. The heat breaks down sugars and darkens the bamboo throughout its profile. However, this hydrothermal processing also degrades hemicellulose, reducing structural density. As a baseline:
 *   **Natural (blonde) bamboo** retains complete fiber tensile integrity.
-*   **Carbonized bamboo** exhibits a 15% to 30% reduction in Janka hardness, dropping to approximately 1,000 to 1,150 lbf in horizontal or vertical configurations. Strand-woven versions compensate for this reduction through dense resin loading and mechanical compression.
+*   **Carbonized bamboo** exhibits a 15% to 30% reduction in Janka hardness, dropping to approximately 1,000 to 1,150 lbf in [horizontal or vertical](/p/strand-woven-vs-horizontal-bamboo-flooring-kids/) configurations. Strand-woven versions compensate for this reduction through dense resin loading and mechanical compression.
 
 ### Wear Layer Coatings
 Factory-finished bamboo planks are sealed with six to nine passes of UV-cured acrylic polyurethane. High-performance lines introduce microscopic aluminum oxide particulates into the suspension. This mineral additive ranks at 9 on the Mohs hardness scale (surpassed only by diamond and carborundum), providing a transparent defensive barrier against micro-abrasions from grit and pedestrian debris.

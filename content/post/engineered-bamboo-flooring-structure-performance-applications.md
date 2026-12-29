@@ -30,7 +30,7 @@ A third category, often sold as "solid engineered", uses bamboo throughout the s
 
 ### Resin chemistry decides the indoor air story
 
-The binder is not a detail. Phenolic and melamine-urea-formaldehyde resins are common in strand-woven blocks; MDI (polyurethane) resin systems carry no added formaldehyde and are the specification of choice for schools, clinics, and any project chasing a low-emission credit. Ask for the emission certificate, not the marketing claim: E1 under EN 717-1 caps emission at 0.124 mg/m³, and CARB Phase 2 caps it at 0.05 ppm for the panel.
+The binder is not a detail. Phenolic and melamine-urea-formaldehyde resins are common in strand-woven blocks; MDI (polyurethane) resin systems carry no added formaldehyde and are the specification of choice for schools, clinics, and any project chasing a low-emission credit. Ask for the emission certificate, not the marketing claim: E1 under EN 717-1 caps emission at 0.124 mg/m³, and [CARB Phase 2](/p/bamboo-board-manufacturing-furniture-process/) caps it at 0.05 ppm for the panel.
 
 ## Structure Comparison: Three Builds Side by Side
 
@@ -51,7 +51,7 @@ Read the table as a trade-off, not a ranking. Strand-woven wins on dent resistan
 
 ### Hardness and density
 
-Janka hardness measures the force needed to embed a steel ball to half its diameter. Domestic hardwood reference points: red oak sits near 1,290 lbf, hard maple near 1,450 lbf, Brazilian cherry near 2,350 lbf. Strand-woven bamboo at 3,000 lbf and above is harder than any commonly available domestic hardwood. That matters in retail, in restaurants, and in homes with large dogs.
+Janka hardness measures the force needed to embed a steel ball to half its diameter. Domestic hardwood reference points: red oak sits near 1,290 lbf, hard maple near 1,450 lbf, Brazilian cherry near 2,350 lbf. [Strand-woven bamboo](/p/strand-woven-bamboo-flooring-high-density-strength-durability/) at 3,000 lbf and above is harder than any commonly available domestic hardwood. That matters in retail, in restaurants, and in homes with large dogs.
 
 Density drives the number. Below 950 kg/m³, a strand-woven board is not really strand-woven; it is a lightly pressed product with a strand pattern. Specify density on the purchase order and verify with a sample from the delivery lot.
 

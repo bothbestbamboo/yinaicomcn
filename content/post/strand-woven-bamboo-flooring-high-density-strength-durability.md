@@ -37,9 +37,9 @@ Kitchens, hallways, entryways, and homes with large dogs are the usual arguments
 
 ## Stability Across Seasons
 
-Hardness gets the attention, but dimensional stability is arguably the more practical advantage. Bamboo has a low shrinkage rate and the strand woven construction reinforces that. Because the fibers run in many directions rather than along a single grain line, the board's tendency to cup, bow, or twist is reduced compared with solid wood.
+Hardness gets the attention, but [dimensional stability](/p/water-resistant-bamboo-flooring-kitchens-offices-retail/) is arguably the more practical advantage. Bamboo has a low shrinkage rate and the strand woven construction reinforces that. Because the fibers run in many directions rather than along a single grain line, the board's tendency to cup, bow, or twist is reduced compared with solid wood.
 
-That said, bamboo is still a hygroscopic material. It absorbs and releases moisture until it reaches equilibrium with the air around it. In a dry winter with the heat running, it gives up moisture and shrinks slightly. In a humid summer, it takes moisture back and expands. Manufacturers generally specify a relative humidity band, commonly between 40 and 60 percent, and staying in that range keeps gaps and cupping from becoming visible problems.
+That said, bamboo is still a hygroscopic material. It absorbs and releases moisture until it reaches equilibrium with the air around it. In a dry winter with the heat running, it gives up moisture and shrinks slightly. In a humid summer, it takes moisture back and expands. Manufacturers generally specify a [relative humidity](/p/bamboo-flooring-humid-climate-hawa-ecotimber/) band, commonly between 40 and 60 percent, and staying in that range keeps gaps and cupping from becoming visible problems.
 
 This is not a weakness unique to bamboo. Every wood floor moves. The point is that strand woven bamboo moves less than most solid hardwood in the same conditions, which makes it a defensible choice over concrete slabs, in basements, and in climates with wide seasonal swings.
 
@@ -105,7 +105,7 @@ Finally, order samples and look at them in your own light at different times of 
 
 ## Quick Answers
 
-**Is strand woven bamboo flooring harder than oak?** Yes. It typically tests two to three times higher than red oak on the Janka scale, which translates into noticeably better resistance to dents from furniture, heels, and pet claws.
+**Is [strand woven bamboo flooring](https://www.bambooindustry.com/product/fossilized-caramel-130mm/) harder than oak?** Yes. It typically tests two to three times higher than red oak on the Janka scale, which translates into noticeably better resistance to dents from furniture, heels, and pet claws.
 
 **Is it waterproof?** No. It handles spills better than solid hardwood because its dense, resin-rich structure slows absorption, but standing water will damage it. Prompt cleanup and a damp rather than wet mop are the right habits.
 

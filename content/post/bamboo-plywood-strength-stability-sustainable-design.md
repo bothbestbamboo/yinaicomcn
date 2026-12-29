@@ -43,7 +43,7 @@ In structural cabinetry, commercial millwork, and worktop fabrication, panel fai
 
 ### Superior Span Rigidity
 
-With a Modulus of Elasticity exceeding 11,500 MPa, 19 mm (3/4-inch) bamboo plywood supports heavier distributed loads across unsupported shelving spans than standard hardwood veneer-core panels. Bookcases, retail display gondolas, and credenza tops built from 19 mm cross-laminated bamboo resist mid-span deflection over 900 mm spans without requiring steel stiffener channels.
+With a Modulus of Elasticity exceeding 11,500 MPa, 19 mm (3/4-inch) bamboo plywood supports heavier distributed loads across unsupported shelving spans than standard hardwood veneer-core panels. Bookcases, retail display gondolas, and credenza tops built from 19 mm [cross-laminated bamboo](https://www.bambooindustry.com/product/plywood/) resist mid-span deflection over 900 mm spans without requiring steel stiffener channels.
 
 ### Dimensional Stability in Variable Climates
 
@@ -63,7 +63,7 @@ Selecting the proper sheet specification depends on whether the panel edges rema
 
 ### Exposed Edge Aesthetics
 
-Unlike standard veneered MDF or particleboard that demands PVC or wood edge-banding to hide raw substrate chips, multi-ply bamboo features solid bamboo strips through every internal layer. Fabricators can leave edges exposed with a simple 2 mm eased chamfer or bullnose profile, revealing the architectural rhythm of stacked horizontal or vertical plies. For monolithic visual continuity on waterfall islands or mitered reception counters, matching 0.6 mm to 2.0 mm bamboo edge-banding rolls are available in exact natural and carbonized color lots.
+Unlike standard veneered MDF or particleboard that demands PVC or wood edge-banding to hide raw substrate chips, multi-ply bamboo features solid bamboo strips through every internal layer. Fabricators can leave edges exposed with a simple 2 mm eased chamfer or bullnose profile, revealing the architectural rhythm of stacked [horizontal or vertical](/p/strand-woven-vs-horizontal-bamboo-flooring-kids/) plies. For monolithic visual continuity on waterfall islands or mitered reception counters, matching 0.6 mm to 2.0 mm bamboo edge-banding rolls are available in exact natural and carbonized color lots.
 
 ## Sustainable Design and Green Building Compliance
 
@@ -75,7 +75,7 @@ Moso bamboo reaches structural maturity in five years, compared to 30 to 60 year
 
 ### Carbon Sequestration and Indoor Air Quality
 
-During its rapid growth phase, managed Moso bamboo forests sequester significantly more atmospheric carbon per hectare than slow-growing timber plantations, locking that carbon inside durable architectural interiors for decades. Inside occupied buildings, panels manufactured with zero-added-urea-formaldehyde (NAUF) or ultra-low-emitting phenolic resins test at 0.01 to 0.03 ppm in chamber emissions, well below the CARB Phase 2 threshold of 0.05 ppm for hardwood plywood.
+During its rapid growth phase, managed Moso bamboo forests sequester significantly more atmospheric carbon per hectare than slow-growing timber plantations, locking that carbon inside durable architectural interiors for decades. Inside occupied buildings, panels manufactured with zero-added-urea-formaldehyde (NAUF) or ultra-low-emitting phenolic resins test at 0.01 to 0.03 ppm in chamber emissions, well below the [CARB Phase 2](/p/bamboo-board-manufacturing-furniture-process/) threshold of 0.05 ppm for hardwood plywood.
 
 ## Architectural and Commercial Applications
 

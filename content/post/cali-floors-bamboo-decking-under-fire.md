@@ -9,13 +9,13 @@ categories = ["bamboo"]
 
 Building an outdoor deck requires materials that can withstand continuous environmental exposure. Residential and commercial decks face severe thermal swings, moisture saturation, freeze-thaw stress, and intense ultraviolet radiation. While traditional composite deck boards and pressure-treated woods remain common choices, architectural-grade bamboo decking from brands like Cali Floors has emerged as a premium alternative. Promoted for its density, strength, and sustainable origins, strand-woven bamboo promises the aesthetic warmth of tropical hardwoods with superior structural stability.
 
-However, real-world conditions test materials far beyond lab settings. A deck board installed in a desert climate must endure scorching sun without severe cracking, while the same material in a northern region must resist deep frost and snow load without warping or delaminating. Examining how Cali Floors bamboo decking holds up under fire involves looking closely at its behavior across extreme heat, heavy rain, and freezing winter conditions.
+However, real-world conditions test materials far beyond lab settings. A deck board installed in a desert climate must endure scorching sun without severe cracking, while the same material in a northern region must resist deep frost and snow load without warping or delaminating. Examining how Cali Floors [bamboo decking](/p/bamboo-decking-outdoor-spaces-design-performance/) holds up under fire involves looking closely at its behavior across extreme heat, heavy rain, and freezing winter conditions.
 
 ## The Physical Engineering Behind Exterior Bamboo
 
 Understanding how exterior bamboo reacts to weather requires looking at its structural manufacturing process. Bamboo is a giant grass rather than a hardwood timber. In its natural form, bamboo contains starch, moisture, and hollow cellular chambers. To make it suitable for exterior construction, manufacturers strip mature Moso bamboo into fine strands, boil away organic sugars, and subject the fibers to high-heat thermal modification.
 
-During thermal carbonization, heat alters the cellular structure of the fibers, destroying the starch that attracts mold and reducing the material's natural water-absorption capacity. These modified strands are saturated with durable resins and compressed into solid blocks under thousands of tons of hydraulic force. The resulting strand-woven bamboo decking reaches an exceptionally high fiber density, often exceeding 1,200 kilograms per cubic meter. This structural density forms the first line of defense against severe weather.
+During thermal carbonization, heat alters the cellular structure of the fibers, destroying the starch that attracts mold and reducing the material's natural water-absorption capacity. These modified strands are saturated with durable resins and compressed into solid blocks under thousands of tons of hydraulic force. The resulting [strand-woven bamboo](/p/strand-woven-bamboo-flooring-high-density-strength-durability/) decking reaches an exceptionally high fiber density, often exceeding 1,200 kilograms per cubic meter. This structural density forms the first line of defense against severe weather.
 
 ## Scorching Sun and Intense UV Exposure Performance
 
@@ -31,7 +31,7 @@ To mitigate color fading, exterior bamboo decking relies on periodic application
 
 Moisture is the primary catalyst for structural degradation in outdoor building materials. Water penetration leads to swelling, board warping, joist rot, and fungal decay. Traditional hardwoods require meticulous sealing to prevent water from soaking into grain pores, while cheap composites can suffer internal moisture traps if the protective outer shell is scratched.
 
-Exterior bamboo decking addresses moisture resistance through its dense strand structure and resin saturation. Because the cellular walls of the bamboo fibers are caramelized and bound together under extreme pressure, water has very few pathways to enter the core of the board.
+Exterior bamboo decking addresses [moisture resistance](/p/water-resistant-bamboo-flooring-kitchens-offices-retail/) through its dense strand structure and resin saturation. Because the cellular walls of the bamboo fibers are caramelized and bound together under extreme pressure, water has very few pathways to enter the core of the board.
 
 During prolonged rainstorms or periods of high humidity, high-grade bamboo decking exhibits minimal volumetric expansion. Linear swell rates generally stay under two percent, which prevents boards from pushing against one another or popping hidden deck fasteners. 
 

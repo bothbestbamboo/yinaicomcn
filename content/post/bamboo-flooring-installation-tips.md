@@ -24,7 +24,7 @@ Next, check the subfloor for excessive moisture.
 
 ![Subfloor Moisture Testing Meter](/assets/image/subfloor-moisture-testing-meter.jpg "Pin-Type Moisture Meter and Calcium Chloride Test Kit on Subfloor")
 
-Concrete slabs should read below four and a half pounds of moisture vapor emission per thousand square feet per twenty-four hours when tested with a calcium chloride kit, or below seventy-five percent relative humidity when tested with in-situ probes. Wood subfloors should register below fourteen percent moisture content using a pin-type meter. If readings exceed these thresholds, install a vapor retarder rated for the specific subfloor type or address the moisture source before proceeding with installation.
+Concrete slabs should read below four and a half pounds of moisture vapor emission per thousand square feet per twenty-four hours when tested with a calcium chloride kit, or below seventy-five percent [relative humidity](/p/bamboo-flooring-humid-climate-hawa-ecotimber/) when tested with in-situ probes. Wood subfloors should register below fourteen percent moisture content using a pin-type meter. If readings exceed these thresholds, install a vapor retarder rated for the specific subfloor type or address the moisture source before proceeding with installation.
 
 Loose subfloor panels create movement that telegraphs through the finished floor as creaks and pops. Walk the entire subfloor and drive additional screws into any areas that flex or produce sound. Fasteners should penetrate the floor joists, not just the subfloor layer. Remove any protruding nail heads or staple crowns that could interfere with the new flooring sitting flush.
 
@@ -56,7 +56,7 @@ Rack out the first three rows of planks across the floor before fastening anythi
 
 Cut bamboo planks with a fine-tooth carbide blade—preferably sixty to eighty teeth—on a miter saw or table saw. Bamboo fibers are denser than most domestic hardwoods, and coarse blades produce splintering along the cut line. Face down the plank when using a table saw to minimize tear-out on the visible surface, and apply masking tape along the cut path if splintering persists.
 
-For nail-down installation over wood subfloors, use a pneumatic flooring nailer designed for the plank thickness of your bamboo product. Most strand-woven bamboo planks are twelve to fifteen millimeters thick and require fifteen-gauge cleats or staples measuring one and a half to two inches. Fasteners should be driven at a forty-five-degree angle through the tongue of each plank, spaced every eight to ten inches along the board length and within two inches of each end.
+For nail-down installation over wood subfloors, use a pneumatic flooring nailer designed for the plank thickness of your bamboo product. Most [strand-woven bamboo](/p/strand-woven-bamboo-flooring-high-density-strength-durability/) planks are twelve to fifteen millimeters thick and require fifteen-gauge cleats or staples measuring one and a half to two inches. Fasteners should be driven at a forty-five-degree angle through the tongue of each plank, spaced every eight to ten inches along the board length and within two inches of each end.
 
 The first two rows must be hand-nailed or top-nailed because the flooring nailer cannot engage the tongue properly when working against a wall. Pre-drill pilot holes at a slight angle to prevent splitting the tongue or the board surface. Once the third row is in place, the pneumatic nailer can be used for all subsequent rows.
 
@@ -66,7 +66,7 @@ When fastening, pay attention to how each board seats against the previous row. 
 
 ![Click Lock Floating Bamboo Underlayment](/assets/image/click-lock-floating-bamboo-underlayment.jpg "Click-Lock Floating Bamboo Plank Installation Over Underlayment")
 
-Not all bamboo flooring requires mechanical fastening. Click-lock engineered bamboo planks are designed for floating installation, where boards lock together at the edges without attachment to the subfloor. This method works well over concrete slabs where nail-down installation is impossible and is popular for renovation projects where speed matters.
+Not all [bamboo flooring](https://www.bambooindustry.com/product/strand-click-natural/) requires mechanical fastening. Click-lock engineered bamboo planks are designed for floating installation, where boards lock together at the edges without attachment to the subfloor. This method works well over concrete slabs where nail-down installation is impossible and is popular for renovation projects where speed matters.
 
 Install a continuous underlayment pad across the entire subfloor before beginning. Use a product that includes a built-in vapor barrier for below-grade or on-grade concrete installations. Roll out the underlayment in overlapping rows, tape the seams with manufacturer-recommended tape, and trim the excess at the walls.
 

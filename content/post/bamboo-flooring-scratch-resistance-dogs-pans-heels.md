@@ -12,7 +12,7 @@ Yes, bamboo flooring can scratch, though actual durability depends more on const
 
 ## Hardness Ratings vs. Real Scratches
 
-Buyers often treat a high Janka hardness score as proof of scratch resistance, leading to frustration when fine streaks appear during the first month. Janka testing records the force needed to push a steel ball halfway into a plank, commonly referencing modified ASTM D1037 protocols for wood-based panels. It measures denting and blunt impact resistance reliably, not how well a thin surface coat resists slicing from sharp quartz grit or rough nail edges.
+Buyers often treat a high [Janka hardness](/p/strand-woven-bamboo-flooring-high-density-strength-durability/) score as proof of scratch resistance, leading to frustration when fine streaks appear during the first month. Janka testing records the force needed to push a steel ball halfway into a plank, commonly referencing modified ASTM D1037 protocols for wood-based panels. It measures denting and blunt impact resistance reliably, not how well a thin surface coat resists slicing from sharp quartz grit or rough nail edges.
 
 ### Why the Finish Scratches First
 
@@ -70,11 +70,11 @@ High-gloss finishes near 70 to 90 gloss units mirror overhead lamps, turning eve
 
 ### Solid vs. Engineered Construction
 
-Solid strand-woven bamboo measures roughly 14 to 15 mm thick through its full profile, keeping backing density uniform under dropped cookware and heel tips. Engineered strand-woven planks bond a 3 to 4 mm compressed bamboo wear layer over a cross-ply hardwood or high-density fiberboard (HDF) core. Multi-ply engineered boards offer stronger dimensional stability above radiant heating or seasonal humidity shifts, curbing cupped edges that catch impacts first. Core choice remains relevant under severe blows: dense HDF backs point loads firmly, while softer plywood cores can flex slightly, raising the odds of localized finish chipping.
+Solid strand-woven bamboo measures roughly 14 to 15 mm thick through its full profile, keeping backing density uniform under dropped cookware and heel tips. Engineered strand-woven planks bond a 3 to 4 mm compressed bamboo wear layer over a cross-ply hardwood or high-density fiberboard (HDF) core. Multi-ply engineered boards offer stronger [dimensional stability](/p/water-resistant-bamboo-flooring-kitchens-offices-retail/) above radiant heating or seasonal humidity shifts, curbing cupped edges that catch impacts first. Core choice remains relevant under severe blows: dense HDF backs point loads firmly, while softer plywood cores can flex slightly, raising the odds of localized finish chipping.
 
 ### Preventive Habits That Work
 
-Simple routines protect coating clarity far longer than heavy repairs. Trim pet nails every two to three weeks to keep tips rounded. Pair exterior scraper mats with low-pile interior runners to trap quartz grit at doorways. Attach dense felt pads beneath dining chairs, stools, and table legs to stop sliding drag lines. In kitchens, cushioned runners beneath sinks and stoves catch slipping mugs or cast-iron pans before contact. Clean with dry microfiber mops and pH-neutral sprays using minimal water, skipping steam mops, abrasive pads, and wax polishes that soften modern urethanes.
+Simple routines protect coating clarity far longer than heavy repairs. Trim pet nails every two to three weeks to keep tips rounded. Pair exterior scraper mats with low-pile interior runners to trap quartz grit at doorways. Attach dense felt pads beneath dining chairs, stools, and table legs to stop sliding drag lines. In kitchens, cushioned runners beneath sinks and stoves catch slipping mugs or cast-iron pans before contact. Clean with dry microfiber mops and [pH-neutral](/p/bamboo-flooring-care-how-to-clean-and-maintain/) sprays using minimal water, skipping steam mops, abrasive pads, and wax polishes that soften modern urethanes.
 
 ## Repairing Dents, Chips, and Scuffs
 

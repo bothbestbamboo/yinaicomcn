@@ -12,13 +12,13 @@ Bamboo flooring survives over a concrete slab only when the moisture control lay
 
 ## Why Concrete Slabs Damage Bamboo Differently
 
-Concrete is a porous capillary network, not a sealed slab. Mix water evaporates for months after pouring, while on-grade and below-grade slabs keep drawing moisture upward from damp soil during seasonal shifts. A slab surface can look dusty and dry while internal relative humidity (RH) still sits between 80% and 92%.
+Concrete is a porous capillary network, not a sealed slab. Mix water evaporates for months after pouring, while on-grade and below-grade slabs keep drawing moisture upward from damp soil during seasonal shifts. A slab surface can look dusty and dry while internal [relative humidity](/p/bamboo-flooring-humid-climate-hawa-ecotimber/) (RH) still sits between 80% and 92%.
 
 Interior bamboo flooring is kiln-dried to 6% to 10% moisture content (MC). When rising vapor swells the underside of a plank faster than the finished top face can release moisture, edges curl upward (cupping), click locks fracture, and laminated strips pull apart.
 
 Alkalinity compounds the damage. Soluble sodium and potassium salts ride upward with vapor and push slab surface pH to 10 to 12. That high alkalinity saponifies water-based adhesives, weakening hardened glue back into a soft film that lets planks pop loose.
 
-Cross-ply engineered strand-woven bamboo resists slab movement far better than solid laminated bamboo or HDF-core click planks because opposing core plies restrain swelling and dense phenolic-bonded strand layers absorb vapor slowly. Even so, no interior bamboo floor is waterproof. Every on-grade or below-grade concrete job needs a continuous Class I vapor retarder rated at 0.1 perms or less (ASTM E96).
+Cross-ply [engineered strand-woven bamboo](/p/engineered-bamboo-flooring-structure-performance-applications/) resists slab movement far better than solid laminated bamboo or HDF-core click planks because opposing core plies restrain swelling and dense phenolic-bonded strand layers absorb vapor slowly. Even so, no interior bamboo floor is waterproof. Every on-grade or below-grade concrete job needs a continuous Class I vapor retarder rated at 0.1 perms or less (ASTM E96).
 
 ## Choosing the Right Vapor Barrier System
 
@@ -35,7 +35,7 @@ Each moisture control method serves a distinct installation type and slab humidi
 
 ### Floating vs. Glue-Down Rules
 
-Floating floors decouple planks from concrete, letting taped 6-mil polyethylene plus acoustic foam control vapor affordably on flat, dry slabs. Direct glue-down jobs cannot sit over loose plastic sheeting; they require an ASTM F3010 epoxy membrane or a single-step moisture-barrier urethane or silane adhesive. Never nail bamboo directly into concrete without an isolated plywood subfloor over Class I film—fasteners spall concrete and loosen rows quickly.
+Floating floors decouple planks from concrete, letting taped 6-mil polyethylene plus acoustic foam control vapor affordably on flat, dry slabs. [Direct glue-down](/p/bamboo-flooring-installation-tips/) jobs cannot sit over loose plastic sheeting; they require an ASTM F3010 epoxy membrane or a single-step moisture-barrier urethane or silane adhesive. Never nail bamboo directly into concrete without an isolated plywood subfloor over Class I film—fasteners spall concrete and loosen rows quickly.
 
 ## Eight Moisture Barrier Mistakes That Ruin Floors
 

@@ -12,7 +12,7 @@ Well-manufactured strand-woven bamboo flooring typically lasts 20 to 30 years in
 
 ## Real Lifespan vs. Warranty Term Lengths
 
-Buyers often read a 30-year or 50-year carton label as an assured service life. Legally, warranty length prices risk rather than predicting how long a surface will look showroom-fresh. Real durability depends on core construction (compressed strand-woven blocks at roughly 1,050 to 1,150 kg/m3 versus laminated strips around 650 to 720 kg/m3), coating build (multi-coat UV-cured polyurethane with aluminum oxide), and steady indoor humidity.
+Buyers often read a 30-year or 50-year carton label as an assured service life. Legally, warranty length prices risk rather than predicting how long a surface will look showroom-fresh. Real durability depends on core construction (compressed strand-woven blocks at roughly 1,050 to 1,150 kg/m3 versus laminated strips around 650 to 720 kg/m3), coating build (multi-coat UV-cured polyurethane with [aluminum oxide](/p/bamboo-flooring-scratch-resistance-dogs-pans-heels/)), and steady indoor humidity.
 
 Acclimated over a dry subfloor and refreshed with a light screen-and-recoat every 7 to 12 years in busy lanes, solid strand-woven and thick-veneer engineered boards routinely serve two to three decades. Without humidity control, even a 50-year plank can cup, gap, or crack in one heating season.
 
@@ -37,7 +37,7 @@ In North American contracts, lifetime covers only the original retail purchaser 
 
 Teragren distinguishes warranty tiers clearly by collection. Core residential lines including PureForm traditional bamboo and Xcora strand flooring combine a limited lifetime structural warranty with a 25-year residential aluminum oxide UV-polyurethane finish warranty. Commercial terms vary by line: Xcora Essence SKUs (Savanna, Prairie, Open Range) and PureForm Crossfield list 5-year commercial finish and 10-year structural coverage, while Studio, Craftsman II, and Portfolio TG carry 10-year commercial finish warranties. Older strip specs listed commercial terms as short as 3 years.
 
-Climate control is Teragren's tightest requirement. Published installation guides state planks are milled for roughly 40% RH and must stay inside active HVAC spaces holding 35% to 55% RH year-round at 60°F to 80°F (select engineered lines note up to 85°F). As Teragren notes, a 50-percentage-point RH swing alters equilibrium moisture content (EMC) by roughly 10 percentage points, triggering shrinking, checking, cupping, or buckling. Unopened cartons require at least 48 hours of site acclimation stored flat off bare concrete.
+Climate control is Teragren's tightest requirement. Published installation guides state planks are milled for roughly 40% RH and must stay inside active HVAC spaces holding 35% to 55% RH year-round at 60°F to 80°F (select engineered lines note up to 85°F). As Teragren notes, a 50-percentage-point RH swing alters [equilibrium moisture content](/p/bamboo-flooring-humid-climate-hawa-ecotimber/) (EMC) by roughly 10 percentage points, triggering shrinking, checking, cupping, or buckling. Unopened cartons require at least 48 hours of site acclimation stored flat off bare concrete.
 
 ### Pre-Installation Inspection Waivers
 
@@ -59,7 +59,7 @@ Inspect sample cartons immediately upon delivery, log lot discrepancies in writi
 
 ### Concrete Subfloor Documentation Rules
 
-Cali specifies a broader 35% to 65% RH operating window and a minimum 72-hour acclimation period. Concrete slabs must cure at least 60 days and undergo moisture testing before installation. Across engineered bamboo standards, common thresholds cap ASTM F1869 calcium chloride emissions at 3 lb per 1,000 sq ft per 24 hours and ASTM F2170 internal RH at 75%. Approved vapor retarders or moisture-control adhesives, expansion gaps (commonly 3/8 inch engineered, 1/2 inch solid), and doorway transition strips on floating runs are mandatory to preserve buckling claims.
+Cali specifies a broader 35% to 65% RH operating window and a minimum 72-hour acclimation period. Concrete slabs must cure at least 60 days and undergo moisture testing before installation. Across engineered bamboo standards, common thresholds cap ASTM F1869 calcium chloride emissions at 3 lb per 1,000 sq ft per 24 hours and [ASTM F2170](/p/bamboo-flooring-over-concrete-slab-moisture-barrier-mistakes/) internal RH at 75%. Approved vapor retarders or moisture-control adhesives, expansion gaps (commonly 3/8 inch engineered, 1/2 inch solid), and doorway transition strips on floating runs are mandatory to preserve buckling claims.
 
 ## Morning Star and the Limits of Big Labels
 

@@ -29,7 +29,7 @@ The heat alters the bamboo's internal chemistry through a controlled Maillard re
 * The higher the autoclave temperature and the longer the exposure, the darker the resulting shade, moving from light amber to chocolate brown.
 * Because the coloration penetrates the full depth of the slat, chips, gouges, or subsequent on-site sandings reveal the exact same tone across the entire wear layer.
 
-However, heat treatment degrades a portion of the hemicellulose matrix that binds the cellulose microfibrils. In traditional horizontal and vertical bamboo flooring, this structural sacrifice translates directly into lower compressive strength and a softer surface. Strand-woven bamboo mitigates this issue by saturating crushed carbonized fibers in phenolic resin and compressing them under hydraulic presses at 2,000 to 4,000 metric tons of force, recovering lost mechanical density.
+However, heat treatment degrades a portion of the hemicellulose matrix that binds the cellulose microfibrils. In traditional horizontal and vertical bamboo flooring, this structural sacrifice translates directly into lower compressive strength and a softer surface. [Strand-woven bamboo](/p/strand-woven-bamboo-flooring-high-density-strength-durability/) mitigates this issue by saturating crushed carbonized fibers in phenolic resin and compressing them under hydraulic presses at 2,000 to 4,000 metric tons of force, recovering lost mechanical density.
 
 ## Natural Bamboo: Structural Integrity and Visual Profile
 
@@ -119,7 +119,7 @@ Color perception is heavily influenced by surface texture and light refraction. 
 
 A custom color is only as durable as the clear wear layers guarding it. Premium factory-finished bamboo utilizes an industrial coating stack comprising seven to ten individual layers:
 1. **Adhesion-Promoting Primers:** Penetrate the dense bamboo surface to seal moisture channels.
-2. **Intermediate Build Layers with Aluminum Oxide:** Microscopic particles of corundum (aluminum oxide) are suspended within UV-curable acrylic resin to impart abrasion resistance.
+2. **Intermediate Build Layers with [Aluminum Oxide](/p/bamboo-flooring-scratch-resistance-dogs-pans-heels/):** Microscopic particles of corundum (aluminum oxide) are suspended within UV-curable acrylic resin to impart abrasion resistance.
 3. **Anti-Scratch Nanotechnology Topcoats:** A final clear coat containing colloidal silica or ceramic micro-spheres shields the stain from high-heel indentations, pet claws, and grit dragging across the floor.
 
 Because the color is applied directly beneath these industrial wear layers, on-site sanding will remove custom surface stains. For this reason, custom-stained bamboo floors are engineered with aluminum oxide coatings rated for 25 to 35 years of residential traffic before refinishing is required.
@@ -130,7 +130,7 @@ Selecting between natural, carbonized, or custom-finished bamboo requires balanc
 
 ### Match Traffic Volume to Core Hardness
 
-For heavy commercial applications—such as hospitality corridors, airport lounges, retail spaces, and corporate reception areas—unaltered strand-woven bamboo in natural or light-carbonized shades offers the lowest lifetime maintenance costs. The inherent material hardness handles direct impact, and minor surface scratches do not contrast with the underlying core. When dark shades are required for high-traffic projects, specify strand-woven carbonized planks or custom top-stained strand material rather than traditional horizontal or vertical carbonized cuts.
+For heavy commercial applications—such as hospitality corridors, airport lounges, retail spaces, and corporate reception areas—unaltered strand-woven bamboo in natural or light-carbonized shades offers the lowest lifetime maintenance costs. The inherent material hardness handles direct impact, and minor surface scratches do not contrast with the underlying core. When dark shades are required for high-traffic projects, specify strand-woven carbonized planks or custom top-stained strand material rather than traditional [horizontal or vertical](/p/strand-woven-vs-horizontal-bamboo-flooring-kids/) carbonized cuts.
 
 ### Solar Exposure and Glazing Considerations
 

@@ -20,9 +20,9 @@ Commercial flooring uses Moso bamboo (*Phyllostachys edulis*), a giant woody gra
 
 *   **Horizontal Bamboo:** Flat strips glued side by side, leaving the distinctive ring-like growth nodes visible across the plank face.
 *   **Vertical Bamboo:** Narrow strips turned on edge and laminated vertically, creating a tight, linear grain pattern with subtle node markings.
-*   **Strand-Woven Bamboo:** Bamboo stalks shredded into fibrous strands, saturated with low-emission resin, and compressed under extreme hydraulic pressure into ultra-dense blocks before milling into planks.
+*   **[Strand-Woven Bamboo](/p/strand-woven-bamboo-flooring-high-density-strength-durability/):** Bamboo stalks shredded into fibrous strands, saturated with low-emission resin, and compressed under extreme hydraulic pressure into ultra-dense blocks before milling into planks.
 
-Manufacturers also offer **engineered bamboo**, which bonds a 2mm to 4mm bamboo wear layer onto a cross-laminated plywood or high-density fiberboard (HDF) core to restrict seasonal expansion.
+Manufacturers also offer **[engineered bamboo](/p/engineered-bamboo-flooring-structure-performance-applications/)**, which bonds a 2mm to 4mm bamboo wear layer onto a cross-laminated plywood or high-density fiberboard (HDF) core to restrict seasonal expansion.
 
 ### How Hardwood Flooring Is Milled
 
@@ -53,7 +53,7 @@ Flooring durability involves two separate mechanics: **indentation resistance** 
 
 ### Indentation Performance
 
-Strand-woven bamboo resists heavy point loads—such as stiletto heels, dropped kitchen cookware, and heavy furniture legs—far better than domestic North American hardwoods. Compressing bamboo fibers to over 1,050 kg/m3 creates a matrix denser than Brazilian Cherry (2,350 lbf) or Ipe (3,510 lbf). Conversely, **carbonized bamboo**—which undergoes pressurized thermal steaming to turn its natural blonde tone into warm amber or coffee shades—loses roughly 15% to 20% of its structural hardness, dropping traditional carbonized horizontal planks to around 1,000 to 1,150 lbf.
+Strand-woven bamboo resists heavy point loads—such as stiletto heels, dropped kitchen cookware, and heavy furniture legs—far better than domestic North American hardwoods. Compressing bamboo fibers to over 1,050 kg/m3 creates a matrix denser than Brazilian Cherry (2,350 lbf) or Ipe (3,510 lbf). Conversely, **[carbonized bamboo](/p/bamboo-flooring-colors-natural-carbonized-custom-finishes/)**—which undergoes pressurized thermal steaming to turn its natural blonde tone into warm amber or coffee shades—loses roughly 15% to 20% of its structural hardness, dropping traditional carbonized horizontal planks to around 1,000 to 1,150 lbf.
 
 Within hardwoods, species selection dictates dent resistance. Soft domestic woods like American Cherry (950 lbf) and Black Walnut (1,010 lbf) dent noticeably faster than Hard Maple (1,450 lbf) or Hickory (1,820 lbf). High-character wire-brushed oak hides minor indentations well because its open pore grain camouflages surface marks, whereas smooth, dark-stained maple or smooth bamboo exposes dents quickly under angled daylight.
 

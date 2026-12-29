@@ -22,7 +22,7 @@ Water-resistant bamboo solves this vulnerability through two distinct manufactur
 
 In strand-woven manufacturing, shredded bamboo fibers are dried to 6% to 8% moisture content, saturated in low-VOC phenolic resin, and hot-pressed under loads exceeding 2,500 tons. This process collapses the hollow vascular cells and increases material density from roughly 680 kg/m3 to between 1,080 and 1,200 kg/m3.
 
-Because the resin encapsulates individual fiber bundles, water penetration slows drastically. To turn moisture resistance into full surface protection, manufacturers apply seven to nine coats of UV-cured polyurethane reinforced with aluminum oxide nanoparticles, followed by paraffin wax or hydrophobic polymer seals along all four milled locking profiles.
+Because the resin encapsulates individual fiber bundles, water penetration slows drastically. To turn moisture resistance into full surface protection, manufacturers apply seven to nine coats of UV-cured polyurethane reinforced with [aluminum oxide](/p/bamboo-flooring-scratch-resistance-dogs-pans-heels/) nanoparticles, followed by paraffin wax or hydrophobic polymer seals along all four milled locking profiles.
 
 ### Hybrid Rigid-Core (SPC) Bamboo Construction
 
@@ -52,7 +52,7 @@ Different commercial and residential interiors expose flooring to very different
 
 Kitchens experience intermittent water splashes near sinks and dishwashers, thermal swings around ovens, and dropped cookware. Standard hardwood dents easily under cast-iron pans and swells at refrigerator ice-line leaks.
 
-Water-resistant strand-woven bamboo resists denting far better than red oak (1,290 lbf) or hard maple (1,450 lbf). When installed with tight click-lock seams treated with perimeter silicone sealant around toe-kicks and wet appliances, spills stay on the surface rather than seeping into the subfloor. For open-plan home kitchens or office breakrooms where standing water might go unnoticed overnight, an SPC-core bamboo hybrid removes the risk of edge peaking.
+Water-resistant [strand-woven bamboo](/p/strand-woven-bamboo-flooring-high-density-strength-durability/) resists denting far better than red oak (1,290 lbf) or hard maple (1,450 lbf). When installed with tight click-lock seams treated with perimeter silicone sealant around toe-kicks and wet appliances, spills stay on the surface rather than seeping into the subfloor. For open-plan home kitchens or office breakrooms where standing water might go unnoticed overnight, an SPC-core bamboo hybrid removes the risk of edge peaking.
 
 Specifiers should also verify slip resistance. A matte or brushed UV urethane finish typically achieves a dry static coefficient of friction above 0.55 and meets DIN 51130 R10 standards, reducing slip hazards when cooking oils or condensation hit the floor.
 
@@ -60,7 +60,7 @@ Specifiers should also verify slip resistance. A matte or brushed UV urethane fi
 
 Modern offices require quiet acoustics, rolling caster endurance, and strict indoor air quality compliance. Rolling office chairs concentrate shear stress on plank edges, which quickly separates weak tongue-and-groove joints.
 
-Strand-woven bamboo tested under EN 425 castor chair standards shows minimal micro-delamination or joint fatigue when installed over a high-density acoustic underlayment (minimum compressive strength of 200 kPa). Pairing a 1.5mm or 2.0mm closed-cell IXPE backing with engineered bamboo achieves Impact Insulation Class (IIC) ratings of 60 to 64 and Sound Transmission Class (STC) ratings above 60 over a standard 150mm concrete slab.
+Strand-woven bamboo tested under EN 425 castor chair standards shows minimal micro-delamination or joint fatigue when installed over a high-density acoustic underlayment (minimum compressive strength of 200 kPa). Pairing a 1.5mm or 2.0mm closed-cell IXPE backing with engineered bamboo achieves Impact Insulation Class (IIC) ratings of 60 to 64 and Sound Transmission Class (STC) ratings above 60 over a standard 150mm [concrete slab](/p/bamboo-flooring-over-concrete-slab-moisture-barrier-mistakes/).
 
 Indoor air quality is equally critical in enclosed HVAC environments. Reputable manufacturers press water-resistant bamboo with MDI (methylene diphenyl diisocyanate) or low-emission phenolic adhesives certified to CARB Phase 2, EPA TSCA Title VI, and FloorScore standards, keeping formaldehyde emissions below 0.05 ppm.
 

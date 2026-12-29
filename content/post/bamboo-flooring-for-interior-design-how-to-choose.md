@@ -17,7 +17,7 @@ Interior designers and specifiers typically choose among four manufacturing arch
 
 ### Horizontal (Flat-Grain) Bamboo
 
-Manufacturers slice bamboo strips horizontally along the culm wall and laminate them side-by-side in multi-ply layers. This exposes the wide, distinct knuckle nodes across the board face, creating a classic, organic aesthetic. Horizontal natural bamboo measures roughly 1,250 to 1,380 lbf on the Janka hardness scale—comparable to Northern Red Oak (1,290 lbf)—making it suitable for bedrooms, studies, and low-traffic living areas.
+Manufacturers slice bamboo strips horizontally along the culm wall and laminate them side-by-side in multi-ply layers. This exposes the wide, distinct knuckle nodes across the board face, creating a classic, organic aesthetic. Horizontal natural bamboo measures roughly 1,250 to 1,380 lbf on the [Janka hardness](/p/strand-woven-bamboo-flooring-high-density-strength-durability/) scale—comparable to Northern Red Oak (1,290 lbf)—making it suitable for bedrooms, studies, and low-traffic living areas.
 
 ### Vertical (Edge-Grain) Bamboo
 
@@ -29,7 +29,7 @@ To produce strand-woven flooring, mills shred raw bamboo culms into fibrous stra
 
 ### Engineered Bamboo
 
-Engineered planks bond a 3 mm to 4 mm solid bamboo wear layer (either strand-woven or traditional grain) onto a cross-laminated eucalyptus, birch plywood, or high-density fiberboard (HDF) core. Cross-grain core plies counteract seasonal expansion and contraction caused by humidity swings, making engineered boards the safest specification over concrete slabs and hydronic radiant systems.
+Engineered planks bond a 3 mm to 4 mm solid bamboo wear layer (either strand-woven or traditional grain) onto a [cross-laminated](/p/bamboo-plywood-strength-stability-sustainable-design/) eucalyptus, birch plywood, or high-density fiberboard (HDF) core. Cross-grain core plies counteract seasonal expansion and contraction caused by humidity swings, making engineered boards the safest specification over concrete slabs and hydronic radiant systems.
 
 | Construction Type | Janka Hardness (Natural) | Material Density | Visual Grain Pattern | Typical Thickness | Best Interior Application |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -40,7 +40,7 @@ Engineered planks bond a 3 mm to 4 mm solid bamboo wear layer (either strand-wov
 
 ## Color Treatments, Carbonization, and Surface Hardness
 
-Bamboo contains natural sugars and starches that dictate how the material responds to heat. Specifiers must balance color preferences against mechanical strength, particularly when choosing traditional horizontal or vertical planks.
+Bamboo contains natural sugars and starches that dictate how the material responds to heat. Specifiers must balance color preferences against mechanical strength, particularly when choosing traditional [horizontal or vertical](/p/strand-woven-vs-horizontal-bamboo-flooring-kids/) planks.
 
 ### Natural vs. Carbonized Bamboo
 

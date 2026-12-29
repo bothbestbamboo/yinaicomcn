@@ -14,7 +14,7 @@ Bamboo flooring can perform reliably in a humid climate, provided you choose a c
 
 Bamboo is a hygroscopic grass composite that swaps water vapor with indoor air until reaching Equilibrium Moisture Content (EMC). Factories kiln-dry planks to 6% to 10% moisture content (MC) for conditioned interiors. Below the fiber saturation point (25% to 30% MC), every absorbed percentage point swells cell walls.
 
-At 70°F (21°C) and 60% RH, bamboo EMC climbs to roughly 11% to 12%. During a coastal summer at 80°F (27°C) and 70% RH, EMC approaches 14%. Over weeks, uneven vapor produces cupping (edges curling upward over a wetter underside), crowning, peaking seams, or perimeter buckling. Unlike solid oak, which moves mainly across plank width, bamboo also expands lengthwise. Dense strand-woven boards absorb moisture slowly, yet no interior bamboo floor is waterproof—standing water left past 30 to 60 minutes can swell seams.
+At 70°F (21°C) and 60% RH, bamboo EMC climbs to roughly 11% to 12%. During a coastal summer at 80°F (27°C) and 70% RH, EMC approaches 14%. Over weeks, uneven vapor produces cupping (edges curling upward over a wetter underside), crowning, peaking seams, or perimeter buckling. Unlike [solid oak](/p/bamboo-flooring-vs-hardwood-flooring-key-differences/), which moves mainly across plank width, bamboo also expands lengthwise. Dense strand-woven boards absorb moisture slowly, yet no interior bamboo floor is waterproof—standing water left past 30 to 60 minutes can swell seams.
 
 ### Comparing Core Types Under High Humidity
 
@@ -29,7 +29,7 @@ Core structure dictates how fast humidity causes distortion. Cross-oriented plie
 | Engineered Strand, Cross-Ply Core | 800 to 1,000 kg/m³ | Low (opposed grain) | Slow | Preferred over slabs |
 | HDF-Core Engineered (3/8 in.) | 820 to 900 kg/m³ core | High at click edges | Moderate at joints | Poor in damp zones |
 
-Carbonizing darkens bamboo via heat, modestly reducing Janka hardness and water uptake in laminated strips. Adhesive chemistry matters equally: low-emitting phenolic resins resist damp hydrolysis far better than legacy urea-formaldehyde.
+Carbonizing darkens bamboo via heat, modestly reducing [Janka hardness](/p/strand-woven-bamboo-flooring-high-density-strength-durability/) and water uptake in laminated strips. Adhesive chemistry matters equally: low-emitting phenolic resins resist damp hydrolysis far better than legacy urea-formaldehyde.
 
 ## What Hawa Bamboo Leaves Out of Sales Copy
 
@@ -37,7 +37,7 @@ Sales pages often pitch bamboo as moisture-resistant because of its tropical ori
 
 In Florida, the Gulf Coast, coastal Ireland, or Southeast Asia, 50% RH is hard to sustain whenever cooling cycles off during mild rains, pushing indoor air to 62% to 75% RH. Clause (n) excludes "natural expansion and contraction resulting in separation between boards or damage caused by low or excessive humidity."
 
-Radiant heat tightens terms further. Hawa mandates 28 days of pre-operation before delivery, shutoff two days prior, 64°F to 68°F subfloor temperatures during install, ramps of 2°F to 3°F daily afterward, and a 70°F finished-surface cap. Seasonal temperature swings cannot exceed 15°F, and only floating installs are allowed—no glue-down or nail-down.
+[Radiant heat](/p/radiant-heat-and-bamboo-flooring-brand-approvals/) tightens terms further. Hawa mandates 28 days of pre-operation before delivery, shutoff two days prior, 64°F to 68°F subfloor temperatures during install, ramps of 2°F to 3°F daily afterward, and a 70°F finished-surface cap. Seasonal temperature swings cannot exceed 15°F, and only floating installs are allowed—no glue-down or nail-down.
 
 ### Occupancy and Pre-Install Waiver Traps
 

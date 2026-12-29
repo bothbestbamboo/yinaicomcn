@@ -16,8 +16,8 @@ Selecting the correct bamboo profile depends on the traffic level, humidity prof
 
 Architectural bamboo wall cladding is manufactured in four primary structural formats. Understanding the dimensional and mechanical differences between these formats prevents premature warping, surface denting, or installation failures.
 
-*   **Bamboo Veneer Panels:** Thin 0.6mm to 1.5mm rotary-cut or sliced bamboo face sheets laminated onto fire-rated MDF, birch plywood, or bamboo-core substrates. Total panel thickness usually ranges from 9mm to 18mm.
-*   **Solid Laminated Bamboo Boards:** Multiple plies of bamboo strips pressed either flat (horizontal grain showing distinct knuckle nodes) or on edge (vertical grain with fine parallel lines). Standard wall-grade thicknesses run from 12mm to 20mm.
+*   **[Bamboo Veneer](/p/bamboo-veneer-furniture-interiors/) Panels:** Thin 0.6mm to 1.5mm rotary-cut or sliced bamboo face sheets laminated onto fire-rated MDF, birch plywood, or bamboo-core substrates. Total panel thickness usually ranges from 9mm to 18mm.
+*   **Solid Laminated [Bamboo Boards](/p/bamboo-board-manufacturing-furniture-process/):** Multiple plies of bamboo strips pressed either flat (horizontal grain showing distinct knuckle nodes) or on edge (vertical grain with fine parallel lines). Standard wall-grade thicknesses run from 12mm to 20mm.
 *   **Acoustic Slatted and Fluted Panels:** Vertical solid or veneered bamboo battens spaced 12mm to 20mm apart and mounted onto 9mm to 12mm recycled PET acoustic felt or perforated backing boards.
 *   **Strand-Woven Bamboo Cladding:** Shredded bamboo fibers compressed with phenolic or polyurethane resins under extreme hydraulic pressure. This format delivers maximum surface hardness and dimensional stability for demanding commercial zones.
 
@@ -85,7 +85,7 @@ Even premium kiln-dried bamboo panels will cup, gap, or delaminate if attached d
 
 ### Site Acclimation and Moisture Checks
 
-Deliver boxed bamboo wall cladding to the conditioned job site 48 to 72 hours prior to installation. Open carton ends and stack panels flat on stickers so air circulates around the material while HVAC systems maintain normal occupancy conditions (18 to 24°C and 35% to 60% relative humidity). Before fastening any cladding, test the subwall with a pinless moisture meter; masonry or concrete walls must read below 4% moisture content, and wood framing should sit within 3% of the bamboo's equilibrium moisture content.
+Deliver boxed [bamboo wall cladding](https://www.bambooindustry.com/product/bamboo-wall-cladding-interior-feature-walls/) to the conditioned job site 48 to 72 hours prior to installation. Open carton ends and stack panels flat on stickers so air circulates around the material while HVAC systems maintain normal occupancy conditions (18 to 24°C and 35% to 60% relative humidity). Before fastening any cladding, test the subwall with a pinless moisture meter; masonry or concrete walls must read below 4% moisture content, and wood framing should sit within 3% of the bamboo's equilibrium moisture content.
 
 ### Fastening Systems: Cleats, Battens, and Adhesives
 

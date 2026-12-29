@@ -19,7 +19,7 @@ However, choosing a floor based solely on showroom samples or marketing brochure
 When checking in with consumers who have installed high-quality bamboo over the last several years, the feedback highlights several recurring benefits that make the investment worthwhile.
 
 ### Remarkable Surface Hardness and Scratch Resistance
-One of the most praised aspects of this material, particularly the strand-woven variety, is its sheer durability. Traditional hardwoods like oak, walnut, or cherry can dent relatively easily under the pressure of high heels, dropped kitchen utensils, or heavy furniture legs. Strand-woven variations are manufactured by shredding the raw fibers, mixing them with resins, and compressing them under immense hydraulic pressure. 
+One of the most praised aspects of this material, particularly the strand-woven variety, is its sheer durability. Traditional hardwoods like oak, walnut, or cherry can dent relatively easily under the pressure of [high heels](/p/bamboo-flooring-scratch-resistance-dogs-pans-heels/), dropped kitchen utensils, or heavy furniture legs. Strand-woven variations are manufactured by shredding the raw fibers, mixing them with resins, and compressing them under immense hydraulic pressure. 
 
 Homeowners with large dogs, active toddlers, and high-foot-traffic entryways consistently report that high-density strand-woven planks resist deep dents better than almost any hardwood they have previously owned. The surface handles the daily chaos of busy households without showing the immediate signs of wear that plague softer woods.
 

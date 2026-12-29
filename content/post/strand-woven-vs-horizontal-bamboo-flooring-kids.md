@@ -60,15 +60,15 @@ Laboratory hardness numbers only tell part of the family story. Children test fl
 
 ### Dents vs Scratches: Finish Matters
 
-Parents often confuse **denting** with **scratching**, yet two separate layers of the plank govern them. Denting happens when impact force crushes the bamboo core downward; here, strand woven bamboo clearly pulls ahead. Scratching happens when fine quartz grit from a backyard sandbox grinds sideways across the top coat under running shoes or dining chairs.
+Parents often confuse **denting** with **scratching**, yet two separate layers of the plank govern them. Denting happens when impact force crushes the bamboo core downward; here, [strand woven bamboo](/p/strand-woven-bamboo-flooring-high-density-strength-durability/) clearly pulls ahead. Scratching happens when fine quartz grit from a backyard sandbox grinds sideways across the top coat under running shoes or dining chairs.
 
-A horizontal board and a strand woven board finished with the same 7 to 9 coats of aluminum oxide UV lacquer will show light surface swirls at a fairly similar pace. To keep floors looking presentable between deep cleans, prioritize **low-sheen matte, satin, or wire-brushed finishes** over mirror-gloss surfaces. Lighter matte textures diffuse indoor sunlight and disguise fine scuffs, whereas high-gloss dark floors spotlight every stray pebble mark and muddy footprint.
+A horizontal board and a strand woven board finished with the same 7 to 9 coats of [aluminum oxide](/p/bamboo-flooring-scratch-resistance-dogs-pans-heels/) UV lacquer will show light surface swirls at a fairly similar pace. To keep floors looking presentable between deep cleans, prioritize **low-sheen matte, satin, or wire-brushed finishes** over mirror-gloss surfaces. Lighter matte textures diffuse indoor sunlight and disguise fine scuffs, whereas high-gloss dark floors spotlight every stray pebble mark and muddy footprint.
 
 ### Spills, Moisture, and Edge Protection
 
 Neither traditional solid strand woven nor solid horizontal bamboo qualifies as waterproof flooring like rigid-core SPC or ceramic tile. Both are organic lignocellulosic materials that respond to prolonged standing water and wide indoor humidity swings.
 
-If a sippy cup leaks behind a sofa overnight, moisture can seep through micro-seams between planks and trigger edge peaking or cupping. Engineered strand woven planks built over a stable multi-ply hardwood core generally resist dimensional cupping better than solid boards in kitchens or mild humidity zones, though quick wiping remains the safest habit for either product. Keeping indoor relative humidity inside a steady **40 to 60 percent** range helps limit seasonal gapping across winter heating and humid summer months.
+If a sippy cup leaks behind a sofa overnight, moisture can seep through micro-seams between planks and trigger edge peaking or cupping. Engineered strand woven planks built over a stable multi-ply hardwood core generally resist dimensional cupping better than solid boards in kitchens or mild humidity zones, though quick wiping remains the safest habit for either product. Keeping indoor [relative humidity](/p/bamboo-flooring-humid-climate-hawa-ecotimber/) inside a steady **40 to 60 percent** range helps limit seasonal gapping across winter heating and humid summer months.
 
 ## Indoor Air Quality and Child Safety
 

@@ -14,7 +14,7 @@ Bamboo countertops deliver higher surface hardness than domestic oak and maple, 
 
 Unlike solid hardwood slabs milled directly from tree trunks, bamboo countertops are precision-engineered panels built from mature Moso bamboo (*Phyllostachys edulis*). Stalks are harvested at 5 years of age when silica content and fiber density reach peak structural strength. Because bamboo is a woody grass that regenerates from an underground rhizome network, harvesting does not require replanting and avoids clear-cutting slow-growth forests.
 
-At the manufacturing facility, hollow culms are split into uniform strips, planed flat to remove the waxy outer skin and inner pith, and boiled or steamed to extract natural sugars that would otherwise attract insects or mold. Strips are then kiln-dried to a strict 8 to 12 percent moisture content before pressing. To meet strict indoor air quality standards for residential and commercial kitchens, reputable mills bond the strips using No Added Formaldehyde (NAF) or E0-grade adhesives certified to CARB Phase 2 requirements.
+At the manufacturing facility, hollow culms are split into uniform strips, planed flat to remove the waxy outer skin and inner pith, and boiled or steamed to extract natural sugars that would otherwise attract insects or mold. Strips are then kiln-dried to a strict 8 to 12 percent moisture content before pressing. To meet strict indoor air quality standards for residential and commercial kitchens, reputable mills bond the strips using No Added Formaldehyde (NAF) or E0-grade adhesives certified to [CARB Phase 2](/p/bamboo-board-manufacturing-furniture-process/) requirements.
 
 For wide kitchen islands and deep peninsula worktops, cross-ply lamination plays a critical structural role. By alternating the fiber direction of interior core layers at 90-degree angles relative to the top and bottom faces, multi-ply bamboo slabs counteract internal tension. This balanced architecture dramatically reduces cupping, bowing, and seasonal shrinkage compared to single-layer wood butcher blocks.
 
@@ -24,7 +24,7 @@ Selecting the right bamboo slab depends on both cabinet aesthetics and how heavi
 
 ### Horizontal Flat Grain
 
-Horizontal grain lays wide bamboo strips flat so the characteristic knuckles, or growth nodes, remain fully visible across the surface. This style highlights the botanical identity of the material and pairs well with Scandinavian, Japandi, and biophilic kitchen designs. Natural horizontal bamboo measures around 1,380 lbf on the Janka hardness scale, outperforming American red oak (1,290 lbf) while maintaining a warm, open visual pattern.
+Horizontal grain lays wide bamboo strips flat so the characteristic knuckles, or growth nodes, remain fully visible across the surface. This style highlights the botanical identity of the material and pairs well with Scandinavian, Japandi, and biophilic kitchen designs. Natural horizontal bamboo measures around 1,380 lbf on the [Janka hardness](/p/strand-woven-bamboo-flooring-high-density-strength-durability/) scale, outperforming American red oak (1,290 lbf) while maintaining a warm, open visual pattern.
 
 ### Vertical Edge Grain
 
@@ -99,7 +99,7 @@ Water-based satin polyurethane and commercial conversion varnish form a hard, no
 
 ## Daily Care and Long-Term Maintenance
 
-Maintaining bamboo countertops takes only a few consistent habits and avoids harsh chemical cleaners:
+Maintaining [bamboo countertops](https://www.bambooindustry.com/product/plywood-bamboo-tabletop-carbonized-strand-woven/) takes only a few consistent habits and avoids harsh chemical cleaners:
 
 - **Clean with mild soap:** Wipe surfaces daily with a soft microfiber cloth dampened in warm water and pH-neutral dish soap, then dry with a clean towel. Avoid bleach, ammonia, and abrasive scouring powders that strip protective oils.
 - **Manage standing water:** Do not leave wet sponges, cast-iron pans, or pooled water sitting around faucet bases overnight. Quick drying prevents mineral rings and dark iron-tannin reactions.

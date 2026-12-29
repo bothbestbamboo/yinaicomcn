@@ -16,11 +16,11 @@ Selecting the right internal structure is the foundational step when specifying 
 
 ### High-Density Strand-Woven Bamboo
 
-Strand-woven bamboo is produced by shredding bamboo culms into fine fibrous bundles, drying them to a controlled moisture content, saturating them with low-emission resin, and cold- or hot-pressing the fibers under hydraulic pressures exceeding 2,500 metric tons. This compression yields a density between 1,080 and 1,150 kg/m3, roughly 50% denser than red oak. Because the fibers are randomly interlocked and compressed, strand-woven planks resist high-heel indentation, rolling office casters, and heavy hospitality foot traffic far better than conventional solid timber.
+[Strand-woven bamboo](/p/strand-woven-bamboo-flooring-high-density-strength-durability/) is produced by shredding bamboo culms into fine fibrous bundles, drying them to a controlled moisture content, saturating them with low-emission resin, and cold- or hot-pressing the fibers under hydraulic pressures exceeding 2,500 metric tons. This compression yields a density between 1,080 and 1,150 kg/m3, roughly 50% denser than red oak. Because the fibers are randomly interlocked and compressed, strand-woven planks resist high-heel indentation, rolling office casters, and heavy hospitality foot traffic far better than conventional solid timber.
 
 ### Multi-Ply Engineered Bamboo
 
-When design briefs call for extra-wide planks (185mm to 220mm), continuous long spans, or installation over hydronic radiant heating systems, multi-ply engineered bamboo provides superior dimensional stability. This format bonds a 3.0mm to 4.0mm solid or strand-woven bamboo wear layer onto a cross-laminated core made from eucalyptus, birch, or cross-grain bamboo plywood. The counterbalanced core offsets hygroscopic expansion and contraction caused by seasonal humidity shifts, preventing cupping and gapping across open-plan commercial floorplates.
+When design briefs call for extra-wide planks (185mm to 220mm), continuous long spans, or installation over hydronic radiant heating systems, [multi-ply engineered bamboo](/p/engineered-bamboo-flooring-structure-performance-applications/) provides superior dimensional stability. This format bonds a 3.0mm to 4.0mm solid or strand-woven bamboo wear layer onto a cross-laminated core made from eucalyptus, birch, or cross-grain bamboo plywood. The counterbalanced core offsets hygroscopic expansion and contraction caused by seasonal humidity shifts, preventing cupping and gapping across open-plan commercial floorplates.
 
 ### Horizontal and Vertical Solid Laminated Bamboo
 
@@ -105,7 +105,7 @@ Successful field performance also depends on rigorous subfloor engineering:
 
 ## Procurement Lead Times and Specification Checklist for Designers
 
-Unlike stocked domestic timber, custom bamboo flooring is manufactured to order. Understanding realistic production lead times and factory quality-control checkpoints prevents scheduling bottlenecks during construction administration.
+Unlike stocked domestic timber, [custom bamboo flooring](https://www.bambooindustry.com/product/flooring/) is manufactured to order. Understanding realistic production lead times and factory quality-control checkpoints prevents scheduling bottlenecks during construction administration.
 
 Custom manufacturing runs typically carry minimum order quantities (MOQs) starting at 300 to 500 square meters per custom stain, dimension, or milling profile, with production lead times averaging 30 to 45 days before ocean or inland freight. To protect design intent across multi-phase rollouts, procurement teams should integrate five critical checks into their specification package:
 

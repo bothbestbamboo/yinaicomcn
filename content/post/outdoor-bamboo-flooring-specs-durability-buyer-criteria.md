@@ -16,11 +16,11 @@ Untreated bamboo decays quickly in rain, soil contact, and direct sunlight. Turn
 
 ### Strand-Woven Construction Basics
 
-Commercial outdoor planks generally use Moso bamboo (*Phyllostachys edulis*), harvested at roughly four to six years of maturity when fiber walls are thickest. Standard interior bamboo flooring glues flat horizontal or vertical strips side by side, leaving vulnerable glue lines that swell and split outdoors. By contrast, strand-woven decking shreds bamboo culms into long fibrous bundles, dries them to tight moisture targets, coats them with adhesive, and compresses the aligned strands inside heavy hydraulic molds to create dense solid billets before profiling.
+Commercial outdoor planks generally use Moso bamboo (*Phyllostachys edulis*), harvested at roughly four to six years of maturity when fiber walls are thickest. Standard interior bamboo flooring glues flat [horizontal or vertical](/p/strand-woven-vs-horizontal-bamboo-flooring-kids/) strips side by side, leaving vulnerable glue lines that swell and split outdoors. By contrast, strand-woven decking shreds bamboo culms into long fibrous bundles, dries them to tight moisture targets, coats them with adhesive, and compresses the aligned strands inside heavy hydraulic molds to create dense solid billets before profiling.
 
 ### Thermo-Modification vs. Carbonization
 
-Raw bamboo contains natural starches and sugars that feed decay fungi, surface mold, and wood-boring insects. Mild steam carbonization used for interior brown tones typically runs around 120 to 150 degrees Celsius, darkening the material without protecting it against sustained outdoor moisture. Exterior thermo-modification exposes shredded bundles to controlled high-heat treatment, commonly in the 180 to 210 degrees Celsius range inside low-oxygen chambers. That thermal cycle breaks down digestible sugars, lowers moisture uptake, and stabilizes plank geometry across wet-dry seasons, though excessive heat can make fibers more brittle if pressing parameters fall out of balance.
+Raw bamboo contains natural starches and sugars that feed decay fungi, surface mold, and wood-boring insects. Mild [steam carbonization](/p/bamboo-flooring-colors-natural-carbonized-custom-finishes/) used for interior brown tones typically runs around 120 to 150 degrees Celsius, darkening the material without protecting it against sustained outdoor moisture. Exterior thermo-modification exposes shredded bundles to controlled high-heat treatment, commonly in the 180 to 210 degrees Celsius range inside low-oxygen chambers. That thermal cycle breaks down digestible sugars, lowers moisture uptake, and stabilizes plank geometry across wet-dry seasons, though excessive heat can make fibers more brittle if pressing parameters fall out of balance.
 
 ### Exterior-Grade Adhesives and Resins
 
@@ -28,7 +28,7 @@ Heat treatment alone cannot keep strands bonded through freezing winters and mon
 
 ## Technical Specs Buyers Should Verify
 
-Product brochures often mix indoor and exterior terminology. The benchmarks below reflect typical ranges for commercial-grade strand-woven outdoor bamboo decking; exact values vary by manufacturer, pressing pressure, board profile, and test method.
+Product brochures often mix indoor and exterior terminology. The benchmarks below reflect typical ranges for commercial-grade strand-woven [outdoor bamboo decking](https://www.bambooindustry.com/product/deck-dark-small-ripple/); exact values vary by manufacturer, pressing pressure, board profile, and test method.
 
 | Parameter | Typical Exterior Range | Common Test Reference | Procurement Purpose |
 | --- | --- | --- | --- |

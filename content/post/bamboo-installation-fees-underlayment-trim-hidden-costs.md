@@ -12,7 +12,7 @@ Bamboo flooring quotes rarely match final project invoices because plank pricing
 
 ## Real Budget Breakdown: Plank Price vs. Installed Total
 
-Two quotes for the exact same room can differ by thousands of dollars depending on how many preparatory steps sit inside the fine print. Retail box tags highlight the bare plank price, whereas turnkey contractor bids bundle—or later bill as extras—waste allowances, acoustic padding, fasteners, moldings, surface leveling, and debris removal. The table below outlines typical North American market ranges for mid-to-high-grade strand-woven bamboo projects; regional labor rates, subfloor condition, and installation method shift individual figures, so percentage shares reflect typical standalone ranges rather than a single fixed budget.
+Two quotes for the exact same room can differ by thousands of dollars depending on how many preparatory steps sit inside the fine print. Retail box tags highlight the bare plank price, whereas turnkey contractor bids bundle—or later bill as extras—waste allowances, acoustic padding, fasteners, moldings, surface leveling, and debris removal. The table below outlines typical North American market ranges for mid-to-high-grade [strand-woven bamboo](/p/strand-woven-bamboo-flooring-high-density-strength-durability/) projects; regional labor rates, subfloor condition, and installation method shift individual figures, so percentage shares reflect typical standalone ranges rather than a single fixed budget.
 
 | Cost Component | Typical Range (USD/sq ft) | Metric Equivalent (USD/m2) | Typical Share of Total | Primary Cost Driver |
 | :--- | :--- | :--- | :--- | :--- |
@@ -25,11 +25,11 @@ Two quotes for the exact same room can differ by thousands of dollars depending 
 | Base Installation Labor | $2.50 to $5.50 | $27 to $59 | 25% to 40% | Floating vs. glue-down method, local wage rates |
 | Removal, Delivery, and Extras | $0.50 to $2.25 | $5 to $24 | 4% to 14% | Old tile demolition, stairs, liftgate freight, haul-away |
 
-On a straightforward 1,000-square-foot floating installation over clean plywood, the non-plank share may sit near the lower bound. By contrast, a full-spread glue-down installation replacing ceramic tile over an uneven concrete slab easily pushes ancillary materials and labor above $9.50 per square foot, turning a $4,800 plank order into a $13,000 to $15,000 finished invoice. Understanding how each secondary category scales prevents sticker shock after crates arrive at the curb.
+On a straightforward 1,000-square-foot floating installation over clean plywood, the non-plank share may sit near the lower bound. By contrast, a full-spread glue-down installation replacing ceramic tile over an uneven [concrete slab](/p/bamboo-flooring-over-concrete-slab-moisture-barrier-mistakes/) easily pushes ancillary materials and labor above $9.50 per square foot, turning a $4,800 plank order into a $13,000 to $15,000 finished invoice. Understanding how each secondary category scales prevents sticker shock after crates arrive at the curb.
 
 ## Underlayment and Moisture Barrier Expenses
 
-Underlayment governs underfoot comfort, impact sound control, thermal behavior, and slab moisture resistance. High-density strand-woven bamboo typically reaches 1,050 to 1,250 kg/m3 in density at thicknesses between 12 mm and 15 mm. Pairing rigid, heavy planks with low-density budget foam can allow vertical compression beneath refrigerators, dining tables, and sofa legs, putting continuous shear stress on tongue-and-groove or click-lock edges.
+Underlayment governs underfoot comfort, impact sound control, thermal behavior, and slab [moisture resistance](/p/water-resistant-bamboo-flooring-kitchens-offices-retail/). High-density strand-woven bamboo typically reaches 1,050 to 1,250 kg/m3 in density at thicknesses between 12 mm and 15 mm. Pairing rigid, heavy planks with low-density budget foam can allow vertical compression beneath refrigerators, dining tables, and sofa legs, putting continuous shear stress on tongue-and-groove or click-lock edges.
 
 ### Foam, Cork, and Acoustic Rubber Options
 

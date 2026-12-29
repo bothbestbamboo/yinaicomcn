@@ -16,7 +16,7 @@ Bamboo is a grass, and its cell structure absorbs moisture faster along the grai
 
 **Water is a transport problem, not a cleaning problem.** Finished bamboo flooring ships at a moisture content of roughly 8 to 10 percent. Once the board climbs past 12 percent, fibers swell, edges lift, and the tongue-and-groove joints start to creak. A puddle left for half an hour can push a seam past that threshold. Standing water for 30 minutes or more is one of the most common reasons a warranty claim gets denied.
 
-**pH decides whether the finish survives.** Most bamboo planks carry an aluminum oxide or UV-cured polyurethane wear layer. Alkaline cleaners dull that layer and leave a chalky haze that no amount of buffing removes. Acidic cleaners attack the seam adhesive instead. Stay close to neutral.
+**pH decides whether the finish survives.** Most bamboo planks carry an [aluminum oxide](/p/bamboo-flooring-scratch-resistance-dogs-pans-heels/) or UV-cured polyurethane wear layer. Alkaline cleaners dull that layer and leave a chalky haze that no amount of buffing removes. Acidic cleaners attack the seam adhesive instead. Stay close to neutral.
 
 **Grit acts like sandpaper underfoot.** A single grain of sand trapped under a chair leg grinds a visible scratch into the finish with every movement. Entry mats and felt pads do more for appearance retention than any cleaner on the market.
 
@@ -61,4 +61,4 @@ More cleaner is not better. Over-concentrated solution leaves a sticky film that
 
 ## Moisture, Humidity, and Seasonal Control
 
-Bamboo moves with the room. A heated home in winter can drop below 30 percent relative humidity, which shrinks boards and opens gaps at the seams. A humid summer pushes the same boards the other way, and the floor cups or crowns. Hold the interior between 35 and 55 percent year-round with a
+Bamboo moves with the room. A heated home in winter can drop below 30 percent [relative humidity](/p/bamboo-flooring-humid-climate-hawa-ecotimber/), which shrinks boards and opens gaps at the seams. A humid summer pushes the same boards the other way, and the floor cups or crowns. Hold the interior between 35 and 55 percent year-round with a

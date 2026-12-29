@@ -12,17 +12,17 @@ Bamboo sheets and boards deliver hardwood-grade structural performance, predicta
 
 ## Structural Types of Bamboo Sheets and Boards
 
-Specifiers and furniture engineers divide architectural bamboo panel products into two functional groups: flexible bamboo sheets (veneers) designed for surface lamination and rigid bamboo boards (bamboo plywood and solid blocks) engineered for load-bearing and freestanding millwork. Choosing the right internal layup directly controls flatness, edge aesthetics, weight, and machining behavior.
+Specifiers and furniture engineers divide architectural bamboo panel products into two functional groups: flexible bamboo sheets (veneers) designed for surface lamination and rigid bamboo boards ([bamboo plywood](/p/bamboo-plywood-strength-stability-sustainable-design/) and solid blocks) engineered for load-bearing and freestanding millwork. Choosing the right internal layup directly controls flatness, edge aesthetics, weight, and machining behavior.
 
 ### Horizontal and Vertical Laminated Boards
 
-Traditional laminated bamboo boards are built from precision-planed strips glued under heat and pressure. **Horizontal grain** boards place the wide flat faces of the bamboo strips parallel to the panel surface, highlighting the natural knuckle nodes at regular intervals. **Vertical grain** boards turn the same strips 90 degrees on edge, creating a tight, uniform pinstripe pattern with subtle, narrow nodes.
+Traditional laminated [bamboo boards](/p/bamboo-board-manufacturing-furniture-process/) are built from precision-planed strips glued under heat and pressure. **Horizontal grain** boards place the wide flat faces of the bamboo strips parallel to the panel surface, highlighting the natural knuckle nodes at regular intervals. **Vertical grain** boards turn the same strips 90 degrees on edge, creating a tight, uniform pinstripe pattern with subtle, narrow nodes.
 
 For structural stability, manufacturers arrange these strip layers in odd-numbered cross-ply configurations. Standard 3-ply boards (typically 15 to 20mm thick) place the core layer perpendicular to the two outer face plies, while 5-ply and multi-ply boards (25 to 40mm thick) alternate grain direction through each layer. Cross-ply balancing neutralizes seasonal expansion and minimizes warping on wide tabletops and cabinet doors.
 
 ### Strand-Woven High-Density Bamboo Boards
 
-Strand-woven bamboo boards use a different manufacturing process altogether. Raw bamboo culms are crushed into coarse fiber bundles, kiln-dried, saturated with structural resin, and compressed under extreme hydraulic tonnage into dense billets. Once cured, the billets are precision-sawn and calibrated into rigid boards typically ranging from 15 to 38mm thick.
+[Strand-woven bamboo](/p/strand-woven-bamboo-flooring-high-density-strength-durability/) boards use a different manufacturing process altogether. Raw bamboo culms are crushed into coarse fiber bundles, kiln-dried, saturated with structural resin, and compressed under extreme hydraulic tonnage into dense billets. Once cured, the billets are precision-sawn and calibrated into rigid boards typically ranging from 15 to 38mm thick.
 
 The resulting material has a swirling, organic wood-like grain rather than distinct strips. Because fiber compression eliminates internal hollow voids, strand-woven boards achieve far higher impact resistance and surface hardness than conventional laminated bamboo or domestic oak, making them practical for heavy-traffic hospitality counters, commercial benches, and architectural stair treads.
 

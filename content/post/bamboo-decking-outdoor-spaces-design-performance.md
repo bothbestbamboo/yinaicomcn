@@ -12,11 +12,11 @@ Thermo-treated strand-woven bamboo decking gives architects, landscape contracto
 
 ## How Outdoor Bamboo Decking Is Engineered
 
-Standard interior bamboo flooring is not built for direct rain, freeze-thaw cycles, or sustained ground humidity. Exterior bamboo decking undergoes specialized thermal and structural processing designed to reduce organic sugars, stabilize cell walls, and limit water ingress.
+Standard interior bamboo flooring is not built for direct rain, freeze-thaw cycles, or sustained ground humidity. [Exterior bamboo decking](https://www.bambooindustry.com/product/decking/) undergoes specialized thermal and structural processing designed to reduce organic sugars, stabilize cell walls, and limit water ingress.
 
 ### Carbonization and High-Heat Treatment
 
-Mills harvest mature Moso bamboo stalks at roughly 4 to 6 years of age, when culm walls reach peak fiber strength. After removing outer skin and nodes, workers crush the stalks into long, interlocking fiber bundles. These strands then undergo thermal modification, typically steam carbonization around 180 to 200 degrees Celsius depending on the desired tone and durability grade. Heat treatment breaks down hemicellulose and reduces starch sugars that otherwise attract mold, staining fungi, and wood-boring insects. Deeper thermal cycles create rich espresso cores, whereas lighter settings produce warm caramel browns.
+Mills harvest mature Moso bamboo stalks at roughly 4 to 6 years of age, when culm walls reach peak fiber strength. After removing outer skin and nodes, workers crush the stalks into long, interlocking fiber bundles. These strands then undergo thermal modification, typically [steam carbonization](/p/bamboo-flooring-colors-natural-carbonized-custom-finishes/) around 180 to 200 degrees Celsius depending on the desired tone and durability grade. Heat treatment breaks down hemicellulose and reduces starch sugars that otherwise attract mold, staining fungi, and wood-boring insects. Deeper thermal cycles create rich espresso cores, whereas lighter settings produce warm caramel browns.
 
 ### Strand-Woven Compression Process
 
@@ -24,7 +24,7 @@ Once dried to a controlled target moisture level, the treated fibers are coated 
 
 ## Key Performance Benchmarks and Spec Table
 
-Lab metrics vary across suppliers according to thermal treatment intensity, resin ratio, board thickness, and ambient conditioning prior to testing. Specifiers should treat the figures below as typical commercial benchmarks for exterior thermo-treated strand-woven bamboo decking and request current batch reports before project approval.
+Lab metrics vary across suppliers according to thermal treatment intensity, resin ratio, board thickness, and ambient conditioning prior to testing. Specifiers should treat the figures below as typical commercial benchmarks for exterior thermo-treated [strand-woven bamboo](/p/strand-woven-bamboo-flooring-high-density-strength-durability/) decking and request current batch reports before project approval.
 
 | Specification Metric | Typical Outdoor Range | Reference Note |
 | --- | --- | --- |

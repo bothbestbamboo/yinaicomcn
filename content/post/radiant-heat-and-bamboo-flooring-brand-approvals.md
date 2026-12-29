@@ -12,7 +12,7 @@ Yes, bamboo flooring works reliably over radiant heat, but no major brand approv
 
 ## Brand-by-Brand Radiant Heat Approvals
 
-A brand name alone tells you little about warranty coverage. Two planks from the same supplier can carry opposite rules depending on core construction, install method, and manual revision date.
+A brand name alone tells you little about [warranty coverage](/p/bamboo-flooring-lifespan-warranty-teragren-cali-morning-star/). Two planks from the same supplier can carry opposite rules depending on core construction, install method, and manual revision date.
 
 | Brand & Line | Approval | Max Temp Cap | Install Method | RH & Key Notes |
 | --- | --- | --- | --- | --- |
@@ -29,7 +29,7 @@ A brand name alone tells you little about warranty coverage. Two planks from the
 
 Contradictory documentation is the most common source of denied claims. Always save the dated PDF tied to your exact lot number:
 
-- **Ambient splits:** Current web guides approve 9/16-inch multi-ply engineered bamboo over 2 mm minimum closed-cell IXPE 3-in-1 underlayment, and solid bamboo glued down with at least 2 mm of vapor-barrier adhesive, while excluding eucalyptus floors. Older warranty PDFs limited radiant coverage to glued-down strand-woven planks for five years and excluded click-lock engineered bamboo.
+- **Ambient splits:** Current web guides approve 9/16-inch [multi-ply engineered bamboo](/p/engineered-bamboo-flooring-structure-performance-applications/) over 2 mm minimum closed-cell IXPE 3-in-1 underlayment, and solid bamboo glued down with at least 2 mm of vapor-barrier adhesive, while excluding eucalyptus floors. Older warranty PDFs limited radiant coverage to glued-down strand-woven planks for five years and excluded click-lock engineered bamboo.
 - **CALI revisions:** Current engineered instructions cite an 85°F floor ceiling under NWFA guidelines. Older Fossilized solid bamboo warranties capped surface temperature at 80°F and excluded damage above that limit.
 - **EcoTimber SKU exceptions:** Dealers often state engineered EcoTimber collections tolerate radiant heat up to 85°F, yet EcoTimber's spec sheet for 5/8-inch Natural and Frost Unfurled Bamboo explicitly reads "Radiant Heat Suitable: No."
 
@@ -39,7 +39,7 @@ Brand specs mix three distinct measurement points, and confusing them voids warr
 
 ## Why Solid Bamboo Struggles Over Heat
 
-Underfloor heating reverses normal drying direction. In forced-air homes, room air dries the top surface while the slab stays cool. Over radiant heat, the bottom face warms first and pushes moisture upward against a sealed UV-cured aluminum oxide finish. Rapid heating shrinks lower fibers faster than the top wear layer, triggering cupping, end checking, and wide winter gaps.
+Underfloor heating reverses normal drying direction. In forced-air homes, room air dries the top surface while the slab stays cool. Over radiant heat, the bottom face warms first and pushes moisture upward against a sealed UV-cured [aluminum oxide](/p/bamboo-flooring-scratch-resistance-dogs-pans-heels/) finish. Rapid heating shrinks lower fibers faster than the top wear layer, triggering cupping, end checking, and wide winter gaps.
 
 Multi-ply engineered cores sharply reduce that stress because cross-oriented birch or vertical bamboo plies restrain movement across heating cycles. High-pressure strand-woven bamboo (1,100 to 1,200 kg/m³) also eliminates internal air voids inside Moso fibers, giving roughly 25% to 45% higher thermal conductivity than traditional horizontal or vertical laminated bamboo.
 

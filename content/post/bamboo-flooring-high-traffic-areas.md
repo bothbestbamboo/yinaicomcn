@@ -21,7 +21,7 @@ How those strips are arranged determines almost everything about how the floor p
 
 Horizontal bamboo lays the strips flat, so you see the wide face of the stalk and the characteristic knuckles, or nodes, in a busy, obviously "bamboo" look. Vertical bamboo stands narrow strips on edge and glues them side by side, producing a cleaner, more linear grain. Both land in a hardness range similar to or slightly above red oak.
 
-Strand-woven bamboo is a different animal. The stalk is shredded into fibers, soaked in resin, and compressed under extreme pressure into dense blocks that are then sliced into planks. That roughly doubles the density of the material, and it is the version people mean when they talk about bamboo being harder than hardwood.
+[Strand-woven bamboo](/p/strand-woven-bamboo-flooring-high-density-strength-durability/) is a different animal. The stalk is shredded into fibers, soaked in resin, and compressed under extreme pressure into dense blocks that are then sliced into planks. That roughly doubles the density of the material, and it is the version people mean when they talk about bamboo being harder than hardwood.
 
 One more variable matters: carbonization. To get the warm amber and coffee tones, manufacturers heat the bamboo until the sugars caramelize. The color goes deeper and the material gets measurably softer, losing roughly a quarter of its hardness compared with the natural, pale version. Darker bamboo is prettier on day one and slightly less tough on day three hundred.
 
@@ -29,7 +29,7 @@ One more variable matters: carbonization. To get the warm amber and coffee tones
 
 Bamboo marketing leans heavily on the Janka hardness scale. Natural strand-woven bamboo commonly tests above twenty-eight hundred pounds-force, carbonized strand-woven sits closer to eighteen hundred to twenty-two hundred, red oak comes in around twelve hundred ninety, and hickory, one of the hardest domestic hardwoods, is roughly eighteen hundred twenty. On paper, strand-woven bamboo wins.
 
-But that scale measures resistance to denting, the force needed to press a steel ball into the surface. It says very little about scratching, which is what actually ruins a hallway. Scratches are governed by the finish, not the substrate, and a factory-applied aluminum oxide reinforced urethane shrugs off grit far better than a soft oil finish regardless of what sits underneath.
+But that scale measures resistance to denting, the force needed to press a steel ball into the surface. It says very little about scratching, which is what actually ruins a hallway. Scratches are governed by the finish, not the substrate, and a factory-applied [aluminum oxide](/p/bamboo-flooring-scratch-resistance-dogs-pans-heels/) reinforced urethane shrugs off grit far better than a soft oil finish regardless of what sits underneath.
 
 So bamboo resists impact damage extremely well and resists abrasion only as well as its coating does. The enemy in any high-traffic room is silica: ordinary dust and tracked-in soil contain quartz particles harder than any flooring finish, and every footstep grinds them in like fine sandpaper. Walk-off mats at both sides of every exterior door do more for a bamboo floor's lifespan than any buying decision you will make.
 
@@ -43,7 +43,7 @@ Bamboo also moves with light. Natural boards warm and amber slightly over the fi
 
 ## Moisture, Humidity, and the Rooms to Avoid
 
-Bamboo is hygroscopic, taking on and releasing moisture from the air as the seasons turn. Solid bamboo moves more than engineered bamboo, which uses a cross-ply core to restrain that movement, and both move more than vinyl or tile.
+Bamboo is hygroscopic, taking on and releasing moisture from the air as the seasons turn. Solid bamboo moves more than [engineered bamboo](/p/engineered-bamboo-flooring-structure-performance-applications/), which uses a cross-ply core to restrain that movement, and both move more than vinyl or tile.
 
 In a normal living space this is manageable. Keep indoor relative humidity roughly between thirty-five and fifty-five percent, run a humidifier in dry winters and air conditioning in wet summers, and leave the manufacturer's expansion gap at the perimeter. Acclimating the boxes in the room for several days before installation is not optional; skipping it is the most common cause of gapping and cupping complaints.
 
