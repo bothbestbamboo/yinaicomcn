@@ -58,3 +58,17 @@
 > Wide-angle 16:9 commercial architectural photograph of a sunlit modern ground-floor interior renovation showing matte natural engineered strand-woven bamboo flooring planks being installed over a laser-flat cured concrete slab, with a crisp translucent 6-mil polyethylene vapor retarder membrane neatly overlapped and sealed with red sheathing tape beside a smooth matte grey epoxy moisture mitigation transition zone along the concrete working edge. A clean stainless steel V-notched flooring adhesive trowel and a compact digital concrete relative humidity probe sit neatly on the concrete slab near the unfinished row, with warm natural daylight pouring through tall floor-to-ceiling windows. An understated brushed aluminum YINAI architectural plaque is subtly mounted on a clean matte off-white plaster column in the rear background. Crisp straight plank joints, authentic bamboo grain texture, 35mm architectural lens, realistic editorial photography, sharp focus, no overlaid text, no words, no watermark.
 
 ---
+## radiant-heat-and-bamboo-flooring-brand-approvals
+
+- **Date**: 2026-12-29T10:14:04+08:00
+- **Title**: Radiant Heat and Bamboo Flooring: Which Brands Actually Approve It
+- **Slug**: radiant-heat-and-bamboo-flooring-brand-approvals
+- **Image Name**: radiant-heat-and-bamboo-flooring-brand-approvals.jpg
+- **Save Path**: static/assets/image/radiant-heat-and-bamboo-flooring-brand-approvals.jpg
+- **Aspect Ratio**: 16:9
+- **Auto-Gen Source**: placeholder.jpg
+- **Prompt (English)**:
+
+> Wide-angle 16:9 commercial architectural interior photograph of a sunlit modern Nordic-inspired living room featuring matte natural engineered strand-woven bamboo wide-plank flooring running cleanly toward floor-to-ceiling triple-pane windows overlooking a crisp winter garden. Along a matte off-white plaster side wall sits a sleek recessed digital floor-heating thermostat and a neat brushed aluminum YINAI architectural plaque mounted subtly on a rear column. In the foreground on a pale oak low bench rests a clean cross-section sample block of engineered bamboo flooring showing a thick strand-woven wear layer bonded to a cross-laminated birch core next to a compact brass infrared surface thermometer pointing away from the camera with no readable display numbers. Soft low-angle winter morning daylight emphasizes realistic wood-grain texture, tight plank joints, and calm thermal comfort, 35mm architectural lens, crisp straight vertical lines, photorealistic editorial interior photography, sharp focus, no overlaid text, no words, no watermark.
+
+---
