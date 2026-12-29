@@ -1,20 +1,5 @@
 # Cover Image Prompts (www.yinai.com.cn)
 
-## bamboo-flooring-scratch-resistance-dogs-pans-heels
-
-- **Date**: 2026-12-24T02:25:06+08:00
-- **Title**: Bamboo Flooring Scratch Resistance: Dogs, Dropped Pans, and High Heels
-- **Slug**: bamboo-flooring-scratch-resistance-dogs-pans-heels
-- **Image Name**: bamboo-flooring-scratch-resistance-dogs-pans-heels.jpg
-- **Save Path**: static/assets/image/bamboo-flooring-scratch-resistance-dogs-pans-heels.jpg
-- **Aspect Ratio**: 16:9
-- **Auto-Gen Source**: placeholder.jpg
-- **Prompt (English)**:
-
-> Wide-angle 16:9 commercial architectural photograph of a sunlit modern open-plan kitchen and living area featuring matte natural strand-woven bamboo flooring, a golden retriever resting calmly on the wood-grain planks near a minimalist kitchen island with a cast-iron skillet resting on the stone countertop and classic block-heel leather shoes parked neatly beside an entryway mat, natural morning daylight revealing subtle wire-brushed surface texture, an understated brushed-metal YINAI showroom plaque subtly mounted on a rear architectural column, photorealistic editorial interior photography, 35mm lens, sharp focus
-
----
-
 ## bamboo-flooring-lifespan-warranty-teragren-cali-morning-star
 
 - **Date**: 2026-12-26T15:10:30+08:00
@@ -44,6 +29,7 @@
 > Wide-angle 16:9 commercial architectural interior photograph of a sunlit coastal modern living room with wide-plank matte natural engineered strand-woven bamboo flooring running toward sliding glass doors opening onto a humid lush green garden terrace, subtle linen sofa and pale oak coffee table displaying a clean cross-section bamboo flooring sample block showing cross-ply core layers next to a brushed brass digital hygrometer gauge with an unreadable blurred screen, understated brushed aluminum YINAI architectural plaque mounted cleanly on a matte off-white plaster column in the rear background, soft natural coastal daylight showing realistic wood-grain texture and tight plank joints, 35mm architectural lens, photorealistic editorial photography, crisp focus, no overlaid text, no words, no watermark
 
 ---
+
 ## bamboo-flooring-over-concrete-slab-moisture-barrier-mistakes
 
 - **Date**: 2026-12-28T10:16:03+08:00
