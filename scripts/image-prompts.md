@@ -58,3 +58,17 @@
 > Wide-angle 16:9 commercial architectural interior photograph of a sunlit modern Nordic-inspired living room featuring matte natural engineered strand-woven bamboo wide-plank flooring running cleanly toward floor-to-ceiling triple-pane windows overlooking a crisp winter garden. Along a matte off-white plaster side wall sits a sleek recessed digital floor-heating thermostat and a neat brushed aluminum YINAI architectural plaque mounted subtly on a rear column. In the foreground on a pale oak low bench rests a clean cross-section sample block of engineered bamboo flooring showing a thick strand-woven wear layer bonded to a cross-laminated birch core next to a compact brass infrared surface thermometer pointing away from the camera with no readable display numbers. Soft low-angle winter morning daylight emphasizes realistic wood-grain texture, tight plank joints, and calm thermal comfort, 35mm architectural lens, crisp straight vertical lines, photorealistic editorial interior photography, sharp focus, no overlaid text, no words, no watermark.
 
 ---
+## eco-friendly-bamboo-flooring-claims-vs-marketing
+
+- **Date**: 2026-12-30T10:09:48+08:00
+- **Title**: "Eco-Friendly" Bamboo Flooring: Which Claims Survive Scrutiny and Which Are Pure Marketing
+- **Slug**: eco-friendly-bamboo-flooring-claims-vs-marketing
+- **Image Name**: eco-friendly-bamboo-flooring-claims-vs-marketing.jpg
+- **Save Path**: static/assets/image/eco-friendly-bamboo-flooring-claims-vs-marketing.jpg
+- **Aspect Ratio**: 16:9
+- **Auto-Gen Source**: placeholder.jpg
+- **Prompt (English)**:
+
+> Wide-angle 16:9 commercial architectural interior photograph of a sunlit sustainable materials studio featuring wide-plank matte natural engineered bamboo flooring installed with tight joints leading toward floor-to-ceiling steel-framed windows overlooking a misty bamboo grove. In the foreground on a pale solid oak drafting table rest three precision-cut bamboo flooring cross-section blocks showing strand-woven bamboo, horizontal laminated bamboo, and cross-ply birch core layers beside a brass vernier caliper, raw split Moso culm segments, and two plain unbleached cream linen material folders with no readable printing. A subtle brushed aluminum YINAI architectural plaque is mounted cleanly on a matte off-white plaster wall in the soft-focus background. Crisp diffused morning daylight highlighting authentic fiber density and matte UV-urethane texture, 35mm architectural tilt-shift lens, straight vertical lines, photorealistic editorial photography, sharp focus, no overlaid text, no words, no watermark.
+
+---
