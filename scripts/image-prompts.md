@@ -1,20 +1,5 @@
 # Cover Image Prompts (www.yinai.com.cn)
 
-## bamboo-flooring-lifespan-warranty-teragren-cali-morning-star
-
-- **Date**: 2026-12-26T15:10:30+08:00
-- **Title**: How Long Does Bamboo Flooring Really Last? Reading the Warranty Fine Print From Teragren, Cali, and Morning Star
-- **Slug**: bamboo-flooring-lifespan-warranty-teragren-cali-morning-star
-- **Image Name**: bamboo-flooring-lifespan-warranty-teragren-cali-morning-star.jpg
-- **Save Path**: static/assets/image/bamboo-flooring-lifespan-warranty-teragren-cali-morning-star.jpg
-- **Aspect Ratio**: 16:9
-- **Auto-Gen Source**: placeholder.jpg
-- **Prompt (English)**:
-
-> Wide-angle 16:9 commercial architectural interior photograph of a sunlit modern living room and adjacent home study featuring warm natural and carbonized strand-woven bamboo flooring planks running cleanly toward floor-to-ceiling windows, showing tight tongue-and-groove joints, subtle matte UV-urethane satin sheen, and natural wood-grain variation. On a minimalist pale oak coffee table rest two neatly stacked bamboo plank cross-section samples beside a sleek digital brass hygrometer gauge and a plain cream linen-bound homeowner binder with no readable text. A subtle brushed aluminum YINAI architectural plaque is mounted cleanly on a matte off-white plaster column in the background. Soft afternoon natural daylight highlighting authentic fiber density, crisp straight lines, 35mm architectural lens, shallow natural depth of field, photorealistic editorial interior photography, no overlaid text, no words, no watermark.
-
----
-
 ## bamboo-flooring-humid-climate-hawa-ecotimber
 
 - **Date**: 2026-12-27T10:14:51+08:00
@@ -44,6 +29,7 @@
 > Wide-angle 16:9 commercial architectural photograph of a sunlit modern ground-floor interior renovation showing matte natural engineered strand-woven bamboo flooring planks being installed over a laser-flat cured concrete slab, with a crisp translucent 6-mil polyethylene vapor retarder membrane neatly overlapped and sealed with red sheathing tape beside a smooth matte grey epoxy moisture mitigation transition zone along the concrete working edge. A clean stainless steel V-notched flooring adhesive trowel and a compact digital concrete relative humidity probe sit neatly on the concrete slab near the unfinished row, with warm natural daylight pouring through tall floor-to-ceiling windows. An understated brushed aluminum YINAI architectural plaque is subtly mounted on a clean matte off-white plaster column in the rear background. Crisp straight plank joints, authentic bamboo grain texture, 35mm architectural lens, realistic editorial photography, sharp focus, no overlaid text, no words, no watermark.
 
 ---
+
 ## radiant-heat-and-bamboo-flooring-brand-approvals
 
 - **Date**: 2026-12-29T10:14:04+08:00
@@ -58,6 +44,7 @@
 > Wide-angle 16:9 commercial architectural interior photograph of a sunlit modern Nordic-inspired living room featuring matte natural engineered strand-woven bamboo wide-plank flooring running cleanly toward floor-to-ceiling triple-pane windows overlooking a crisp winter garden. Along a matte off-white plaster side wall sits a sleek recessed digital floor-heating thermostat and a neat brushed aluminum YINAI architectural plaque mounted subtly on a rear column. In the foreground on a pale oak low bench rests a clean cross-section sample block of engineered bamboo flooring showing a thick strand-woven wear layer bonded to a cross-laminated birch core next to a compact brass infrared surface thermometer pointing away from the camera with no readable display numbers. Soft low-angle winter morning daylight emphasizes realistic wood-grain texture, tight plank joints, and calm thermal comfort, 35mm architectural lens, crisp straight vertical lines, photorealistic editorial interior photography, sharp focus, no overlaid text, no words, no watermark.
 
 ---
+
 ## eco-friendly-bamboo-flooring-claims-vs-marketing
 
 - **Date**: 2026-12-30T10:09:48+08:00
