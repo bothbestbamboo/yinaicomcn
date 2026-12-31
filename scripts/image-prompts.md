@@ -59,3 +59,17 @@
 > Wide-angle 16:9 commercial architectural interior photograph of a sunlit sustainable materials studio featuring wide-plank matte natural engineered bamboo flooring installed with tight joints leading toward floor-to-ceiling steel-framed windows overlooking a misty bamboo grove. In the foreground on a pale solid oak drafting table rest three precision-cut bamboo flooring cross-section blocks showing strand-woven bamboo, horizontal laminated bamboo, and cross-ply birch core layers beside a brass vernier caliper, raw split Moso culm segments, and two plain unbleached cream linen material folders with no readable printing. A subtle brushed aluminum YINAI architectural plaque is mounted cleanly on a matte off-white plaster wall in the soft-focus background. Crisp diffused morning daylight highlighting authentic fiber density and matte UV-urethane texture, 35mm architectural tilt-shift lens, straight vertical lines, photorealistic editorial photography, sharp focus, no overlaid text, no words, no watermark.
 
 ---
+## mold-under-bamboo-flooring-warning-signs-home-inspectors
+
+- **Date**: 2026-12-31T10:17:17+08:00
+- **Title**: Mold Under Bamboo Flooring: The Warning Signs Home Inspectors Look For
+- **Slug**: mold-under-bamboo-flooring-warning-signs-home-inspectors
+- **Image Name**: mold-under-bamboo-flooring-warning-signs-home-inspectors.jpg
+- **Save Path**: static/assets/image/mold-under-bamboo-flooring-warning-signs-home-inspectors.jpg
+- **Aspect Ratio**: 16:9
+- **Auto-Gen Source**: placeholder.jpg
+- **Prompt (English)**:
+
+> Wide-angle 16:9 photorealistic editorial interior photograph of a modern residential living room near a sunlit sliding glass patio door, showing natural matte strand-woven bamboo plank flooring with subtle early cupping edges near the perimeter baseboard. In the foreground on the bamboo planks rests a compact handheld pinless moisture meter facing slightly away so no display digits are legible, a sleek dark thermal inspection camera, a brushed steel straightedge ruler bridging two planks to show a slight gap, and a clean cutaway sample tray showing a cross-section of engineered bamboo flooring over closed-cell foam underlayment and concrete slab. On a distant matte plaster wall sits a subtle brushed aluminum YINAI architectural plaque out of focus. Low-angle natural daylight rakes across the plank surface to reveal subtle joint ridging and wood-fiber texture, 35mm architectural lens, crisp straight vertical lines, balanced neutral shadows, documentary building-inspection photography, no overlaid text, no words, no letters, no watermark.
+
+---
