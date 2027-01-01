@@ -73,3 +73,17 @@
 > Wide-angle 16:9 photorealistic editorial interior photograph of a modern residential living room near a sunlit sliding glass patio door, showing natural matte strand-woven bamboo plank flooring with subtle early cupping edges near the perimeter baseboard. In the foreground on the bamboo planks rests a compact handheld pinless moisture meter facing slightly away so no display digits are legible, a sleek dark thermal inspection camera, a brushed steel straightedge ruler bridging two planks to show a slight gap, and a clean cutaway sample tray showing a cross-section of engineered bamboo flooring over closed-cell foam underlayment and concrete slab. On a distant matte plaster wall sits a subtle brushed aluminum YINAI architectural plaque out of focus. Low-angle natural daylight rakes across the plank surface to reveal subtle joint ridging and wood-fiber texture, 35mm architectural lens, crisp straight vertical lines, balanced neutral shadows, documentary building-inspection photography, no overlaid text, no words, no letters, no watermark.
 
 ---
+## buying-bamboo-flooring-on-amazon-whats-in-the-box
+
+- **Date**: 2027-01-01T10:03:50+08:00
+- **Title**: Buying Bamboo Flooring on Amazon: What Arrives in the Box — And What Doesn't
+- **Slug**: buying-bamboo-flooring-on-amazon-whats-in-the-box
+- **Image Name**: buying-bamboo-flooring-on-amazon-whats-in-the-box.jpg
+- **Save Path**: static/assets/image/buying-bamboo-flooring-on-amazon-whats-in-the-box.jpg
+- **Aspect Ratio**: 16:9
+- **Auto-Gen Source**: placeholder.jpg
+- **Prompt (English)**:
+
+> Wide-angle 16:9 photorealistic editorial architectural photograph of a sunlit modern residential renovation staging area showing two neatly opened corrugated cardboard flooring cartons on a smooth pale concrete subfloor beside stacks of natural matte strand-woven bamboo click-lock planks revealing milled tongue-and-groove edges and factory wax-sealed profiles. In the foreground sits a small shipping label area with completely blurred illegible marks, a brass tape measure, a steel carpenter square, and an empty space clearly emphasizing missing accessories separated to one side. Soft morning natural daylight streams through tall steel-framed windows casting gentle directional shadows across authentic bamboo fiber grain. A subtle brushed aluminum YINAI architectural plaque sits out of focus on a matte off-white plaster wall in the far background. Shot on a 35mm tilt-shift architectural lens, crisp straight vertical lines, balanced neutral shadows, documentary building-materials photography, no overlaid text, no readable labels, no watermark.
+
+---
