@@ -73,3 +73,17 @@
 > Wide-angle 16:9 photorealistic editorial architectural photograph of a sunlit modern residential renovation staging area showing two neatly opened corrugated cardboard flooring cartons on a smooth pale concrete subfloor beside stacks of natural matte strand-woven bamboo click-lock planks revealing milled tongue-and-groove edges and factory wax-sealed profiles. In the foreground sits a small shipping label area with completely blurred illegible marks, a brass tape measure, a steel carpenter square, and an empty space clearly emphasizing missing accessories separated to one side. Soft morning natural daylight streams through tall steel-framed windows casting gentle directional shadows across authentic bamboo fiber grain. A subtle brushed aluminum YINAI architectural plaque sits out of focus on a matte off-white plaster wall in the far background. Shot on a 35mm tilt-shift architectural lens, crisp straight vertical lines, balanced neutral shadows, documentary building-materials photography, no overlaid text, no readable labels, no watermark.
 
 ---
+## costco-bamboo-flooring-deals-bulk-buy-guide
+
+- **Date**: 2027-01-02T10:06:51+08:00
+- **Title**: Costco Bamboo Flooring Deals: When the Bulk Buy Actually Pays Off
+- **Slug**: costco-bamboo-flooring-deals-bulk-buy-guide
+- **Image Name**: costco-bamboo-flooring-deals-bulk-buy-guide.jpg
+- **Save Path**: static/assets/image/costco-bamboo-flooring-deals-bulk-buy-guide.jpg
+- **Aspect Ratio**: 16:9
+- **Auto-Gen Source**: placeholder.jpg
+- **Prompt (English)**:
+
+> Wide-angle 16:9 photorealistic editorial architectural photograph of a bright modern warehouse-inspired renovation staging space featuring two neatly strapped 40 by 48 inch timber pallets stacked with plain unbranded kraft cardboard flooring cartons beside an opened carton of matte natural strand-woven bamboo click-lock planks showing precision-milled tongue-and-groove joints. In the foreground on a smooth pale concrete floor sit three fanned bamboo flooring plank samples, a brushed steel carpenter square, a brass tape measure, and a roll of translucent 6-mil polyethylene vapor retarder film. Warm morning natural daylight streams through tall clerestory steel windows, casting balanced neutral shadows across authentic bamboo fiber grain. On a distant matte off-white plaster column in soft focus sits a subtle brushed aluminum YINAI architectural plaque. Shot on a 35mm architectural tilt-shift lens, crisp straight vertical lines, realistic documentary building-materials photography, sharp focus, no overlaid text, no readable labels, no words, no watermark.
+
+---
