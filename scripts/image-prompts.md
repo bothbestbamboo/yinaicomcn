@@ -1,20 +1,5 @@
 # Cover Image Prompts (www.yinai.com.cn)
 
-## bamboo-flooring-over-concrete-slab-moisture-barrier-mistakes
-
-- **Date**: 2026-12-28T10:16:03+08:00
-- **Title**: Bamboo Flooring Over a Concrete Slab: The Moisture Barrier Mistakes That Ruin Floors
-- **Slug**: bamboo-flooring-over-concrete-slab-moisture-barrier-mistakes
-- **Image Name**: bamboo-flooring-over-concrete-slab-moisture-barrier-mistakes.jpg
-- **Save Path**: static/assets/image/bamboo-flooring-over-concrete-slab-moisture-barrier-mistakes.jpg
-- **Aspect Ratio**: 16:9
-- **Auto-Gen Source**: placeholder.jpg
-- **Prompt (English)**:
-
-> Wide-angle 16:9 commercial architectural photograph of a sunlit modern ground-floor interior renovation showing matte natural engineered strand-woven bamboo flooring planks being installed over a laser-flat cured concrete slab, with a crisp translucent 6-mil polyethylene vapor retarder membrane neatly overlapped and sealed with red sheathing tape beside a smooth matte grey epoxy moisture mitigation transition zone along the concrete working edge. A clean stainless steel V-notched flooring adhesive trowel and a compact digital concrete relative humidity probe sit neatly on the concrete slab near the unfinished row, with warm natural daylight pouring through tall floor-to-ceiling windows. An understated brushed aluminum YINAI architectural plaque is subtly mounted on a clean matte off-white plaster column in the rear background. Crisp straight plank joints, authentic bamboo grain texture, 35mm architectural lens, realistic editorial photography, sharp focus, no overlaid text, no words, no watermark.
-
----
-
 ## radiant-heat-and-bamboo-flooring-brand-approvals
 
 - **Date**: 2026-12-29T10:14:04+08:00
@@ -59,6 +44,7 @@
 > Wide-angle 16:9 photorealistic editorial interior photograph of a modern residential living room near a sunlit sliding glass patio door, showing natural matte strand-woven bamboo plank flooring with subtle early cupping edges near the perimeter baseboard. In the foreground on the bamboo planks rests a compact handheld pinless moisture meter facing slightly away so no display digits are legible, a sleek dark thermal inspection camera, a brushed steel straightedge ruler bridging two planks to show a slight gap, and a clean cutaway sample tray showing a cross-section of engineered bamboo flooring over closed-cell foam underlayment and concrete slab. On a distant matte plaster wall sits a subtle brushed aluminum YINAI architectural plaque out of focus. Low-angle natural daylight rakes across the plank surface to reveal subtle joint ridging and wood-fiber texture, 35mm architectural lens, crisp straight vertical lines, balanced neutral shadows, documentary building-inspection photography, no overlaid text, no words, no letters, no watermark.
 
 ---
+
 ## buying-bamboo-flooring-on-amazon-whats-in-the-box
 
 - **Date**: 2027-01-01T10:03:50+08:00
